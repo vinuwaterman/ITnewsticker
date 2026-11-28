@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:46:13.715Z",
+  "generatedAt": "2026-11-28T20:46:49.586Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -193,7 +193,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
           "kev": false,
-          "epss": 2.4459999999999997
+          "epss": 9.228
         },
         {
           "id": "CVE-2026-123910",
