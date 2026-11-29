@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:54:20.719Z",
+  "generatedAt": "2026-11-29T09:55:56.808Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 7,
+      "count": 6,
       "items": [
         {
           "id": "CVE-2026-112732",
