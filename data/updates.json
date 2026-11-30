@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:34:09.281Z",
+  "generatedAt": "2026-11-30T01:09:41.705Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Information published.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-      "count7d": 12
+      "count7d": 2
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "Businesses have less than a year to ensure their often manual and fragmented compliance processes are ready.",
       "category": "feature",
       "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-      "count7d": 8
+      "count7d": 6
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -26,7 +26,7 @@
       "summary": "Every comparison of on-premises AI and cloud AI evaluates the same four things: Cost, latency, scalability, and control. Almost no one evaluates who restores the data when something breaks. That gap matters more than the comparison does, because on-premises AI (e.g., the full model lifecycle on infrastructure you own) and cloud AI (e.g., that same capability consumed as a service) both change where your data sits without changing who carries the recovery obligation. The post On-premises AI vs. cloud AI:…",
       "category": "feature",
       "url": "https://www.veeam.com/blog/on-prem-ai-vs-cloud-ai.html",
-      "count7d": 5
+      "count7d": 2
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -35,7 +35,7 @@
       "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
       "category": "critical",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 8
+      "count7d": 6
     },
     "VMware": {
       "vendor": "VMware",
@@ -62,7 +62,7 @@
       "summary": "The Hopp Children's Cancer Center Heidelberg (KiTZ) uses AI to process complex tumor data in hours instead of days and share insights with hospitals globally.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
-      "count7d": 9
+      "count7d": 6
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,7 +71,7 @@
       "summary": "Lenovo research reveals how unreliable frontline technology in the UK can disrupt productivity and why devices need to perform in demanding real-world conditions.",
       "category": "feature",
       "url": "https://news.lenovo.com/uk-frontline-technology-research/",
-      "count7d": 5
+      "count7d": 2
     },
     "Fortinet": {
       "vendor": "Fortinet",
