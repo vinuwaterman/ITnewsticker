@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:09:41.705Z",
+  "generatedAt": "2026-11-30T10:21:34.959Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,12 +12,12 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "Mastering CBAM Compliance: What SAP&#8217;s Latest Release Means for Declarants",
-      "date": "2026-11-27",
-      "summary": "Businesses have less than a year to ensure their often manual and fragmented compliance processes are ready.",
+      "title": "How SAP Is Helping Accelerate India’s Growth",
+      "date": "2026-11-30",
+      "summary": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-      "count7d": 6
+      "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+      "count7d": 7
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -238,7 +238,7 @@
       "items": []
     },
     "Dell": {
-      "count": 124,
+      "count": 123,
       "items": [
         {
           "id": "CVE-2026-111546",
@@ -268,6 +268,15 @@
           "epss": 3.3480000000000003
         },
         {
+          "id": "CVE-2026-80247",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An attacker with local access to the appliance could potentially exploit this vulnerability, leading to unauthorized…",
+          "date": "2026-11-25",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80247",
+          "kev": false,
+          "epss": 0.32399999999999995
+        },
+        {
           "id": "CVE-2026-82168",
           "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains a Use of Hard-coded Credentials vulnerability in ssl_config.properties. An unauthenticated local attacker could potentially exploit this vulnerability, leading to credential exposure.",
           "date": "2026-11-24",
@@ -275,15 +284,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82168",
           "kev": false,
           "epss": 0.219
-        },
-        {
-          "id": "CVE-2026-82169",
-          "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains an OS Command Injection – confirm single CWE vulnerability in Upgrade Service. A low privileged remote attacker could potentially exploit this…",
-          "date": "2026-11-24",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82169",
-          "kev": false,
-          "epss": 1.5959999999999999
         }
       ]
     },
