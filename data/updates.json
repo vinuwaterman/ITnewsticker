@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:21:34.959Z",
+  "generatedAt": "2026-11-30T23:34:00.589Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,12 +12,12 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "How SAP Is Helping Accelerate India’s Growth",
+      "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
       "date": "2026-11-30",
-      "summary": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
+      "summary": "When procurement moves at the speed of the solution, the whole sales motion changes.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-      "count7d": 7
+      "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+      "count7d": 8
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -30,20 +30,20 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "date": "2026-11-27",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "date": "2026-11-30",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA This…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 6
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "count7d": 7
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始",
-      "date": "2026-11-27",
-      "summary": "多くの企業がスピードの向上、コストの削減、セキュリティの強化を目指す一方で、新たな収益源を生み出すためにアプリケーションやワークロードの幅を広げ続けるプレッシャーにも直面しています。VMware Cloud Foundation（VCF）9.1.2 の一般提供（GA）は、こうした課題に直接応えるものであり、新たな AI 自動化機能に加え、VMware vSphere Kubernetes Service（VKS）の機能強化やセキュリティアップデートを提供します。これらのアップデートにより、プラットフォームチームは手動での構成作業にかける時間を減らし、ビジネス価値の創出により多くの時間を割けるようになります。 本記事では、VCF 9.1.2 で追加された主な新機能について詳しくご紹介します。 AI インフラストラクチャのデプロイを自動化 これまで AI ワークロード用のインフラストラクチャを構築するには、複数の手動ステップをつなぎ合わせる必要がありました。VCF 9.1.2 では、単一の VMware vCenter プラグインを通じて Day 0 のデプロイを自動化する「AI インフラストラクチャ・クイックスタート」を導入し、クラスター構成、VMware vSphere Supervisor の有効化、VKS クラスターのセットアップを 1 つの合理化されたワークフローに統合しました。 これにより、チームは基盤となるインフラストラクチャとソフトウェアを 1 つの連携したステップでプロビジョニングできるようになります。長期にわたる手動設定に悩まされることなく、デプロイまでの時間を短縮し、セットアップから AI ワークロードの稼働までを迅速に進めることが可能です。 VKS ワークロードの迅速なオンボーディングとスマートなアップグレード VCF 9.1.2 では、VMware vSphere Kubernetes Service（VKS）向けのクイックスタートも新たに導入されました。本番環境に対応した Supervisor と VKS クラスターをデプロイして Day 1 から開発者がすぐに利用できるようにするとともに、ネットワーキングやロードバランシングのワークフローを合理化して価値創出までの時間（Time to Value）を短縮します。また、必須のアドオンと、クラスターやリソースを視覚化する GUI &#8230; Continued The post VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始 appeared first on VMware Blogs .",
+      "title": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
+      "date": "2026-11-30",
+      "summary": "The Challenge: Scaling AI Governance at the Speed of Agents&#160; In today’s rapidly evolving AI landscape, enterprises are moving beyond chatbots and copilots. AI agents are now taking action interpreting goals, using tools, and executing workflows on behalf of the business. While this accelerates productivity, it also introduces unprecedented business risks, such as ungoverned agents, &#8230; Continued The post Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS) appeared first on VMware Blogs .",
       "category": "feature",
-      "url": "https://blogs.vmware.com/vmware-japan/2026/11/9-1-2-ga-release.html",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/",
       "count7d": 10
     },
     "AWS": {
@@ -62,16 +62,16 @@
       "summary": "The Hopp Children's Cancer Center Heidelberg (KiTZ) uses AI to process complex tumor data in hours instead of days and share insights with hospitals globally.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
-      "count7d": 6
+      "count7d": 7
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Built for the frontline, but failing the field? Britain&#8217;s frontline could be losing around two working weeks every year to…",
-      "date": "2026-11-26",
-      "summary": "Lenovo research reveals how unreliable frontline technology in the UK can disrupt productivity and why devices need to perform in demanding real-world conditions.",
+      "title": "Beyond Assumptions: The People and Perspectives Shaping Lenovo",
+      "date": "2026-11-30",
+      "summary": "On International Day of People with Disabilities (IDoPwD), three Lenovo employees share their experiences, the contributions they're proud of, and why looking beyond assumptions matters.",
       "category": "feature",
-      "url": "https://news.lenovo.com/uk-frontline-technology-research/",
-      "count7d": 2
+      "url": "https://news.lenovo.com/beyond-assumptions-people-perspectives-shaping-lenovo/",
+      "count7d": 3
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-      "date": "2026-11-25",
+      "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+      "date": "2026-11-30",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-      "count7d": 3
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+      "count7d": 4
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 6,
+      "count": 2,
       "items": [
         {
           "id": "CVE-2026-112732",
@@ -115,40 +115,13 @@
           "epss": 1.3419999999999999
         },
         {
-          "id": "CVE-2026-113824",
-          "title": "Authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to elevate privileges over a network.",
-          "date": "2026-11-23",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113824",
+          "id": "CVE-2026-133865",
+          "title": "Path traversal in the Microsoft VPN entry in Devolutions Remote Desktop Manager 2026.3.18.0 and earlier allows an attacker to write arbitrary files outside the intended directory via a crafted .rdm file imported by a user.",
+          "date": "2026-11-24",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133865",
           "kev": false,
-          "epss": 1.216
-        },
-        {
-          "id": "CVE-2026-70193",
-          "title": "Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-          "date": "2026-11-23",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70193",
-          "kev": false,
-          "epss": 1.5699999999999998
-        },
-        {
-          "id": "CVE-2026-135163",
-          "title": "Okou API before 1.762.0 contains a missing authentication vulnerability in its Microsoft Teams, legacy Slack, and GitHub App integration OAuth flows that trusts caller-supplied userId and orgId values. Unauthenticated attackers who know a member's identifiers…",
-          "date": "2026-11-23",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135163",
-          "kev": false,
-          "epss": 0.901
-        },
-        {
-          "id": "CVE-2026-120787",
-          "title": "Improper certificate validation in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-          "date": "2026-11-23",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120787",
-          "kev": false,
-          "epss": 1.019
+          "epss": 0.27799999999999997
         }
       ]
     },
@@ -238,7 +211,7 @@
       "items": []
     },
     "Dell": {
-      "count": 123,
+      "count": 126,
       "items": [
         {
           "id": "CVE-2026-111546",
@@ -250,24 +223,6 @@
           "epss": 1.6199999999999999
         },
         {
-          "id": "CVE-2026-103782",
-          "title": "Dell Enterprise Sonic Distribution, versions prior to 4.6.1, contains an Argument Injection vulnerability. A low privileged remote attacker could potentially exploit this vulnerability, leading to arbitrary command execution and unauthorized access to filesystem resources.",
-          "date": "2026-11-23",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103782",
-          "kev": false,
-          "epss": 2.786
-        },
-        {
-          "id": "CVE-2026-103788",
-          "title": "Dell Enterprise Sonic Distribution, versions prior to 4.6.1, contains an OS Command Injection vulnerability. An unauthenticated adjacent network attacker could potentially exploit this vulnerability, leading to arbitrary command execution. This vulnerability is considered critical as…",
-          "date": "2026-11-23",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103788",
-          "kev": false,
-          "epss": 3.3480000000000003
-        },
-        {
           "id": "CVE-2026-80247",
           "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An attacker with local access to the appliance could potentially exploit this vulnerability, leading to unauthorized…",
           "date": "2026-11-25",
@@ -277,6 +232,15 @@
           "epss": 0.32399999999999995
         },
         {
+          "id": "CVE-2026-80267",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Credentials vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to unauthorized access.",
+          "date": "2026-11-25",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80267",
+          "kev": false,
+          "epss": 0.232
+        },
+        {
           "id": "CVE-2026-82168",
           "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains a Use of Hard-coded Credentials vulnerability in ssl_config.properties. An unauthenticated local attacker could potentially exploit this vulnerability, leading to credential exposure.",
           "date": "2026-11-24",
@@ -284,6 +248,15 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82168",
           "kev": false,
           "epss": 0.219
+        },
+        {
+          "id": "CVE-2026-82169",
+          "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains an OS Command Injection – confirm single CWE vulnerability in Upgrade Service. A low privileged remote attacker could potentially exploit this…",
+          "date": "2026-11-24",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82169",
+          "kev": false,
+          "epss": 1.5959999999999999
         }
       ]
     },
@@ -292,8 +265,17 @@
       "items": []
     },
     "Lenovo": {
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "id": "CVE-2026-99936",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: ufs: core: Fix a deadlock between clock scaling and device commands Since commit 08b12cda6c44 (\"scsi: ufs: core: Switch to scsi_get_internal_cmd()\"), device management commands go…",
+          "date": "2026-11-30",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99936",
+          "kev": false
+        }
+      ]
     },
     "Mimecast": {
       "count": 0,
