@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-11-30T23:34:00.589Z",
+  "generatedAt": "2026-12-01T14:42:25.516Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
-      "date": "2026-11-27",
+      "title": "Chromium CVE-2026-87564: Type confusion in V8",
+      "date": "2026-12-01",
       "summary": "Information published.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-      "count7d": 2
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
+      "count7d": 4
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
-      "date": "2026-11-30",
-      "summary": "When procurement moves at the speed of the solution, the whole sales motion changes.",
+      "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
+      "date": "2026-12-01",
+      "summary": "The USDA has launched one of the most consequential federal payroll modernization efforts in recent history.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+      "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
       "count7d": 8
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "On-premises AI vs. cloud AI: The data protection trade-offs nobody budgets in",
-      "date": "2026-11-25",
-      "summary": "Every comparison of on-premises AI and cloud AI evaluates the same four things: Cost, latency, scalability, and control. Almost no one evaluates who restores the data when something breaks. That gap matters more than the comparison does, because on-premises AI (e.g., the full model lifecycle on infrastructure you own) and cloud AI (e.g., that same capability consumed as a service) both change where your data sits without changing who carries the recovery obligation. The post On-premises AI vs. cloud AI:…",
+      "title": "From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365",
+      "date": "2026-12-01",
+      "summary": "When a data disaster strikes, the pressure to recover everything is immediate. Employees need their data to work. Teams need access to shared documents, email, and the information behind everyday decisions. While everything can feel like a priority, some data is far more critical to getting your organization back to a working state. The post From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365 appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/on-prem-ai-vs-cloud-ai.html",
-      "count7d": 2
+      "url": "https://www.veeam.com/blog/microsoft-365-prioritized-disaster-recovery.html",
+      "count7d": 5
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -35,16 +35,16 @@
       "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA This…",
       "category": "critical",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 7
+      "count7d": 4
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
-      "date": "2026-11-30",
-      "summary": "The Challenge: Scaling AI Governance at the Speed of Agents&#160; In today’s rapidly evolving AI landscape, enterprises are moving beyond chatbots and copilots. AI agents are now taking action interpreting goals, using tools, and executing workflows on behalf of the business. While this accelerates productivity, it also introduces unprecedented business risks, such as ungoverned agents, &#8230; Continued The post Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS) appeared first on VMware Blogs .",
-      "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/",
-      "count7d": 10
+      "title": "VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release",
+      "date": "2026-12-01",
+      "summary": "In VMware Cloud Foundation (VCF) 9.1.1, we focused on hardening the tools developers and operators use to automate VCF. With version 9.1.2, which just went GA, we’re continuing that work with security updates for the Java and Python SDKs, more reliable SDDC Manager API error handling, and Kerberos integrated authentication in VCF PowerCLI. The vSphere &#8230; Continued The post VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release appeared first on VMware Blogs .",
+      "category": "patch",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/01/vcf-api-sdk-and-powercli-updates-with-vcf-9-1-2-release/",
+      "count7d": 7
     },
     "AWS": {
       "vendor": "AWS",
@@ -62,15 +62,15 @@
       "summary": "The Hopp Children's Cancer Center Heidelberg (KiTZ) uses AI to process complex tumor data in hours instead of days and share insights with hospitals globally.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
-      "count7d": 7
+      "count7d": 6
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Beyond Assumptions: The People and Perspectives Shaping Lenovo",
-      "date": "2026-11-30",
-      "summary": "On International Day of People with Disabilities (IDoPwD), three Lenovo employees share their experiences, the contributions they're proud of, and why looking beyond assumptions matters.",
+      "title": "From technical debt to AI capabilities: how Newport News, Virginia, is building its AI future",
+      "date": "2026-12-01",
+      "summary": "Newport News is using Lenovo and NVIDIA AI infrastructure to modernise city services, build internal capability and deliver faster outcomes for residents.",
       "category": "feature",
-      "url": "https://news.lenovo.com/beyond-assumptions-people-perspectives-shaping-lenovo/",
+      "url": "https://news.lenovo.com/how-newport-news-virginia-building-its-ai-future/",
       "count7d": 3
     },
     "Fortinet": {
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-      "count7d": 4
+      "count7d": 3
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -166,7 +166,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
           "kev": false,
-          "epss": 9.228
+          "epss": 20.709
         },
         {
           "id": "CVE-2026-123910",
@@ -175,7 +175,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
           "kev": false,
-          "epss": 1.405
+          "epss": 1.406
         },
         {
           "id": "CVE-2026-123911",
@@ -184,7 +184,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
           "kev": false,
-          "epss": 1.337
+          "epss": 1.406
         },
         {
           "id": "CVE-2026-123912",
@@ -193,7 +193,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
           "kev": false,
-          "epss": 0.523
+          "epss": 0.524
         },
         {
           "id": "CVE-2026-123904",
@@ -202,7 +202,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123904",
           "kev": false,
-          "epss": 1.166
+          "epss": 1.167
         }
       ]
     },
@@ -211,7 +211,7 @@
       "items": []
     },
     "Dell": {
-      "count": 126,
+      "count": 136,
       "items": [
         {
           "id": "CVE-2026-111546",
@@ -273,7 +273,8 @@
           "date": "2026-11-30",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99936",
-          "kev": false
+          "kev": false,
+          "epss": 0.318
         }
       ]
     },
