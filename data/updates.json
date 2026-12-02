@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:42:25.516Z",
+  "generatedAt": "2026-12-02T12:55:52.454Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,11 +12,11 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
-      "date": "2026-12-01",
-      "summary": "The USDA has launched one of the most consequential federal payroll modernization efforts in recent history.",
+      "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
+      "date": "2026-12-02",
+      "summary": "Freya as an important part of how he manages everyday life, both at home and at work",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
+      "url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
       "count7d": 8
     },
     "Veeam": {
@@ -26,25 +26,25 @@
       "summary": "When a data disaster strikes, the pressure to recover everything is immediate. Employees need their data to work. Teams need access to shared documents, email, and the information behind everyday decisions. While everything can feel like a priority, some data is far more critical to getting your organization back to a working state. The post From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365 appeared first on Veeam Software Official Blog .",
       "category": "feature",
       "url": "https://www.veeam.com/blog/microsoft-365-prioritized-disaster-recovery.html",
-      "count7d": 5
+      "count7d": 3
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "date": "2026-11-30",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA This…",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-01",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 4
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "count7d": 3
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release",
+      "title": "The Ultimate Sandbox: Testing VMware Products with Hands-on Labs",
       "date": "2026-12-01",
-      "summary": "In VMware Cloud Foundation (VCF) 9.1.1, we focused on hardening the tools developers and operators use to automate VCF. With version 9.1.2, which just went GA, we’re continuing that work with security updates for the Java and Python SDKs, more reliable SDDC Manager API error handling, and Kerberos integrated authentication in VCF PowerCLI. The vSphere &#8230; Continued The post VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release appeared first on VMware Blogs .",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/01/vcf-api-sdk-and-powercli-updates-with-vcf-9-1-2-release/",
-      "count7d": 7
+      "summary": "As a virtual infrastructure or cloud administrator, you spend your days managing environments, keeping up with change, and evaluating where your private cloud strategy is heading next. When evaluating new architectural patterns, upgrading core management components, or testing new features, reading the documentation is only half the battle. You need a safe, risk-free environment to &#8230; Continued The post The Ultimate Sandbox: Testing VMware Products with Hands-on Labs appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/01/the-ultimate-sandbox-testing-vmware-products-with-hands-on-labs/",
+      "count7d": 5
     },
     "AWS": {
       "vendor": "AWS",
@@ -57,21 +57,21 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "AI Turns Childhood Cancer Analysis From Days to Hours",
+      "title": "How the Dell Pro Precision with GB300 Puts Secure AI to Work for State and Local Governments",
       "date": "2026-12-01",
-      "summary": "The Hopp Children's Cancer Center Heidelberg (KiTZ) uses AI to process complex tumor data in hours instead of days and share insights with hospitals globally.",
+      "summary": "Discover how the Dell Pro Precision with GB300 brings secure, local AI to state and local governments, protecting sensitive data and boosting performance.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
-      "count7d": 6
+      "url": "https://www.dell.com/en-us/blog/how-the-dell-pro-precision-with-gb300-puts-secure-ai-to-work-for-state-and-local-governments",
+      "count7d": 13
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "From technical debt to AI capabilities: how Newport News, Virginia, is building its AI future",
-      "date": "2026-12-01",
-      "summary": "Newport News is using Lenovo and NVIDIA AI infrastructure to modernise city services, build internal capability and deliver faster outcomes for residents.",
-      "category": "feature",
-      "url": "https://news.lenovo.com/how-newport-news-virginia-building-its-ai-future/",
-      "count7d": 3
+      "title": "Hitachi Simplifies Global PC Operations and Supports Future AI Adoption with Lenovo TruScale Device as a Service",
+      "date": "2026-12-02",
+      "summary": "By standardizing PC operations at scale, Hitachi aims to reduce operational complexity, improve cost efficiency, and strengthen governance and security across its global business",
+      "category": "patch",
+      "url": "https://news.lenovo.com/hitachi-simplifies-pc-operations-with-lenovo-truscale-daas/",
+      "count7d": 4
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-      "date": "2026-11-30",
+      "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+      "date": "2026-12-01",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-      "count7d": 3
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+      "count7d": 4
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -103,50 +103,12 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 2,
-      "items": [
-        {
-          "id": "CVE-2026-112732",
-          "title": "Double free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-          "date": "2026-11-24",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112732",
-          "kev": false,
-          "epss": 1.3419999999999999
-        },
-        {
-          "id": "CVE-2026-133865",
-          "title": "Path traversal in the Microsoft VPN entry in Devolutions Remote Desktop Manager 2026.3.18.0 and earlier allows an attacker to write arbitrary files outside the intended directory via a crafted .rdm file imported by a user.",
-          "date": "2026-11-24",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133865",
-          "kev": false,
-          "epss": 0.27799999999999997
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "SAP": {
-      "count": 2,
-      "items": [
-        {
-          "id": "CVE-2026-133762",
-          "title": "Since Symfony 7.4.0, FrameworkBundle chooses the error renderer from the runtime mode of the application, which comes from the APP_RUNTIME_MODE env var. When this variable isn't set, the cli, phpdbg and embed SAPIs default to…",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133762",
-          "kev": false,
-          "epss": 0.7100000000000001
-        },
-        {
-          "id": "CVE-2026-134792",
-          "title": "When the proxy option isn't set, HttpClient takes the proxy from environment variables like http_proxy or HTTP_PROXY. On web servers, it ignores HTTP_PROXY, because PHP puts the Proxy request header there (the httpoxy issue). On…",
-          "date": "2026-11-25",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134792",
-          "kev": false,
-          "epss": 0.642
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "Veeam": {
       "count": 0,
@@ -157,7 +119,7 @@
       "items": []
     },
     "VMware": {
-      "count": 27,
+      "count": 24,
       "items": [
         {
           "id": "CVE-2026-123903",
@@ -211,52 +173,52 @@
       "items": []
     },
     "Dell": {
-      "count": 136,
+      "count": 141,
       "items": [
         {
-          "id": "CVE-2026-111546",
-          "title": "Dell PowerStore contains an OS Command Injection vulnerability. An authenticated user with limited privileges could potentially exploit this vulnerability, potentially leading to privilege escalation to root on the appliance.",
-          "date": "2026-11-24",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111546",
-          "kev": false,
-          "epss": 1.6199999999999999
-        },
-        {
-          "id": "CVE-2026-80247",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An attacker with local access to the appliance could potentially exploit this vulnerability, leading to unauthorized…",
+          "id": "CVE-2026-80286",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file…",
           "date": "2026-11-25",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80247",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80286",
           "kev": false,
-          "epss": 0.32399999999999995
+          "epss": 0.244
         },
         {
-          "id": "CVE-2026-80267",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Credentials vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to unauthorized access.",
+          "id": "CVE-2026-80287",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An attacker with local access could potentially exploit this vulnerability, leading to unauthorized access to system…",
           "date": "2026-11-25",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80267",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80287",
           "kev": false,
-          "epss": 0.232
+          "epss": 0.329
         },
         {
-          "id": "CVE-2026-82168",
-          "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains a Use of Hard-coded Credentials vulnerability in ssl_config.properties. An unauthenticated local attacker could potentially exploit this vulnerability, leading to credential exposure.",
-          "date": "2026-11-24",
+          "id": "CVE-2026-80291",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. A local attacker could potentially exploit this vulnerability, leading to unauthorized access to sensitive data, modification…",
+          "date": "2026-11-25",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82168",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80291",
           "kev": false,
-          "epss": 0.219
+          "epss": 0.307
         },
         {
-          "id": "CVE-2026-82169",
-          "title": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains an OS Command Injection – confirm single CWE vulnerability in Upgrade Service. A low privileged remote attacker could potentially exploit this…",
-          "date": "2026-11-24",
+          "id": "CVE-2026-80296",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Path Traversal vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file access, modification, or disruption of…",
+          "date": "2026-11-25",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82169",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80296",
           "kev": false,
-          "epss": 1.5959999999999999
+          "epss": 0.22100000000000003
+        },
+        {
+          "id": "CVE-2026-80297",
+          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Path Traversal vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file access, modification, or disruption of…",
+          "date": "2026-11-25",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80297",
+          "kev": false,
+          "epss": 0.22100000000000003
         }
       ]
     },
