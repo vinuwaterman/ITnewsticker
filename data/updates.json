@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-02T12:55:52.454Z",
+  "generatedAt": "2026-12-03T15:40:32.110Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "Chromium CVE-2026-87564: Type confusion in V8",
-      "date": "2026-12-01",
-      "summary": "Information published.",
+      "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
+      "date": "2026-12-02",
+      "summary": "Updated FAQ information. This is an informational change only.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
-      "count7d": 4
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
+      "count7d": 5
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
-      "date": "2026-12-02",
-      "summary": "Freya as an important part of how he manages everyday life, both at home and at work",
-      "category": "feature",
-      "url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
-      "count7d": 8
+      "title": "COP31: After Antalya, the Economy Leads",
+      "date": "2026-12-03",
+      "summary": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
+      "category": "patch",
+      "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+      "count7d": 9
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365",
-      "date": "2026-12-01",
-      "summary": "When a data disaster strikes, the pressure to recover everything is immediate. Employees need their data to work. Teams need access to shared documents, email, and the information behind everyday decisions. While everything can feel like a priority, some data is far more critical to getting your organization back to a working state. The post From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365 appeared first on Veeam Software Official Blog .",
+      "title": "Your ATO assumes Kubernetes recovery works. Can your mission owners prove it?",
+      "date": "2026-12-03",
+      "summary": "Every Authority to Operate (ATO) decision runs through the same chain of accountability. The Authorizing Official (AO) accepts the risk and signs the ATO. The Mission Application Owner is responsible for the application’s operation and answers to the AO when something breaks. The Assessor independently evaluates whether the controls, including recovery, actually work as documented. And the Platform Engineering Team builds and maintains the infrastructure that makes all of it possible. When any one of these stakeholders asks “can we…",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/microsoft-365-prioritized-disaster-recovery.html",
-      "count7d": 3
+      "url": "https://www.veeam.com/blog/kubernetes-restore-testing-ato.html",
+      "count7d": 5
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "date": "2026-12-01",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
-      "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 3
+      "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+      "date": "2026-12-03",
+      "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software…",
+      "category": "patch",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
+      "count7d": 4
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "The Ultimate Sandbox: Testing VMware Products with Hands-on Labs",
-      "date": "2026-12-01",
-      "summary": "As a virtual infrastructure or cloud administrator, you spend your days managing environments, keeping up with change, and evaluating where your private cloud strategy is heading next. When evaluating new architectural patterns, upgrading core management components, or testing new features, reading the documentation is only half the battle. You need a safe, risk-free environment to &#8230; Continued The post The Ultimate Sandbox: Testing VMware Products with Hands-on Labs appeared first on VMware Blogs .",
+      "title": "vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始",
+      "date": "2026-12-03",
+      "summary": "VMware Cloud Foundation（VCF）9.1.2 により、vSAN にネイティブの S3 互換オブジェクトストレージが導入されます。ブロック、ファイル、オブジェクトのすべてが VMware Cloud Foundation の vSAN コンポーネントの一部となったことで、インフラストラクチャチームは既存の vSAN への投資を活かし、S3 互換オブジェクトストレージを用いてクラウドネイティブアプリケーションや AI ワークロードをサポートできるようになります。この機能は VCF ライセンスに含まれており、お客様がすでに所有している vSAN ハードウェア上で動作し、VCF Automation を通じて導入初日（Day 1）からマルチテナンシーを備えたセルフサービス形式のバケットプロビジョニングを開発者に提供します。 ストレージ環境の統合を進める IT リーダーにとっては、管理すべき新たなサイロ（孤立したシステム）が増えるのではなく、統合プラットフォームの 1 機能として「第 3 のストレージタイプ」が手に入ることを意味します。IT 部門の意思決定者にとっては調達・電力供給・運用すべきアプライアンスが 1 つ減り、管理者にとっては 2 つも 3 つもあった管理プレーンが 1 つに集約されます。 オンプレミスのオブジェクトストレージが今求められる理由 現在生成されるデータの大多数は非構造化データであるため、今後ファイルストレージおよびオブジェクトストレージの需要は力強く成長していく見込みです。急成長を遂げているクラウドネイティブアプリケーションと AI プロジェクトは、どちらもオブジェクトストレージを大量に消費します。Broadcom では、セキュリティ、コンプライアンス、統制、そしてコストの観点から、VCF ベースのプライベートクラウド上でクラウドネイティブアプリケーションや AI プロジェクトを採用するお客様が増えていることを実感しています。 オブジェクトストレージの需要はパブリッククラウドに限定されたものではありません。オンプレミスの AI ワークロードに対する強い需要を反映し、オンプレミスのオブジェクトストレージ市場も急速に拡大しています。 VCF 9.1.2 が提供する基盤的なオブジェクトストレージ機能 &#8230; Continued The post vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始 appeared first on VMware Blogs .",
       "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/01/the-ultimate-sandbox-testing-vmware-products-with-hands-on-labs/",
-      "count7d": 5
+      "url": "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html",
+      "count7d": 7
     },
     "AWS": {
       "vendor": "AWS",
@@ -57,21 +57,21 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "How the Dell Pro Precision with GB300 Puts Secure AI to Work for State and Local Governments",
-      "date": "2026-12-01",
-      "summary": "Discover how the Dell Pro Precision with GB300 brings secure, local AI to state and local governments, protecting sensitive data and boosting performance.",
+      "title": "How Ramya Grew From Manufacturing Into Data Science",
+      "date": "2026-12-03",
+      "summary": "Ramya shares how she moved from manufacturing into data science at Dell Technologies through curiosity, mentorship and graduate study.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/how-the-dell-pro-precision-with-gb300-puts-secure-ai-to-work-for-state-and-local-governments",
-      "count7d": 13
+      "url": "https://www.dell.com/en-us/blog/how-ramya-grew-from-manufacturing-into-data-science",
+      "count7d": 14
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Hitachi Simplifies Global PC Operations and Supports Future AI Adoption with Lenovo TruScale Device as a Service",
-      "date": "2026-12-02",
-      "summary": "By standardizing PC operations at scale, Hitachi aims to reduce operational complexity, improve cost efficiency, and strengthen governance and security across its global business",
-      "category": "patch",
-      "url": "https://news.lenovo.com/hitachi-simplifies-pc-operations-with-lenovo-truscale-daas/",
-      "count7d": 4
+      "title": "Turning AI experimentation into measurable value: lessons from two Lenovo 360 Partners",
+      "date": "2026-12-03",
+      "summary": "Econocom and AMSYS show what's possible when AI investment is tied to a defined outcome and delivered by a partner with the right expertise and support.",
+      "category": "feature",
+      "url": "https://news.lenovo.com/ai-experimentation-measurable-value-360-partners/",
+      "count7d": 7
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,27 +84,37 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
-      "date": "2026-12-01",
+      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+      "date": "2026-12-03",
       "summary": "",
-      "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
-      "count7d": 4
+      "category": "patch",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+      "count7d": 6
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
-      "title": "Why AI Makes Identity Security Urgent",
-      "date": "2026-11-23",
-      "summary": "With contributions from Scott Whitehouse and Maor Franco. Helping Customers Move from Urgency to Action As organizations put AI agents to work, they’re giving more identities access to sensitive information, critical systems &#8230; The post Why AI Makes Identity Security Urgent appeared first on Palo Alto Networks Blog .",
-      "category": "critical",
-      "url": "https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/",
+      "title": "The Mythos moment is coming for Cryptography. Get ready for what’s next.",
+      "date": "2026-12-01",
+      "summary": "AI is solving problems we assumed were out of reach. Give a frontier model enough compute and enough persistence, and problems long thought too hard for the human mind start to give &#8230; The post The Mythos moment is coming for Cryptography. Get ready for what’s next. appeared first on Palo Alto Networks Blog .",
+      "category": "feature",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/",
       "count7d": 1
     }
   },
   "nvd": {
     "Microsoft": {
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "id": "CVE-2026-142551",
+          "title": "JWTKit is a Swift library for signing and verifying JSON Web Tokens. From 4.0.0 until 5.8.0, JWTSigner.verify() in Sources/JWTKit/JWTSigner.swift invokes payload verification after validating the JWS signature, but AppleIdentityToken, GoogleIdentityToken, and MicrosoftIdentityToken in Sources/JWTKit/Vendor/AppleIdentityToken.swift, Sources/JWTKit/Vendor/GoogleIdentityToken.swift,…",
+          "date": "2026-12-02",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551",
+          "kev": false,
+          "epss": 0.449
+        }
+      ]
     },
     "SAP": {
       "count": 0,
@@ -119,52 +129,16 @@
       "items": []
     },
     "VMware": {
-      "count": 24,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-123903",
-          "title": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.…",
-          "date": "2026-11-26",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-          "kev": false,
-          "epss": 20.709
-        },
-        {
-          "id": "CVE-2026-123910",
-          "title": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.…",
-          "date": "2026-11-26",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
-          "kev": false,
-          "epss": 1.406
-        },
-        {
-          "id": "CVE-2026-123911",
-          "title": "ESX contains a use-after-free vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions:…",
-          "date": "2026-11-26",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
-          "kev": false,
-          "epss": 1.406
-        },
-        {
-          "id": "CVE-2026-123912",
-          "title": "VMware ESXi, Workstation, and Fusion contain an out-of-bounds write vulnerability in the XHCI USB controller. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base…",
-          "date": "2026-11-26",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
-          "kev": false,
-          "epss": 0.524
-        },
-        {
-          "id": "CVE-2026-123904",
-          "title": "VMware vCenter contains an arbitrary file write vulnerability while processing certain archives. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 7.5.…",
-          "date": "2026-11-26",
+          "id": "CVE-2026-105917",
+          "title": "File Permission Vulnerability in RV3000 Log Monitor for VMware. This issue affects RV3000 Log Monitor for VMware(CIM): before 98-09; RV3000 Log Monitor for VMware: before 97-05.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123904",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105917",
           "kev": false,
-          "epss": 1.167
+          "epss": 0.23800000000000002
         }
       ]
     },
@@ -173,52 +147,52 @@
       "items": []
     },
     "Dell": {
-      "count": 141,
+      "count": 125,
       "items": [
         {
-          "id": "CVE-2026-80286",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file…",
-          "date": "2026-11-25",
+          "id": "CVE-2026-80268",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Exposure of Resource to Wrong Sphere vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Remote execution.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80286",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80268",
           "kev": false,
-          "epss": 0.244
+          "epss": 0.28300000000000003
         },
         {
-          "id": "CVE-2026-80287",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An attacker with local access could potentially exploit this vulnerability, leading to unauthorized access to system…",
-          "date": "2026-11-25",
+          "id": "CVE-2026-80448",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80287",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80448",
           "kev": false,
-          "epss": 0.329
+          "epss": 0.191
         },
         {
-          "id": "CVE-2026-80291",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. A local attacker could potentially exploit this vulnerability, leading to unauthorized access to sensitive data, modification…",
-          "date": "2026-11-25",
+          "id": "CVE-2026-80450",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Elevation of privileges and Remote execution.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80291",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80450",
           "kev": false,
-          "epss": 0.307
+          "epss": 0.168
         },
         {
-          "id": "CVE-2026-80296",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Path Traversal vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file access, modification, or disruption of…",
-          "date": "2026-11-25",
+          "id": "CVE-2026-80451",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic Key vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Remote execution.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80296",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80451",
           "kev": false,
-          "epss": 0.22100000000000003
+          "epss": 0.28800000000000003
         },
         {
-          "id": "CVE-2026-80297",
-          "title": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains a Path Traversal vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to unauthorized file access, modification, or disruption of…",
-          "date": "2026-11-25",
+          "id": "CVE-2026-80453",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Download of Code Without Integrity Check vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-11-27",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80297",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80453",
           "kev": false,
-          "epss": 0.22100000000000003
+          "epss": 0.147
         }
       ]
     },
