@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:54:14.561Z",
+  "generatedAt": "2026-12-04T17:46:03.815Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,11 +12,11 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "COP31: After Antalya, the Economy Leads",
-      "date": "2026-12-03",
-      "summary": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
-      "category": "patch",
-      "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+      "date": "2026-12-04",
+      "summary": "The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.",
+      "category": "feature",
+      "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
       "count7d": 7
     },
     "Veeam": {
@@ -30,12 +30,12 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-      "date": "2026-12-03",
-      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds…",
-      "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-      "count7d": 5
+      "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+      "date": "2026-12-04",
+      "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details section of this advisory.&nbsp; For additional information on these vulnerabilities in ClamAV, see the&nbsp; ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that address these vulnerabilities. Notes: The Security Impact Rating…",
+      "category": "patch",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "count7d": 6
     },
     "VMware": {
       "vendor": "VMware",
@@ -57,39 +57,39 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Tokens Are Getting Cheaper. Your Bill Isn't 4 Ways to Take Control",
-      "date": "2026-12-03",
-      "summary": "Cheaper tokens don’t guarantee lower AI costs. Learn four practical ways to control spending as agentic AI pilots scale.",
+      "title": "Mission First: Turning Technology into Capability",
+      "date": "2026-12-04",
+      "summary": "Highlights from AUSA on turning technology, data and infrastructure into operational capability across core, edge and disconnected mission environments.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/tokens-are-getting-cheaper-your-bill-isn-t-4-ways-to-take-control",
-      "count7d": 16
+      "url": "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
+      "count7d": 20
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Turning AI experimentation into measurable value: lessons from two Lenovo 360 Partners",
-      "date": "2026-12-03",
-      "summary": "Econocom and AMSYS show what's possible when AI investment is tied to a defined outcome and delivered by a partner with the right expertise and support.",
+      "title": "Powering the tournament, transforming the broadcast: Lenovo earns two SportsPro Gold Awards",
+      "date": "2026-12-04",
+      "summary": "Lenovo was named Best Tech Company and also recognized for Best Use of AI for the Referee View at the FIFA World Cup 2026.",
       "category": "feature",
-      "url": "https://news.lenovo.com/ai-experimentation-measurable-value-360-partners/",
-      "count7d": 7
+      "url": "https://news.lenovo.com/tournament-broadcast-sportspro-gold-awards-fifa/",
+      "count7d": 8
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Java4Shell Vulnerability - CVE-2026-114938",
-      "date": "2026-11-18",
-      "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this…",
+      "title": "Double free in signal handler",
+      "date": "2026-10-13",
+      "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-12-04 00:00:00",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
       "count7d": 1
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
-      "date": "2026-12-03",
+      "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+      "date": "2026-12-04",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
-      "count7d": 8
+      "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+      "count7d": 9
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -111,7 +111,8 @@
           "date": "2026-12-04",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
-          "kev": false
+          "kev": false,
+          "epss": 1.145
         },
         {
           "id": "CVE-2026-142551",
@@ -133,7 +134,8 @@
           "date": "2026-12-04",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
-          "kev": false
+          "kev": false,
+          "epss": 1.391
         }
       ]
     },
@@ -146,7 +148,8 @@
           "date": "2026-12-03",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
-          "kev": false
+          "kev": false,
+          "epss": 0.967
         },
         {
           "id": "CVE-2026-107664",
@@ -154,7 +157,8 @@
           "date": "2026-12-03",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107664",
-          "kev": false
+          "kev": false,
+          "epss": 0.22599999999999998
         },
         {
           "id": "CVE-2026-107665",
@@ -162,7 +166,8 @@
           "date": "2026-12-03",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107665",
-          "kev": false
+          "kev": false,
+          "epss": 0.215
         },
         {
           "id": "CVE-2026-107666",
@@ -170,7 +175,8 @@
           "date": "2026-12-03",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107666",
-          "kev": false
+          "kev": false,
+          "epss": 0.23900000000000002
         },
         {
           "id": "CVE-2026-107667",
@@ -178,7 +184,8 @@
           "date": "2026-12-03",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107667",
-          "kev": false
+          "kev": false,
+          "epss": 0.14200000000000002
         }
       ]
     },
@@ -195,52 +202,52 @@
       "items": []
     },
     "Dell": {
-      "count": 124,
+      "count": 81,
       "items": [
         {
-          "id": "CVE-2026-80268",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Exposure of Resource to Wrong Sphere vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Remote execution.",
-          "date": "2026-11-27",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80268",
+          "id": "CVE-2026-81068",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
+          "date": "2026-11-30",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81068",
           "kev": false,
-          "epss": 0.28300000000000003
+          "epss": 0.402
         },
         {
-          "id": "CVE-2026-80448",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-          "date": "2026-11-27",
+          "id": "CVE-2026-81057",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Privilege Management vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
+          "date": "2026-11-30",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80448",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81057",
           "kev": false,
-          "epss": 0.191
+          "epss": 0.19499999999999998
         },
         {
-          "id": "CVE-2026-80450",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Elevation of privileges and Remote execution.",
-          "date": "2026-11-27",
+          "id": "CVE-2026-81060",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. A low privileged local attacker could potentially exploit this vulnerability,…",
+          "date": "2026-11-30",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80450",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81060",
           "kev": false,
-          "epss": 0.168
+          "epss": 0.258
         },
         {
-          "id": "CVE-2026-80451",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic Key vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Remote execution.",
-          "date": "2026-11-27",
+          "id": "CVE-2026-81062",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability,…",
+          "date": "2026-11-30",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80451",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81062",
           "kev": false,
-          "epss": 0.28800000000000003
+          "epss": 0.327
         },
         {
-          "id": "CVE-2026-80453",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Download of Code Without Integrity Check vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-          "date": "2026-11-27",
+          "id": "CVE-2026-81066",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability,…",
+          "date": "2026-11-30",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80453",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81066",
           "kev": false,
-          "epss": 0.147
+          "epss": 0.362
         }
       ]
     },
