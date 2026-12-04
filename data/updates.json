@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T15:40:32.110Z",
+  "generatedAt": "2026-12-04T08:54:14.561Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
-      "date": "2026-12-02",
-      "summary": "Updated FAQ information. This is an informational change only.",
+      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+      "date": "2026-12-03",
+      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
-      "count7d": 5
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+      "count7d": 8
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
       "category": "patch",
       "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
-      "count7d": 9
+      "count7d": 7
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -30,21 +30,21 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
       "date": "2026-12-03",
-      "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software…",
-      "category": "patch",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
-      "count7d": 4
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds…",
+      "category": "critical",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+      "count7d": 5
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始",
-      "date": "2026-12-03",
-      "summary": "VMware Cloud Foundation（VCF）9.1.2 により、vSAN にネイティブの S3 互換オブジェクトストレージが導入されます。ブロック、ファイル、オブジェクトのすべてが VMware Cloud Foundation の vSAN コンポーネントの一部となったことで、インフラストラクチャチームは既存の vSAN への投資を活かし、S3 互換オブジェクトストレージを用いてクラウドネイティブアプリケーションや AI ワークロードをサポートできるようになります。この機能は VCF ライセンスに含まれており、お客様がすでに所有している vSAN ハードウェア上で動作し、VCF Automation を通じて導入初日（Day 1）からマルチテナンシーを備えたセルフサービス形式のバケットプロビジョニングを開発者に提供します。 ストレージ環境の統合を進める IT リーダーにとっては、管理すべき新たなサイロ（孤立したシステム）が増えるのではなく、統合プラットフォームの 1 機能として「第 3 のストレージタイプ」が手に入ることを意味します。IT 部門の意思決定者にとっては調達・電力供給・運用すべきアプライアンスが 1 つ減り、管理者にとっては 2 つも 3 つもあった管理プレーンが 1 つに集約されます。 オンプレミスのオブジェクトストレージが今求められる理由 現在生成されるデータの大多数は非構造化データであるため、今後ファイルストレージおよびオブジェクトストレージの需要は力強く成長していく見込みです。急成長を遂げているクラウドネイティブアプリケーションと AI プロジェクトは、どちらもオブジェクトストレージを大量に消費します。Broadcom では、セキュリティ、コンプライアンス、統制、そしてコストの観点から、VCF ベースのプライベートクラウド上でクラウドネイティブアプリケーションや AI プロジェクトを採用するお客様が増えていることを実感しています。 オブジェクトストレージの需要はパブリッククラウドに限定されたものではありません。オンプレミスの AI ワークロードに対する強い需要を反映し、オンプレミスのオブジェクトストレージ市場も急速に拡大しています。 VCF 9.1.2 が提供する基盤的なオブジェクトストレージ機能 &#8230; Continued The post vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始 appeared first on VMware Blogs .",
+      "title": "VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood",
+      "date": "2026-12-04",
+      "summary": "Series · Part 4 of 6 The VCF 9.1 VPC Networking Mental Model 1VCF 9.1 VPC Networking, Part 1: From External Connection to VPC 2VCF 9.1 VPC Networking, Part 2: IP Blocks, External Connections, Transit Gateways, Subnets, and NAT 3VCF 9.1 VPC Networking, Part 3: The Distributed Transit Gateway 4VCF 9.1 VPC Networking, Part 4: &#8230; Continued The post VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood appeared first on VMware Blogs .",
       "category": "feature",
-      "url": "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html",
-      "count7d": 7
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood/",
+      "count7d": 8
     },
     "AWS": {
       "vendor": "AWS",
@@ -57,12 +57,12 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "How Ramya Grew From Manufacturing Into Data Science",
+      "title": "Tokens Are Getting Cheaper. Your Bill Isn't 4 Ways to Take Control",
       "date": "2026-12-03",
-      "summary": "Ramya shares how she moved from manufacturing into data science at Dell Technologies through curiosity, mentorship and graduate study.",
+      "summary": "Cheaper tokens don’t guarantee lower AI costs. Learn four practical ways to control spending as agentic AI pilots scale.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/how-ramya-grew-from-manufacturing-into-data-science",
-      "count7d": 14
+      "url": "https://www.dell.com/en-us/blog/tokens-are-getting-cheaper-your-bill-isn-t-4-ways-to-take-control",
+      "count7d": 16
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -84,27 +84,35 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+      "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
       "date": "2026-12-03",
       "summary": "",
-      "category": "patch",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
-      "count7d": 6
+      "category": "feature",
+      "url": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+      "count7d": 8
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
-      "title": "The Mythos moment is coming for Cryptography. Get ready for what’s next.",
-      "date": "2026-12-01",
-      "summary": "AI is solving problems we assumed were out of reach. Give a frontier model enough compute and enough persistence, and problems long thought too hard for the human mind start to give &#8230; The post The Mythos moment is coming for Cryptography. Get ready for what’s next. appeared first on Palo Alto Networks Blog .",
+      "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
+      "date": "2026-12-03",
+      "summary": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in &#8230; The post Securing Critical National Infrastructure in the Age of Hybrid Warfare appeared first on Palo Alto Networks Blog .",
       "category": "feature",
-      "url": "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/",
-      "count7d": 1
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
+      "count7d": 2
     }
   },
   "nvd": {
     "Microsoft": {
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "id": "CVE-2026-118743",
+          "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+          "date": "2026-12-04",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
+          "kev": false
+        },
         {
           "id": "CVE-2026-142551",
           "title": "JWTKit is a Swift library for signing and verifying JSON Web Tokens. From 4.0.0 until 5.8.0, JWTSigner.verify() in Sources/JWTKit/JWTSigner.swift invokes payload verification after validating the JWS signature, but AppleIdentityToken, GoogleIdentityToken, and MicrosoftIdentityToken in Sources/JWTKit/Vendor/AppleIdentityToken.swift, Sources/JWTKit/Vendor/GoogleIdentityToken.swift,…",
@@ -117,37 +125,77 @@
       ]
     },
     "SAP": {
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "id": "CVE-2026-133300",
+          "title": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+          "date": "2026-12-04",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
+          "kev": false
+        }
+      ]
     },
     "Veeam": {
-      "count": 0,
-      "items": []
+      "count": 28,
+      "items": [
+        {
+          "id": "CVE-2026-105479",
+          "title": "A vulnerability in the Veeam Updater component of Veeam Backup & Replication on Linux-based backup servers and the Veeam Software Appliance allows an attacker who holds an Updater token to execute arbitrary commands as root.…",
+          "date": "2026-12-03",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-107664",
+          "title": "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to escalate privileges to the Veeam ONE service account. The log collection…",
+          "date": "2026-12-03",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107664",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-107665",
+          "title": "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitrary code as the Veeam ONE service account after the service restarts.",
+          "date": "2026-12-03",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107665",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-107666",
+          "title": "A vulnerability allowing a low-privileged local user to write arbitrary files with the privileges of the Veeam ONE service account, which can be leveraged to execute arbitrary code as that account.",
+          "date": "2026-12-03",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107666",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-107667",
+          "title": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account by supplying a modified satellite package that the service installs and runs.",
+          "date": "2026-12-03",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107667",
+          "kev": false
+        }
+      ]
     },
     "Cisco": {
       "count": 0,
       "items": []
     },
     "VMware": {
-      "count": 1,
-      "items": [
-        {
-          "id": "CVE-2026-105917",
-          "title": "File Permission Vulnerability in RV3000 Log Monitor for VMware. This issue affects RV3000 Log Monitor for VMware(CIM): before 98-09; RV3000 Log Monitor for VMware: before 97-05.",
-          "date": "2026-11-27",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105917",
-          "kev": false,
-          "epss": 0.23800000000000002
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "AWS": {
       "count": 0,
       "items": []
     },
     "Dell": {
-      "count": 125,
+      "count": 124,
       "items": [
         {
           "id": "CVE-2026-80268",
