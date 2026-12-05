@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T00:42:11.488Z",
+  "generatedAt": "2026-12-05T08:50:42.194Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-      "date": "2026-12-03",
-      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+      "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+      "date": "2026-12-05",
+      "summary": "Information published.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-      "count7d": 8
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+      "count7d": 12
     },
     "SAP": {
       "vendor": "SAP",
