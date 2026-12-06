@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T06:10:15.201Z",
+  "generatedAt": "2026-12-06T15:54:10.698Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-      "date": "2026-12-05",
+      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+      "date": "2026-12-06",
       "summary": "Information published.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-      "count7d": 12
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+      "count7d": 32
     },
     "SAP": {
       "vendor": "SAP",
