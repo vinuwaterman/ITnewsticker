@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-07T04:03:03.952Z",
+  "generatedAt": "2026-12-07T15:59:41.928Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
-      "date": "2026-12-06",
+      "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
+      "date": "2026-12-07",
       "summary": "Information published.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
-      "count7d": 32
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
+      "count7d": 36
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
-      "date": "2026-12-04",
-      "summary": "The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.",
+      "title": "Keeping SAP&#8217;s Background Processes Running",
+      "date": "2026-12-07",
+      "summary": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
-      "count7d": 5
+      "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+      "count7d": 8
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Your ATO assumes Kubernetes recovery works. Can your mission owners prove it?",
-      "date": "2026-12-03",
-      "summary": "Every Authority to Operate (ATO) decision runs through the same chain of accountability. The Authorizing Official (AO) accepts the risk and signs the ATO. The Mission Application Owner is responsible for the application’s operation and answers to the AO when something breaks. The Assessor independently evaluates whether the controls, including recovery, actually work as documented. And the Platform Engineering Team builds and maintains the infrastructure that makes all of it possible. When any one of these stakeholders asks “can we…",
+      "title": "Here’s to the people who made nothing happen",
+      "date": "2026-12-07",
+      "summary": "We celebrate those who keep their companies’ data safe and their operations running smoothly. Even when nobody else notices. The post Here’s to the people who made nothing happen appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/kubernetes-restore-testing-ato.html",
+      "url": "https://www.veeam.com/blog/we-see-you-it-security-teams.html",
       "count7d": 5
     },
     "Cisco": {
@@ -57,21 +57,21 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Mission First: Turning Technology into Capability",
-      "date": "2026-12-04",
-      "summary": "Highlights from AUSA on turning technology, data and infrastructure into operational capability across core, edge and disconnected mission environments.",
-      "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
-      "count7d": 16
+      "title": "Advancing Safety, Security, and Operational Intelligence with Fogsphere and Dell",
+      "date": "2026-12-07",
+      "summary": "Learn how Fogsphere on Dell AI Factory with NVIDIA uses edge vision AI and workflows to support safety, security and operational event detection and response.",
+      "category": "patch",
+      "url": "https://www.dell.com/en-us/blog/advancing-safety-security-and-operational-intelligence-with-fogsphere-and-dell",
+      "count7d": 19
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Powering the tournament, transforming the broadcast: Lenovo earns two SportsPro Gold Awards",
-      "date": "2026-12-04",
-      "summary": "Lenovo was named Best Tech Company and also recognized for Best Use of AI for the Referee View at the FIFA World Cup 2026.",
+      "title": "A guide to local, cloud, and Hybrid AI",
+      "date": "2026-12-07",
+      "summary": "From on-device intelligence to cloud-powered capabilities, different AI experiences can be used for your data, devices, and daily workflow.",
       "category": "feature",
-      "url": "https://news.lenovo.com/tournament-broadcast-sportspro-gold-awards-fifa/",
-      "count7d": 7
+      "url": "https://news.lenovo.com/guide-to-local-cloud-and-hybrid-ai/",
+      "count7d": 8
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
-      "date": "2026-12-04",
+      "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+      "date": "2026-12-07",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-      "count7d": 8
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+      "count7d": 10
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -143,7 +143,8 @@
           "date": "2026-12-07",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143612",
-          "kev": false
+          "kev": false,
+          "epss": 0.213
         }
       ]
     },
@@ -210,52 +211,52 @@
       "items": []
     },
     "Dell": {
-      "count": 108,
+      "count": 92,
       "items": [
         {
-          "id": "CVE-2026-81068",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
-          "date": "2026-11-30",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81068",
+          "id": "CVE-2026-81084",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Validation of Certificate with Host Mismatch vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
+          "date": "2026-12-02",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81084",
           "kev": false,
-          "epss": 0.402
+          "epss": 0.315
         },
         {
-          "id": "CVE-2026-81057",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Privilege Management vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
-          "date": "2026-11-30",
+          "id": "CVE-2026-81086",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authorization vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
+          "date": "2026-12-02",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81057",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81086",
           "kev": false,
-          "epss": 0.19499999999999998
+          "epss": 0.22899999999999998
         },
         {
-          "id": "CVE-2026-81060",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. A low privileged local attacker could potentially exploit this vulnerability,…",
-          "date": "2026-11-30",
+          "id": "CVE-2026-81087",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-12-02",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81060",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81087",
           "kev": false,
-          "epss": 0.258
+          "epss": 0.219
         },
         {
-          "id": "CVE-2026-81062",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability,…",
-          "date": "2026-11-30",
+          "id": "CVE-2026-81075",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Server-side request forgery.",
+          "date": "2026-12-01",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81062",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81075",
           "kev": false,
-          "epss": 0.327
+          "epss": 0.22899999999999998
         },
         {
-          "id": "CVE-2026-81066",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability,…",
-          "date": "2026-11-30",
+          "id": "CVE-2026-81077",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-12-01",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81066",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81077",
           "kev": false,
-          "epss": 0.362
+          "epss": 0.257
         }
       ]
     },
@@ -264,7 +265,7 @@
       "items": []
     },
     "Lenovo": {
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "id": "CVE-2026-143626",
@@ -272,16 +273,8 @@
           "date": "2026-12-07",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143626",
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-99936",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: ufs: core: Fix a deadlock between clock scaling and device commands Since commit 08b12cda6c44 (\"scsi: ufs: core: Switch to scsi_get_internal_cmd()\"), device management commands go…",
-          "date": "2026-11-30",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99936",
           "kev": false,
-          "epss": 0.318
+          "epss": 0.20600000000000002
         }
       ]
     },
