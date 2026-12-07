@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:40:13.909Z",
+  "generatedAt": "2026-12-07T04:03:03.952Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -17,7 +17,7 @@
       "summary": "The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
-      "count7d": 7
+      "count7d": 5
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -44,7 +44,7 @@
       "summary": "Frontier AI Just Fast-tracked the PQC Rollout Frontier AI does it again! On December 2, 2026, the U.S. National Security Agency (NSA) issued an urgent Cybersecurity Advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), directing organizations to accelerate their transition to National Institute of Standards and Technology (NIST) PQC standards without delay. Because SSL/TLS underpins &#8230; Continued The post Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi appeared first on VMware Blogs .",
       "category": "patch",
       "url": "https://blogs.vmware.com/load-balancing/2026/12/04/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi/",
-      "count7d": 10
+      "count7d": 9
     },
     "AWS": {
       "vendor": "AWS",
@@ -62,7 +62,7 @@
       "summary": "Highlights from AUSA on turning technology, data and infrastructure into operational capability across core, edge and disconnected mission environments.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
-      "count7d": 20
+      "count7d": 16
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,7 +71,7 @@
       "summary": "Lenovo was named Best Tech Company and also recognized for Best Use of AI for the Referee View at the FIFA World Cup 2026.",
       "category": "feature",
       "url": "https://news.lenovo.com/tournament-broadcast-sportspro-gold-awards-fifa/",
-      "count7d": 8
+      "count7d": 7
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-      "count7d": 9
+      "count7d": 8
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -126,7 +126,7 @@
       ]
     },
     "SAP": {
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "CVE-2026-133300",
@@ -136,6 +136,14 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
           "kev": false,
           "epss": 1.4989999999999999
+        },
+        {
+          "id": "CVE-2026-143612",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: fgraph: Allocate shadow stacks inline with GFP_NOWAIT When ftrace graphing is turned on, all tasks in the system missing return stack page are assigned one.…",
+          "date": "2026-12-07",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143612",
+          "kev": false
         }
       ]
     },
@@ -256,8 +264,16 @@
       "items": []
     },
     "Lenovo": {
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "id": "CVE-2026-143626",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: ASoC: amd: acp: fix PDM ring buffer address on ACP7.x resume On ACP7.x the DMIC ring buffer lives at ACP7x_DMIC_MEM_WINDOW_START, and acp_dmic_prepare() programs ACP_WOV_RX_RINGBUFADDR accordingly.…",
+          "date": "2026-12-07",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143626",
+          "kev": false
+        },
         {
           "id": "CVE-2026-99936",
           "title": "In the Linux kernel, the following vulnerability has been resolved: scsi: ufs: core: Fix a deadlock between clock scaling and device commands Since commit 08b12cda6c44 (\"scsi: ufs: core: Switch to scsi_get_internal_cmd()\"), device management commands go…",
