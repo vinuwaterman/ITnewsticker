@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:56:28.266Z",
+  "generatedAt": "2026-12-08T16:20:33.817Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,20 +12,20 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "Keeping SAP&#8217;s Background Processes Running",
-      "date": "2026-12-07",
-      "summary": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
+      "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
+      "date": "2026-12-08",
+      "summary": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
-      "count7d": 7
+      "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
+      "count7d": 9
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Here’s to the people who made nothing happen",
-      "date": "2026-12-07",
-      "summary": "We celebrate those who keep their companies’ data safe and their operations running smoothly. Even when nobody else notices. The post Here’s to the people who made nothing happen appeared first on Veeam Software Official Blog .",
+      "title": "Recon for Veeam Infrastructure: Broader threat detection across your critical systems",
+      "date": "2026-12-08",
+      "summary": "Recon for Veeam Infrastructure, powered by Coveware by Veeam, now covers up to 50 endpoints instead of 10, scans each one twice a day, and extends beyond Veeam servers to the other critical systems in your environment. The latest release also refines detection rules to reduce false positives, correlates related events over time to separate failed brute-force noise from a successful break-in, and adds EU data hosting in Frankfurt. The post Recon for Veeam Infrastructure: Broader threat detection across your…",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
+      "url": "https://www.veeam.com/blog/recon-veeam-infrastructure-whats-new.html",
       "count7d": 5
     },
     "Cisco": {
@@ -39,12 +39,12 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect",
-      "date": "2026-12-07",
-      "summary": "Open Source Data Under Pressure: Maintainers, Security, and the AI EffectDecember 16, 2026 @ 1:00 pm ESTRegister Now Artificial intelligence is changing how vulnerabilities are discovered, reported, and fixed, raising fundamental questions for the people maintaining open source data infrastructure. When an AI tool can generate a credible report in minutes, it creates substantial downstream &#8230; Continued The post 12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect appeared first on VMware Blogs .",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect/",
-      "count7d": 7
+      "title": "Introducing the VCF Recovery Coordinator",
+      "date": "2026-12-08",
+      "summary": "During a VCF recovery, there’s plenty to keep track of. Which tasks can run together? What’s still waiting on a dependency? If a task fails, where do you pick up again? The VCF Recovery Coordinator is a PowerShell UI that brings the recovery plan, its inputs and live PowerShell output into one place. You can &#8230; Continued The post Introducing the VCF Recovery Coordinator appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
+      "count7d": 9
     },
     "AWS": {
       "vendor": "AWS",
@@ -57,39 +57,39 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Hybrid Intelligence Takes Center Stage at Ignite 2026",
-      "date": "2026-12-07",
-      "summary": "See what Dell Technologies and Microsoft shared at Ignite 2026, from Dell Private Cloud AI solutions to on-demand sessions on moving AI from pilot to production.",
+      "title": "AI Is Giving Clinicians More Time with Patients",
+      "date": "2026-12-08",
+      "summary": "Learn how Essen University Hospital uses AI to reduce administrative work, bridge language gaps and surface safety-critical patient record details.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/hybrid-intelligence-takes-center-stage-at-ignite-2026",
-      "count7d": 9
+      "url": "https://www.dell.com/en-us/blog/ai-is-giving-clinicians-more-time-with-patients",
+      "count7d": 10
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "A guide to local, cloud, and Hybrid AI",
-      "date": "2026-12-07",
-      "summary": "From on-device intelligence to cloud-powered capabilities, different AI experiences can be used for your data, devices, and daily workflow.",
+      "title": "Power your technical edge: Inside Lenovo 360 Tech Connect Symposium ’26",
+      "date": "2026-12-08",
+      "summary": "From AI economics to the engineering behind liquid cooling, Lenovo’s technical partner community came together in North America and Europe &#038; META to get closer to the decisions shaping customer projects.",
       "category": "feature",
-      "url": "https://news.lenovo.com/guide-to-local-cloud-and-hybrid-ai/",
-      "count7d": 7
+      "url": "https://news.lenovo.com/technical-edge-lenovo-360-tech-connect-symposium-26/",
+      "count7d": 9
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Double free in signal handler",
-      "date": "2026-10-13",
-      "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-12-04 00:00:00",
+      "title": "Java4Shell Vulnerability - CVE-2026-114938",
+      "date": "2026-11-18",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this…",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
       "count7d": 1
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-      "date": "2026-12-07",
+      "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+      "date": "2026-12-08",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-      "count7d": 7
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+      "count7d": 8
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -111,7 +111,8 @@
           "date": "2026-12-07",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-          "kev": true
+          "kev": true,
+          "epss": 3.058
         },
         {
           "id": "CVE-2026-118743",
@@ -128,7 +129,8 @@
           "date": "2026-12-07",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104819",
-          "kev": false
+          "kev": false,
+          "epss": 0.959
         },
         {
           "id": "CVE-2026-142551",
@@ -142,7 +144,7 @@
       ]
     },
     "SAP": {
-      "count": 37,
+      "count": 39,
       "items": [
         {
           "id": "CVE-2026-120161",
@@ -150,7 +152,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
-          "kev": false
+          "kev": false,
+          "epss": 0.729
         },
         {
           "id": "CVE-2026-120166",
@@ -158,7 +161,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-          "kev": false
+          "kev": false,
+          "epss": 0.758
         },
         {
           "id": "CVE-2026-120171",
@@ -166,7 +170,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-          "kev": false
+          "kev": false,
+          "epss": 0.402
         },
         {
           "id": "CVE-2026-120172",
@@ -174,7 +179,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-          "kev": false
+          "kev": false,
+          "epss": 1.08
         },
         {
           "id": "CVE-2026-133300",
@@ -250,7 +256,7 @@
       "items": []
     },
     "Dell": {
-      "count": 92,
+      "count": 82,
       "items": [
         {
           "id": "CVE-2026-81084",
@@ -280,28 +286,37 @@
           "epss": 0.219
         },
         {
-          "id": "CVE-2026-81075",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Server-side request forgery.",
-          "date": "2026-12-01",
+          "id": "CVE-2026-81103",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit…",
+          "date": "2026-12-02",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81075",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81103",
           "kev": false,
-          "epss": 0.22899999999999998
+          "epss": 0.766
         },
         {
-          "id": "CVE-2026-81077",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-          "date": "2026-12-01",
+          "id": "CVE-2026-81105",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-12-02",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81077",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81105",
           "kev": false,
-          "epss": 0.257
+          "epss": 0.22899999999999998
         }
       ]
     },
     "Fortinet": {
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "id": "CVE-2026-126260",
+          "title": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an attacker that can reach…",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
+          "kev": false
+        }
+      ]
     },
     "Lenovo": {
       "count": 1,
@@ -313,7 +328,7 @@
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143626",
           "kev": false,
-          "epss": 0.20600000000000002
+          "epss": 0.198
         }
       ]
     },
