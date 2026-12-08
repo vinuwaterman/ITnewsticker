@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:59:41.928Z",
+  "generatedAt": "2026-12-08T04:56:28.266Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Information published.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
-      "count7d": 36
+      "count7d": 33
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
-      "count7d": 8
+      "count7d": 7
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -25,7 +25,7 @@
       "date": "2026-12-07",
       "summary": "We celebrate those who keep their companies’ data safe and their operations running smoothly. Even when nobody else notices. The post Here’s to the people who made nothing happen appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/we-see-you-it-security-teams.html",
+      "url": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
       "count7d": 5
     },
     "Cisco": {
@@ -35,16 +35,16 @@
       "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered.&nbsp; A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see&nbsp; eMudhra Intermediate CA Compromise and the Cisco Talos blog post Compromised eMudhra intermediate certificates…",
       "category": "critical",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
-      "count7d": 7
+      "count7d": 6
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi",
-      "date": "2026-12-04",
-      "summary": "Frontier AI Just Fast-tracked the PQC Rollout Frontier AI does it again! On December 2, 2026, the U.S. National Security Agency (NSA) issued an urgent Cybersecurity Advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), directing organizations to accelerate their transition to National Institute of Standards and Technology (NIST) PQC standards without delay. Because SSL/TLS underpins &#8230; Continued The post Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi appeared first on VMware Blogs .",
+      "title": "12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect",
+      "date": "2026-12-07",
+      "summary": "Open Source Data Under Pressure: Maintainers, Security, and the AI EffectDecember 16, 2026 @ 1:00 pm ESTRegister Now Artificial intelligence is changing how vulnerabilities are discovered, reported, and fixed, raising fundamental questions for the people maintaining open source data infrastructure. When an AI tool can generate a credible report in minutes, it creates substantial downstream &#8230; Continued The post 12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect appeared first on VMware Blogs .",
       "category": "patch",
-      "url": "https://blogs.vmware.com/load-balancing/2026/12/04/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi/",
-      "count7d": 9
+      "url": "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect/",
+      "count7d": 7
     },
     "AWS": {
       "vendor": "AWS",
@@ -57,12 +57,12 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Advancing Safety, Security, and Operational Intelligence with Fogsphere and Dell",
+      "title": "Hybrid Intelligence Takes Center Stage at Ignite 2026",
       "date": "2026-12-07",
-      "summary": "Learn how Fogsphere on Dell AI Factory with NVIDIA uses edge vision AI and workflows to support safety, security and operational event detection and response.",
-      "category": "patch",
-      "url": "https://www.dell.com/en-us/blog/advancing-safety-security-and-operational-intelligence-with-fogsphere-and-dell",
-      "count7d": 19
+      "summary": "See what Dell Technologies and Microsoft shared at Ignite 2026, from Dell Private Cloud AI solutions to on-demand sessions on moving AI from pilot to production.",
+      "category": "feature",
+      "url": "https://www.dell.com/en-us/blog/hybrid-intelligence-takes-center-stage-at-ignite-2026",
+      "count7d": 9
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,7 +71,7 @@
       "summary": "From on-device intelligence to cloud-powered capabilities, different AI experiences can be used for your data, devices, and daily workflow.",
       "category": "feature",
       "url": "https://news.lenovo.com/guide-to-local-cloud-and-hybrid-ai/",
-      "count7d": 8
+      "count7d": 7
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-      "count7d": 10
+      "count7d": 7
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -98,13 +98,21 @@
       "summary": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in &#8230; The post Securing Critical National Infrastructure in the Age of Hybrid Warfare appeared first on Palo Alto Networks Blog .",
       "category": "feature",
       "url": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
-      "count7d": 2
+      "count7d": 1
     }
   },
   "nvd": {
     "Microsoft": {
-      "count": 2,
+      "count": 4,
       "items": [
+        {
+          "id": "CVE-2026-145693",
+          "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+          "date": "2026-12-07",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+          "kev": true
+        },
         {
           "id": "CVE-2026-118743",
           "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
@@ -113,6 +121,14 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
           "kev": false,
           "epss": 1.145
+        },
+        {
+          "id": "CVE-2026-104819",
+          "title": "Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. From 2.6.0 until 2.11.1, the large-file shared-string path calls getFromStringItem() in rows.go with an index parsed from an untrusted workbook, but checks…",
+          "date": "2026-12-07",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104819",
+          "kev": false
         },
         {
           "id": "CVE-2026-142551",
@@ -126,8 +142,40 @@
       ]
     },
     "SAP": {
-      "count": 2,
+      "count": 37,
       "items": [
+        {
+          "id": "CVE-2026-120161",
+          "title": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request…",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-120166",
+          "title": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript…",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-120171",
+          "title": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content,…",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-120172",
+          "title": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in…",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
+          "kev": false
+        },
         {
           "id": "CVE-2026-133300",
           "title": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
@@ -136,15 +184,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
           "kev": false,
           "epss": 1.4989999999999999
-        },
-        {
-          "id": "CVE-2026-143612",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: fgraph: Allocate shadow stacks inline with GFP_NOWAIT When ftrace graphing is turned on, all tasks in the system missing return stack page are assigned one.…",
-          "date": "2026-12-07",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143612",
-          "kev": false,
-          "epss": 0.213
         }
       ]
     },
