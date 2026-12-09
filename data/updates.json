@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:01:58.050Z",
+  "generatedAt": "2026-12-09T14:41:20.979Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,20 +12,20 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
-      "date": "2026-12-08",
-      "summary": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
+      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+      "date": "2026-12-09",
+      "summary": "Joint customers have a production-ready path to accelerate their migration programs.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
-      "count7d": 8
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "count7d": 12
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Recon for Veeam Infrastructure: Broader threat detection across your critical systems",
-      "date": "2026-12-08",
-      "summary": "Recon for Veeam Infrastructure, powered by Coveware by Veeam, now covers up to 50 endpoints instead of 10, scans each one twice a day, and extends beyond Veeam servers to the other critical systems in your environment. The latest release also refines detection rules to reduce false positives, correlates related events over time to separate failed brute-force noise from a successful break-in, and adds EU data hosting in Frankfurt. The post Recon for Veeam Infrastructure: Broader threat detection across your…",
-      "category": "feature",
-      "url": "https://www.veeam.com/blog/recon-veeam-infrastructure-whats-new.html",
+      "title": "Resilience inside your security stack: Veeam&#8217;s Q4 Innovation Pulse",
+      "date": "2026-12-09",
+      "summary": "In minutes, an AI agent can change thousands of files. Was it a mistake or an attack? The post Resilience inside your security stack: Veeam&#8217;s Q4 Innovation Pulse appeared first on Veeam Software Official Blog .",
+      "category": "patch",
+      "url": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
       "count7d": 5
     },
     "Cisco": {
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
+      "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
       "date": "2026-12-09",
-      "summary": "In today&#8217;s regulatory environment, from financial institutions running multi-hundred-terabyte trading platforms to government agencies adhering to strict standards like FIPS 140-3 and PCI DSS 4.0, data-at-rest encryption is no longer optional. Yet securing an enterprise analytical database has often meant one of two compromises: rewriting applications to manually encrypt and decrypt columns with functions such &#8230; Continued The post Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum appeared first on VMware Blogs .",
+      "summary": "If you are planning an upgrade or patch to VMware Cloud Foundation (VCF) 9.1.2, the first questions that usually come up are: &#8220;How do I upgrade from my current version to VCF 9.1.2?&#8221; &#8220;What is the exact upgrade sequence for my environment?&#8221; Instead of manually piecing together release notes, interoperability matrices, and multiple articles or &#8230; Continued The post Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence appeared first on VMware Blogs .",
       "category": "patch",
-      "url": "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum/",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
       "count7d": 10
     },
     "AWS": {
@@ -66,12 +66,12 @@
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Power your technical edge: Inside Lenovo 360 Tech Connect Symposium ’26",
-      "date": "2026-12-08",
-      "summary": "From AI economics to the engineering behind liquid cooling, Lenovo’s technical partner community came together in North America and Europe &#038; META to get closer to the decisions shaping customer projects.",
+      "title": "AI-capable isn&#8217;t enough: why the next generation of devices must be AI-native",
+      "date": "2026-12-09",
+      "summary": "Luca Rossi shares four principles for the next Generation of AI-native devices.",
       "category": "feature",
-      "url": "https://news.lenovo.com/technical-edge-lenovo-360-tech-connect-symposium-26/",
-      "count7d": 6
+      "url": "https://news.lenovo.com/ai-capable-next-generation-devices-must-be-ai-native/",
+      "count7d": 7
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-      "date": "2026-12-08",
+      "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+      "date": "2026-12-09",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-      "count7d": 8
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+      "count7d": 10
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -111,7 +111,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-          "kev": false
+          "kev": false,
+          "epss": 5.54
         },
         {
           "id": "CVE-2026-145693",
@@ -137,7 +138,8 @@
           "date": "2026-12-08",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118155",
-          "kev": false
+          "kev": false,
+          "epss": 0.8670000000000001
         },
         {
           "id": "CVE-2026-122185",
@@ -145,7 +147,8 @@
           "date": "2026-12-08",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122185",
-          "kev": false
+          "kev": false,
+          "epss": 0.666
         }
       ]
     },
@@ -168,7 +171,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
           "kev": false,
-          "epss": 0.758
+          "epss": 0.95
         },
         {
           "id": "CVE-2026-120171",
@@ -177,7 +180,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
           "kev": false,
-          "epss": 0.402
+          "epss": 0.598
         },
         {
           "id": "CVE-2026-120172",
@@ -262,52 +265,52 @@
       "items": []
     },
     "Dell": {
-      "count": 83,
+      "count": 45,
       "items": [
         {
-          "id": "CVE-2026-81084",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Validation of Certificate with Host Mismatch vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
-          "date": "2026-12-02",
+          "id": "CVE-2026-81147",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Argument Delimiters in a Command ('Argument Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading…",
+          "date": "2026-12-05",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81084",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81147",
           "kev": false,
-          "epss": 0.315
+          "epss": 0.309
         },
         {
-          "id": "CVE-2026-81086",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authorization vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
-          "date": "2026-12-02",
+          "id": "CVE-2026-81133",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges and Remote execution.",
+          "date": "2026-12-04",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81086",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81133",
           "kev": false,
-          "epss": 0.22899999999999998
+          "epss": 0.231
         },
         {
-          "id": "CVE-2026-81087",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-          "date": "2026-12-02",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81087",
-          "kev": false,
-          "epss": 0.219
-        },
-        {
-          "id": "CVE-2026-81103",
+          "id": "CVE-2026-81135",
           "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit…",
-          "date": "2026-12-02",
+          "date": "2026-12-04",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81103",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81135",
           "kev": false,
-          "epss": 0.766
+          "epss": 0.823
         },
         {
-          "id": "CVE-2026-81105",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-          "date": "2026-12-02",
+          "id": "CVE-2026-81136",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Information disclosure.",
+          "date": "2026-12-04",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81105",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81136",
           "kev": false,
-          "epss": 0.22899999999999998
+          "epss": 0.32
+        },
+        {
+          "id": "CVE-2026-81137",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Command execution.",
+          "date": "2026-12-04",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81137",
+          "kev": false,
+          "epss": 0.6649999999999999
         }
       ]
     },
@@ -320,7 +323,8 @@
           "date": "2026-12-08",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
-          "kev": false
+          "kev": false,
+          "epss": 0.8540000000000001
         }
       ]
     },
