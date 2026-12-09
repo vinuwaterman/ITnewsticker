@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T16:20:33.817Z",
+  "generatedAt": "2026-12-09T02:01:58.050Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
-      "date": "2026-12-07",
-      "summary": "Information published.",
+      "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
+      "date": "2026-12-08",
+      "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
-      "count7d": 33
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
+      "count7d": 1561
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
-      "count7d": 9
+      "count7d": 8
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -30,21 +30,21 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
-      "date": "2026-12-04",
-      "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered.&nbsp; A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see&nbsp; eMudhra Intermediate CA Compromise and the Cisco Talos blog post Compromised eMudhra intermediate certificates…",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-08",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
-      "count7d": 6
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "count7d": 5
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Introducing the VCF Recovery Coordinator",
-      "date": "2026-12-08",
-      "summary": "During a VCF recovery, there’s plenty to keep track of. Which tasks can run together? What’s still waiting on a dependency? If a task fails, where do you pick up again? The VCF Recovery Coordinator is a PowerShell UI that brings the recovery plan, its inputs and live PowerShell output into one place. You can &#8230; Continued The post Introducing the VCF Recovery Coordinator appeared first on VMware Blogs .",
-      "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
-      "count7d": 9
+      "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
+      "date": "2026-12-09",
+      "summary": "In today&#8217;s regulatory environment, from financial institutions running multi-hundred-terabyte trading platforms to government agencies adhering to strict standards like FIPS 140-3 and PCI DSS 4.0, data-at-rest encryption is no longer optional. Yet securing an enterprise analytical database has often meant one of two compromises: rewriting applications to manually encrypt and decrypt columns with functions such &#8230; Continued The post Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum appeared first on VMware Blogs .",
+      "category": "patch",
+      "url": "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum/",
+      "count7d": 10
     },
     "AWS": {
       "vendor": "AWS",
@@ -71,7 +71,7 @@
       "summary": "From AI economics to the engineering behind liquid cooling, Lenovo’s technical partner community came together in North America and Europe &#038; META to get closer to the decisions shaping customer projects.",
       "category": "feature",
       "url": "https://news.lenovo.com/technical-edge-lenovo-360-tech-connect-symposium-26/",
-      "count7d": 9
+      "count7d": 6
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -103,8 +103,16 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 4,
+      "count": 356,
       "items": [
+        {
+          "id": "CVE-2026-118158",
+          "title": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+          "date": "2026-12-08",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
+          "kev": false
+        },
         {
           "id": "CVE-2026-145693",
           "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
@@ -124,22 +132,20 @@
           "epss": 1.145
         },
         {
-          "id": "CVE-2026-104819",
-          "title": "Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. From 2.6.0 until 2.11.1, the large-file shared-string path calls getFromStringItem() in rows.go with an index parsed from an untrusted workbook, but checks…",
-          "date": "2026-12-07",
+          "id": "CVE-2026-118155",
+          "title": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+          "date": "2026-12-08",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104819",
-          "kev": false,
-          "epss": 0.959
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118155",
+          "kev": false
         },
         {
-          "id": "CVE-2026-142551",
-          "title": "JWTKit is a Swift library for signing and verifying JSON Web Tokens. From 4.0.0 until 5.8.0, JWTSigner.verify() in Sources/JWTKit/JWTSigner.swift invokes payload verification after validating the JWS signature, but AppleIdentityToken, GoogleIdentityToken, and MicrosoftIdentityToken in Sources/JWTKit/Vendor/AppleIdentityToken.swift, Sources/JWTKit/Vendor/GoogleIdentityToken.swift,…",
-          "date": "2026-12-02",
+          "id": "CVE-2026-122185",
+          "title": "Improper validation of certificate with host mismatch in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.",
+          "date": "2026-12-08",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551",
-          "kev": false,
-          "epss": 0.449
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122185",
+          "kev": false
         }
       ]
     },
@@ -256,7 +262,7 @@
       "items": []
     },
     "Dell": {
-      "count": 82,
+      "count": 83,
       "items": [
         {
           "id": "CVE-2026-81084",
