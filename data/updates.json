@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-09T14:41:20.979Z",
+  "generatedAt": "2026-12-10T05:32:17.101Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
-      "date": "2026-12-08",
-      "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
+      "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "date": "2026-12-09",
+      "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-      "count7d": 1561
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+      "count7d": 1562
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+      "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
       "date": "2026-12-09",
-      "summary": "Joint customers have a production-ready path to accelerate their migration programs.",
+      "summary": "WALLDORF — The company now has a scalable, data-driven system.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
-      "count7d": 12
+      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+      "count7d": 11
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Resilience inside your security stack: Veeam&#8217;s Q4 Innovation Pulse",
+      "title": "What Microsoft 365 Backup Can&#8217;t Tell You About Your Data",
       "date": "2026-12-09",
-      "summary": "In minutes, an AI agent can change thousands of files. Was it a mistake or an attack? The post Resilience inside your security stack: Veeam&#8217;s Q4 Innovation Pulse appeared first on Veeam Software Official Blog .",
-      "category": "patch",
-      "url": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
+      "summary": "A large share of enterprise data is now stored in Microsoft 365. At Ignite 2026, Microsoft said that the service holds more than 19.5 exabytes of data and that customers add 10 billion new files every week. IDC forecasts that enterprise data will grow by about 31% a year through 2030. AI agents are also becoming part of these environments. On its fiscal 2025 fourth-quarter earnings call, Microsoft said that customers had created 3 million agents with SharePoint and Copilot…",
+      "category": "feature",
+      "url": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
       "count7d": 5
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "date": "2026-12-08",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
+      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+      "date": "2026-12-09",
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
       "count7d": 5
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
-      "date": "2026-12-09",
-      "summary": "If you are planning an upgrade or patch to VMware Cloud Foundation (VCF) 9.1.2, the first questions that usually come up are: &#8220;How do I upgrade from my current version to VCF 9.1.2?&#8221; &#8220;What is the exact upgrade sequence for my environment?&#8221; Instead of manually piecing together release notes, interoperability matrices, and multiple articles or &#8230; Continued The post Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence appeared first on VMware Blogs .",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
+      "title": "VCF 9.1 VPC Networking, Part 5: Four Gates for VPC Traffic",
+      "date": "2026-12-10",
+      "summary": "Series · Part 5 of 6 The VCF 9.1 VPC Networking Mental Model 1VCF 9.1 VPC Networking, Part 1: From External Connection to VPC 2VCF 9.1 VPC Networking, Part 2: IP Blocks, External Connections, Transit Gateways, Subnets, and NAT 3VCF 9.1 VPC Networking, Part 3: The Distributed Transit Gateway 4VCF 9.1 VPC Networking, Part 4: &#8230; Continued The post VCF 9.1 VPC Networking, Part 5: Four Gates for VPC Traffic appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/09/vcf-9-1-vpc-networking-part-5-four-gates-for-vpc-traffic/",
       "count7d": 10
     },
     "AWS": {
@@ -62,7 +62,7 @@
       "summary": "Learn how Essen University Hospital uses AI to reduce administrative work, bridge language gaps and surface safety-critical patient record details.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/ai-is-giving-clinicians-more-time-with-patients",
-      "count7d": 10
+      "count7d": 7
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,16 +71,16 @@
       "summary": "Luca Rossi shares four principles for the next Generation of AI-native devices.",
       "category": "feature",
       "url": "https://news.lenovo.com/ai-capable-next-generation-devices-must-be-ai-native/",
-      "count7d": 7
+      "count7d": 5
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Java4Shell Vulnerability - CVE-2026-114938",
-      "date": "2026-11-18",
-      "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this…",
+      "title": "Authentication bypass in administrative interface",
+      "date": "2026-12-09",
+      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: \"diagnose system filesystem list tmp\" Revised on 2026-12-09 00:00:00",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
-      "count7d": 1
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+      "count7d": 16
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-      "count7d": 10
+      "count7d": 9
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 356,
+      "count": 357,
       "items": [
         {
           "id": "CVE-2026-118158",
@@ -253,8 +253,17 @@
       ]
     },
     "Cisco": {
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "id": "CVE-2026-131530",
+          "title": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying…",
+          "date": "2026-12-09",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+          "kev": true
+        }
+      ]
     },
     "VMware": {
       "count": 0,
@@ -315,16 +324,47 @@
       ]
     },
     "Fortinet": {
-      "count": 1,
+      "count": 18,
       "items": [
         {
-          "id": "CVE-2026-126260",
-          "title": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an attacker that can reach…",
-          "date": "2026-12-08",
+          "id": "CVE-2026-142383",
+          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker…",
+          "date": "2026-12-09",
           "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
-          "kev": false,
-          "epss": 0.8540000000000001
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-147577",
+          "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may…",
+          "date": "2026-12-09",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149136",
+          "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an…",
+          "date": "2026-12-09",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149137",
+          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer…",
+          "date": "2026-12-09",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149138",
+          "title": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+          "date": "2026-12-09",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
+          "kev": false
         }
       ]
     },
@@ -351,8 +391,25 @@
       "items": []
     },
     "Palo Alto Networks": {
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        {
+          "id": "CVE-2026-0342",
+          "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to…",
+          "date": "2026-12-09",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-0343",
+          "title": "A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is…",
+          "date": "2026-12-09",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343",
+          "kev": false
+        }
+      ]
     }
   }
 }
