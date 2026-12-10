@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-10T05:32:17.101Z",
+  "generatedAt": "2026-12-10T22:03:13.394Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
-      "date": "2026-12-09",
-      "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+      "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+      "date": "2026-12-10",
+      "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-      "count7d": 1562
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+      "count7d": 1582
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
-      "date": "2026-12-09",
-      "summary": "WALLDORF — The company now has a scalable, data-driven system.",
+      "title": "Enabling Enterprise AI at Scale: SAP&#8217;s Research at NeurIPS 2026",
+      "date": "2026-12-10",
+      "summary": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
-      "count7d": 11
+      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "count7d": 12
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "What Microsoft 365 Backup Can&#8217;t Tell You About Your Data",
-      "date": "2026-12-09",
-      "summary": "A large share of enterprise data is now stored in Microsoft 365. At Ignite 2026, Microsoft said that the service holds more than 19.5 exabytes of data and that customers add 10 billion new files every week. IDC forecasts that enterprise data will grow by about 31% a year through 2030. AI agents are also becoming part of these environments. On its fiscal 2025 fourth-quarter earnings call, Microsoft said that customers had created 3 million agents with SharePoint and Copilot…",
+      "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
+      "date": "2026-12-10",
+      "summary": "The cyber incidents we have seen across Asia Pacific (and any region for that matter) are a reminder that disruption can move quickly and that the work of getting back to business can take much longer. My thoughts are with the organizations, teams, and individuals dealing with the impact. It would be a mistake to treat this as a regional issue. The details of each incident matter, and we should not assume AI played a role in any particular attack…",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
+      "url": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
       "count7d": 5
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-      "date": "2026-12-09",
-      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds…",
-      "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-      "count7d": 5
+      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+      "date": "2026-12-10",
+      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more information about changes in Cisco PSIRT vulnerability disclosure, see Strengthening the…",
+      "category": "patch",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+      "count7d": 6
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "VCF 9.1 VPC Networking, Part 5: Four Gates for VPC Traffic",
+      "title": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
       "date": "2026-12-10",
-      "summary": "Series · Part 5 of 6 The VCF 9.1 VPC Networking Mental Model 1VCF 9.1 VPC Networking, Part 1: From External Connection to VPC 2VCF 9.1 VPC Networking, Part 2: IP Blocks, External Connections, Transit Gateways, Subnets, and NAT 3VCF 9.1 VPC Networking, Part 3: The Distributed Transit Gateway 4VCF 9.1 VPC Networking, Part 4: &#8230; Continued The post VCF 9.1 VPC Networking, Part 5: Four Gates for VPC Traffic appeared first on VMware Blogs .",
-      "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/09/vcf-9-1-vpc-networking-part-5-four-gates-for-vpc-traffic/",
+      "summary": "Work When a critical vulnerability like CVE-2026-142748 (&#8220;NemesIIS&#8221;) is disclosed, security and infrastructure teams immediately face the same checklist: Where is this running in our environment? How do we reduce exposure while we test and roll out updates? How do we make sure patching or investigating a suspicious host does not create a bigger outage? &#8230; Continued The post Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work appeared first on VMware Blogs .",
+      "category": "critical",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/",
       "count7d": 10
     },
     "AWS": {
@@ -57,53 +57,53 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "AI Is Giving Clinicians More Time with Patients",
-      "date": "2026-12-08",
-      "summary": "Learn how Essen University Hospital uses AI to reduce administrative work, bridge language gaps and surface safety-critical patient record details.",
+      "title": "Moving Forward With AI Literacy",
+      "date": "2026-12-10",
+      "summary": "A district-focused perspective on why AI literacy can’t wait—and how policy, professional learning, and teacher involvement help initiatives stick.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/ai-is-giving-clinicians-more-time-with-patients",
-      "count7d": 7
+      "url": "https://www.dell.com/en-us/blog/moving-forward-with-ai-literacy",
+      "count7d": 11
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "AI-capable isn&#8217;t enough: why the next generation of devices must be AI-native",
-      "date": "2026-12-09",
-      "summary": "Luca Rossi shares four principles for the next Generation of AI-native devices.",
+      "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere",
+      "date": "2026-12-10",
+      "summary": "The global tech powerhouse will also bring deadmau5, Lindsey Stirling, and Tiff in Tech to the stage for an unforgettable experience of its vision of Smarter Technology for All.",
       "category": "feature",
-      "url": "https://news.lenovo.com/ai-capable-next-generation-devices-must-be-ai-native/",
-      "count7d": 5
+      "url": "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere/",
+      "count7d": 6
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Authentication bypass in administrative interface",
+      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
       "date": "2026-12-09",
-      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: \"diagnose system filesystem list tmp\" Revised on 2026-12-09 00:00:00",
+      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-10 00:00:00",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
-      "count7d": 16
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "count7d": 17
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-      "date": "2026-12-09",
+      "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+      "date": "2026-12-10",
       "summary": "",
-      "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-      "count7d": 9
+      "category": "patch",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+      "count7d": 10
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
-      "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
-      "date": "2026-12-03",
-      "summary": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in &#8230; The post Securing Critical National Infrastructure in the Age of Hybrid Warfare appeared first on Palo Alto Networks Blog .",
-      "category": "feature",
-      "url": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
-      "count7d": 1
+      "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
+      "date": "2026-12-09",
+      "summary": "Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter &#8230; The post When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible appeared first on Palo Alto Networks Blog .",
+      "category": "patch",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
+      "count7d": 4
     }
   },
   "nvd": {
     "Microsoft": {
-      "count": 357,
+      "count": 359,
       "items": [
         {
           "id": "CVE-2026-118158",
@@ -130,7 +130,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
           "kev": false,
-          "epss": 1.145
+          "epss": 1.463
         },
         {
           "id": "CVE-2026-118155",
@@ -198,59 +198,13 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
           "kev": false,
-          "epss": 1.4989999999999999
+          "epss": 4.492999999999999
         }
       ]
     },
     "Veeam": {
-      "count": 28,
-      "items": [
-        {
-          "id": "CVE-2026-105479",
-          "title": "A vulnerability in the Veeam Updater component of Veeam Backup & Replication on Linux-based backup servers and the Veeam Software Appliance allows an attacker who holds an Updater token to execute arbitrary commands as root.…",
-          "date": "2026-12-03",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
-          "kev": false,
-          "epss": 0.967
-        },
-        {
-          "id": "CVE-2026-107664",
-          "title": "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to escalate privileges to the Veeam ONE service account. The log collection…",
-          "date": "2026-12-03",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107664",
-          "kev": false,
-          "epss": 0.22599999999999998
-        },
-        {
-          "id": "CVE-2026-107665",
-          "title": "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitrary code as the Veeam ONE service account after the service restarts.",
-          "date": "2026-12-03",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107665",
-          "kev": false,
-          "epss": 0.215
-        },
-        {
-          "id": "CVE-2026-107666",
-          "title": "A vulnerability allowing a low-privileged local user to write arbitrary files with the privileges of the Veeam ONE service account, which can be leveraged to execute arbitrary code as that account.",
-          "date": "2026-12-03",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107666",
-          "kev": false,
-          "epss": 0.23900000000000002
-        },
-        {
-          "id": "CVE-2026-107667",
-          "title": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account by supplying a modified satellite package that the service installs and runs.",
-          "date": "2026-12-03",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107667",
-          "kev": false,
-          "epss": 0.14200000000000002
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "Cisco": {
       "count": 1,
@@ -261,7 +215,8 @@
           "date": "2026-12-09",
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-          "kev": true
+          "kev": true,
+          "epss": 2.379
         }
       ]
     },
@@ -324,7 +279,7 @@
       ]
     },
     "Fortinet": {
-      "count": 18,
+      "count": 19,
       "items": [
         {
           "id": "CVE-2026-142383",
@@ -332,7 +287,8 @@
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-          "kev": false
+          "kev": false,
+          "epss": 1.66
         },
         {
           "id": "CVE-2026-147577",
@@ -340,7 +296,8 @@
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-          "kev": false
+          "kev": true,
+          "epss": 0.991
         },
         {
           "id": "CVE-2026-149136",
@@ -348,7 +305,8 @@
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
-          "kev": false
+          "kev": false,
+          "epss": 0.721
         },
         {
           "id": "CVE-2026-149137",
@@ -356,7 +314,8 @@
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
-          "kev": false
+          "kev": false,
+          "epss": 1.031
         },
         {
           "id": "CVE-2026-149138",
@@ -364,21 +323,53 @@
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
-          "kev": false
+          "kev": false,
+          "epss": 0.683
         }
       ]
     },
     "Lenovo": {
-      "count": 1,
+      "count": 9,
       "items": [
         {
-          "id": "CVE-2026-143626",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: ASoC: amd: acp: fix PDM ring buffer address on ACP7.x resume On ACP7.x the DMIC ring buffer lives at ACP7x_DMIC_MEM_WINDOW_START, and acp_dmic_prepare() programs ACP_WOV_RX_RINGBUFADDR accordingly.…",
-          "date": "2026-12-07",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143626",
-          "kev": false,
-          "epss": 0.198
+          "id": "CVE-2026-120652",
+          "title": "An authentication bypass vulnerability was discovered in Lenovo Vantage, Lenovo Commercial Vantage, and Lenovo Baiying that could allow a local authenticated user to execute code with elevated privileges.",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120652",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-130895",
+          "title": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to execute arbitrary code.",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130895",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-130896",
+          "title": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to obtain sensitive authentication information.",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130896",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-130897",
+          "title": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where insufficient authorization controls could allow an attacker on the local network to execute arbitrary code.",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130897",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-130898",
+          "title": "A vulnerability was reported in Lenovo Smartedu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to execute arbitrary code.",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130898",
+          "kev": false
         }
       ]
     },
@@ -397,9 +388,10 @@
           "id": "CVE-2026-0342",
           "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to…",
           "date": "2026-12-09",
-          "severity": "UNKNOWN",
+          "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-          "kev": false
+          "kev": true,
+          "epss": 0.426
         },
         {
           "id": "CVE-2026-0343",
@@ -407,7 +399,8 @@
           "date": "2026-12-09",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343",
-          "kev": false
+          "kev": false,
+          "epss": 0.597
         }
       ]
     }
