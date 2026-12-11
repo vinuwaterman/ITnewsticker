@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T22:03:13.394Z",
+  "generatedAt": "2026-12-11T11:42:26.322Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
-      "date": "2026-12-10",
-      "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+      "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "date": "2026-12-11",
+      "summary": "Information published.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
-      "count7d": 1582
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "count7d": 1583
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "Enabling Enterprise AI at Scale: SAP&#8217;s Research at NeurIPS 2026",
-      "date": "2026-12-10",
-      "summary": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.",
+      "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+      "date": "2026-12-11",
+      "summary": "The award is earned through authentic, verified customer feedback.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
       "count7d": 12
     },
     "Veeam": {
@@ -30,20 +30,20 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+      "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
       "date": "2026-12-10",
-      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more information about changes in Cisco PSIRT vulnerability disclosure, see Strengthening the…",
+      "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco…",
       "category": "patch",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
-      "count7d": 6
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+      "count7d": 5
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
-      "date": "2026-12-10",
-      "summary": "Work When a critical vulnerability like CVE-2026-142748 (&#8220;NemesIIS&#8221;) is disclosed, security and infrastructure teams immediately face the same checklist: Where is this running in our environment? How do we reduce exposure while we test and roll out updates? How do we make sure patching or investigating a suspicious host does not create a bigger outage? &#8230; Continued The post Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work appeared first on VMware Blogs .",
-      "category": "critical",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/",
+      "title": "Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart",
+      "date": "2026-12-11",
+      "summary": "Standing up a production-ready Kubernetes environment on vSphere just got even faster. VMware Cloud Foundation (VCF) 9.1.2 introduces the VMware vSphere Kubernetes Service (VKS) Quickstart wizard, a guided workflow that brings Supervisor activation, Kubernetes cluster creation, and supporting services together in one streamlined flow. It&#8217;s designed to help platform teams move from existing vSphere infrastructure &#8230; Continued The post Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart/",
       "count7d": 10
     },
     "AWS": {
@@ -62,15 +62,15 @@
       "summary": "A district-focused perspective on why AI literacy can’t wait—and how policy, professional learning, and teacher involvement help initiatives stick.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/moving-forward-with-ai-literacy",
-      "count7d": 11
+      "count7d": 9
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere",
+      "title": "S&#038;P Global Ratings Revises Lenovo Outlook to Positive on Strong Server Business Prospects, Affirms ‘BBB’ Credit Rating",
       "date": "2026-12-10",
-      "summary": "The global tech powerhouse will also bring deadmau5, Lindsey Stirling, and Tiff in Tech to the stage for an unforgettable experience of its vision of Smarter Technology for All.",
+      "summary": "In its report, S&#038;P noted that Lenovo is significantly benefiting from AI-driven growth.",
       "category": "feature",
-      "url": "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere/",
+      "url": "https://news.lenovo.com/pressroom/press-releases/sp-global-ratings-revises-outlook-to-positive/",
       "count7d": 6
     },
     "Fortinet": {
@@ -124,15 +124,6 @@
           "epss": 3.058
         },
         {
-          "id": "CVE-2026-118743",
-          "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-          "date": "2026-12-04",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
-          "kev": false,
-          "epss": 1.463
-        },
-        {
           "id": "CVE-2026-118155",
           "title": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
           "date": "2026-12-08",
@@ -149,11 +140,20 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122185",
           "kev": false,
           "epss": 0.666
+        },
+        {
+          "id": "CVE-2026-122187",
+          "title": "Improper certificate validation in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.",
+          "date": "2026-12-08",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122187",
+          "kev": false,
+          "epss": 0.666
         }
       ]
     },
     "SAP": {
-      "count": 39,
+      "count": 38,
       "items": [
         {
           "id": "CVE-2026-120161",
@@ -192,13 +192,13 @@
           "epss": 1.08
         },
         {
-          "id": "CVE-2026-133300",
-          "title": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-          "date": "2026-12-04",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
+          "id": "CVE-2026-109792",
+          "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected…",
+          "date": "2026-12-08",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109792",
           "kev": false,
-          "epss": 4.492999999999999
+          "epss": 0.569
         }
       ]
     },
@@ -229,7 +229,7 @@
       "items": []
     },
     "Dell": {
-      "count": 45,
+      "count": 29,
       "items": [
         {
           "id": "CVE-2026-81147",
@@ -241,40 +241,40 @@
           "epss": 0.309
         },
         {
-          "id": "CVE-2026-81133",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges and Remote execution.",
-          "date": "2026-12-04",
+          "id": "CVE-2026-81216",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Credentials vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-12-05",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81133",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81216",
           "kev": false,
-          "epss": 0.231
+          "epss": 0.191
         },
         {
-          "id": "CVE-2026-81135",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit…",
-          "date": "2026-12-04",
+          "id": "CVE-2026-81219",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incomplete List of Disallowed Inputs vulnerability. A low privileged remote attacker could potentially exploit this vulnerability, leading to Command execution",
+          "date": "2026-12-05",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81135",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81219",
           "kev": false,
-          "epss": 0.823
+          "epss": 0.25
         },
         {
-          "id": "CVE-2026-81136",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Information disclosure.",
+          "id": "CVE-2026-76768",
+          "title": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s) an Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability. An unauthenticated attacker with…",
           "date": "2026-12-04",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81136",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76768",
           "kev": false,
-          "epss": 0.32
+          "epss": 0.6819999999999999
         },
         {
-          "id": "CVE-2026-81137",
-          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Command execution.",
-          "date": "2026-12-04",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81137",
+          "id": "CVE-2026-81148",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+          "date": "2026-12-05",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81148",
           "kev": false,
-          "epss": 0.6649999999999999
+          "epss": 0.173
         }
       ]
     },
