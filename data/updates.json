@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T11:42:26.322Z",
+  "generatedAt": "2026-12-12T05:17:26.860Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
       "date": "2026-12-11",
-      "summary": "Information published.",
+      "summary": "In the Security Updates table, added Microsoft Visual Studio 2017 version 15.9, Microsoft Visual Studio 2019 version 16.11, Microsoft Visual Studio 2022 version 17.14, and Microsoft Visual Studio 2026 versions 18.11 and 18.13 because these products are also affected by this vulnerability. Microsoft strongly recommends that customers using these products install the updates to be fully protected from the vulnerability.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
       "count7d": 1583
     },
     "SAP": {
@@ -21,11 +21,11 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
-      "date": "2026-12-10",
-      "summary": "The cyber incidents we have seen across Asia Pacific (and any region for that matter) are a reminder that disruption can move quickly and that the work of getting back to business can take much longer. My thoughts are with the organizations, teams, and individuals dealing with the impact. It would be a mistake to treat this as a regional issue. The details of each incident matter, and we should not assume AI played a role in any particular attack…",
+      "title": "Keep your agents close, your data closer: 5 resolutions for data &#038; AI trust in 2027",
+      "date": "2026-12-11",
+      "summary": "A new year usually brings big plans. And this year has been like no other. AI has crept into our lives, and not just at work. It's drafting our emails, summarizing our meetings, planning our trips, and helping our kids with homework. The post Keep your agents close, your data closer: 5 resolutions for data & AI trust in 2027 appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
+      "url": "https://www.veeam.com/blog/data-ai-trust-resolutions-2027.html",
       "count7d": 5
     },
     "Cisco": {
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart",
-      "date": "2026-12-11",
-      "summary": "Standing up a production-ready Kubernetes environment on vSphere just got even faster. VMware Cloud Foundation (VCF) 9.1.2 introduces the VMware vSphere Kubernetes Service (VKS) Quickstart wizard, a guided workflow that brings Supervisor activation, Kubernetes cluster creation, and supporting services together in one streamlined flow. It&#8217;s designed to help platform teams move from existing vSphere infrastructure &#8230; Continued The post Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart appeared first on VMware Blogs .",
+      "title": "VCF Breakroom Chats &#124; Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes…",
+      "date": "2026-12-12",
+      "summary": "Running VMs and containers side by side shouldn’t mean managing siloed backup strategies—welcome back to VCF Breakroom Chats! In this episode, Anika Suri (Product Marketing Engineer at Broadcom) and Matt Slotten (Principal Solutions Architect for Technical Partnerships at Veeam Kasten) talk about the joint validation of Veeam Kasten on VMware vSphere Kubernetes Service (VKS), focusing &#8230; Continued The post VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service…",
       "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart/",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
       "count7d": 10
     },
     "AWS": {
@@ -57,21 +57,21 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Moving Forward With AI Literacy",
-      "date": "2026-12-10",
-      "summary": "A district-focused perspective on why AI literacy can’t wait—and how policy, professional learning, and teacher involvement help initiatives stick.",
-      "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/moving-forward-with-ai-literacy",
-      "count7d": 9
+      "title": "How to Withstand ARTEX and Other AI-Driven Attacks",
+      "date": "2026-12-11",
+      "summary": "Learn how to defend against ARTEX and other AI-driven attacks with layered security, 24x7 detection, and recovery plans focused on minimal business restore.",
+      "category": "patch",
+      "url": "https://www.dell.com/en-us/blog/how-to-withstand-artex-and-other-ai-driven-attacks",
+      "count7d": 12
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "S&#038;P Global Ratings Revises Lenovo Outlook to Positive on Strong Server Business Prospects, Affirms ‘BBB’ Credit Rating",
-      "date": "2026-12-10",
-      "summary": "In its report, S&#038;P noted that Lenovo is significantly benefiting from AI-driven growth.",
+      "title": "Lanzhou Shenyun Accelerates IT Infrastructure Production with Lenovo AI-Driven Smarter Factory Solutions",
+      "date": "2026-12-11",
+      "summary": "Lanzhou Shenyun worked with Lenovo to build a comprehensive manufacturing solution combining hardware, software and services from Lenovo Manufacturing Solutions.",
       "category": "feature",
-      "url": "https://news.lenovo.com/pressroom/press-releases/sp-global-ratings-revises-outlook-to-positive/",
-      "count7d": 6
+      "url": "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions/",
+      "count7d": 8
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -121,7 +121,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
           "kev": true,
-          "epss": 3.058
+          "epss": 23.785
         },
         {
           "id": "CVE-2026-118155",
@@ -216,7 +216,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
           "kev": true,
-          "epss": 2.379
+          "epss": 9.974
         }
       ]
     },
@@ -229,7 +229,7 @@
       "items": []
     },
     "Dell": {
-      "count": 29,
+      "count": 28,
       "items": [
         {
           "id": "CVE-2026-81147",
@@ -259,15 +259,6 @@
           "epss": 0.25
         },
         {
-          "id": "CVE-2026-76768",
-          "title": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s) an Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability. An unauthenticated attacker with…",
-          "date": "2026-12-04",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76768",
-          "kev": false,
-          "epss": 0.6819999999999999
-        },
-        {
           "id": "CVE-2026-81148",
           "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
           "date": "2026-12-05",
@@ -275,6 +266,15 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81148",
           "kev": false,
           "epss": 0.173
+        },
+        {
+          "id": "CVE-2026-81149",
+          "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
+          "date": "2026-12-05",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81149",
+          "kev": false,
+          "epss": 0.117
         }
       ]
     },
@@ -288,7 +288,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
           "kev": false,
-          "epss": 1.66
+          "epss": 2.273
         },
         {
           "id": "CVE-2026-147577",
@@ -297,7 +297,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
           "kev": true,
-          "epss": 0.991
+          "epss": 4.002
         },
         {
           "id": "CVE-2026-149136",
@@ -306,7 +306,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
           "kev": false,
-          "epss": 0.721
+          "epss": 1.0919999999999999
         },
         {
           "id": "CVE-2026-149137",
@@ -315,7 +315,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
           "kev": false,
-          "epss": 1.031
+          "epss": 1.8079999999999998
         },
         {
           "id": "CVE-2026-149138",
@@ -324,7 +324,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
           "kev": false,
-          "epss": 0.683
+          "epss": 0.895
         }
       ]
     },
@@ -337,7 +337,8 @@
           "date": "2026-12-10",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120652",
-          "kev": false
+          "kev": false,
+          "epss": 0.253
         },
         {
           "id": "CVE-2026-130895",
@@ -345,7 +346,8 @@
           "date": "2026-12-10",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130895",
-          "kev": false
+          "kev": false,
+          "epss": 0.47200000000000003
         },
         {
           "id": "CVE-2026-130896",
@@ -353,7 +355,8 @@
           "date": "2026-12-10",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130896",
-          "kev": false
+          "kev": false,
+          "epss": 0.392
         },
         {
           "id": "CVE-2026-130897",
@@ -361,7 +364,8 @@
           "date": "2026-12-10",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130897",
-          "kev": false
+          "kev": false,
+          "epss": 0.434
         },
         {
           "id": "CVE-2026-130898",
@@ -369,7 +373,8 @@
           "date": "2026-12-10",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130898",
-          "kev": false
+          "kev": false,
+          "epss": 0.47200000000000003
         }
       ]
     },
@@ -391,7 +396,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
           "kev": true,
-          "epss": 0.426
+          "epss": 1.611
         },
         {
           "id": "CVE-2026-0343",
