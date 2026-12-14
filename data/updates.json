@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:15:46.809Z",
+  "generatedAt": "2026-12-14T16:07:52.065Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,20 +12,20 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
-      "date": "2026-12-11",
-      "summary": "The award is earned through authentic, verified customer feedback.",
+      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+      "date": "2026-12-14",
+      "summary": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-      "count7d": 9
+      "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+      "count7d": 10
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Keep your agents close, your data closer: 5 resolutions for data &#038; AI trust in 2027",
-      "date": "2026-12-11",
-      "summary": "A new year usually brings big plans. And this year has been like no other. AI has crept into our lives, and not just at work. It's drafting our emails, summarizing our meetings, planning our trips, and helping our kids with homework. The post Keep your agents close, your data closer: 5 resolutions for data & AI trust in 2027 appeared first on Veeam Software Official Blog .",
+      "title": "It&#8217;s that time of year again! Nominations for the Vanguard program are now open",
+      "date": "2026-12-14",
+      "summary": "The end of the year marks one of the major Vanguard program milestones — the opening of nominations and applications! This includes a link to the application form for all active Veeam users who do something exceptional in addition to their daily Veeam usage. What's crucial for all successful applicants is the continuous and proactive sharing of Veeam-related technical content throughout the year. The post It&#8217;s that time of year again! Nominations for the Vanguard program are now open appeared…",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/data-ai-trust-resolutions-2027.html",
+      "url": "https://www.veeam.com/blog/veeam-vanguard-2027-applications.html",
       "count7d": 5
     },
     "Cisco": {
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "VCF Breakroom Chats &#124; Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes…",
-      "date": "2026-12-12",
-      "summary": "Running VMs and containers side by side shouldn’t mean managing siloed backup strategies—welcome back to VCF Breakroom Chats! In this episode, Anika Suri (Product Marketing Engineer at Broadcom) and Matt Slotten (Principal Solutions Architect for Technical Partnerships at Veeam Kasten) talk about the joint validation of Veeam Kasten on VMware vSphere Kubernetes Service (VKS), focusing &#8230; Continued The post VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service…",
-      "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
+      "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
+      "date": "2026-12-14",
+      "summary": "Kubernetes moves quickly, and keeping up is a constant job. A new minor release ships about three times a year, roughly every four months, and the project maintains release branches for only the three most recent minor releases. Each one receives about 14 months of upstream patch support. A cluster that stays on its original &#8230; Continued The post Chained Upgrades in VMware vSphere Kubernetes Service 3.8 appeared first on VMware Blogs .",
+      "category": "patch",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
       "count7d": 10
     },
     "AWS": {
@@ -57,12 +57,12 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "How to Withstand ARTEX and Other AI-Driven Attacks",
-      "date": "2026-12-11",
-      "summary": "Learn how to defend against ARTEX and other AI-driven attacks with layered security, 24x7 detection, and recovery plans focused on minimal business restore.",
-      "category": "patch",
-      "url": "https://www.dell.com/en-us/blog/how-to-withstand-artex-and-other-ai-driven-attacks",
-      "count7d": 8
+      "title": "Why Data Science Starts With Questions, Not Tools",
+      "date": "2026-12-14",
+      "summary": "Learn how Dell data science analyst Rainer Aguilar uses AI to speed analysis—while keeping human judgment central to turning data into decisions.",
+      "category": "feature",
+      "url": "https://www.dell.com/en-us/blog/why-data-science-starts-with-questions-not-tools",
+      "count7d": 10
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -75,11 +75,11 @@
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+      "title": "Path confusion vulnerability in GUI",
       "date": "2026-12-09",
-      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
       "count7d": 17
     },
     "CrowdStrike": {
@@ -153,7 +153,7 @@
       ]
     },
     "SAP": {
-      "count": 38,
+      "count": 37,
       "items": [
         {
           "id": "CVE-2026-120161",
@@ -247,7 +247,7 @@
       "items": [
         {
           "id": "CVE-2026-142383",
-          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker…",
+          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker…",
           "date": "2026-12-09",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
@@ -293,7 +293,7 @@
       ]
     },
     "Lenovo": {
-      "count": 9,
+      "count": 8,
       "items": [
         {
           "id": "CVE-2026-120652",
