@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:02:30.447Z",
+  "generatedAt": "2026-12-14T01:15:46.809Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Updated FAQ information. This is an informational change only.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-      "count7d": 1564
+      "count7d": 1560
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "The award is earned through authentic, verified customer feedback.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-      "count7d": 12
+      "count7d": 9
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -62,7 +62,7 @@
       "summary": "Learn how to defend against ARTEX and other AI-driven attacks with layered security, 24x7 detection, and recovery plans focused on minimal business restore.",
       "category": "patch",
       "url": "https://www.dell.com/en-us/blog/how-to-withstand-artex-and-other-ai-driven-attacks",
-      "count7d": 12
+      "count7d": 8
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,7 +71,7 @@
       "summary": "Lanzhou Shenyun worked with Lenovo to build a comprehensive manufacturing solution combining hardware, software and services from Lenovo Manufacturing Solutions.",
       "category": "feature",
       "url": "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions/",
-      "count7d": 8
+      "count7d": 7
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "patch",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-      "count7d": 10
+      "count7d": 8
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
