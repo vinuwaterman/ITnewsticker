@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-14T16:07:52.065Z",
+  "generatedAt": "2026-12-15T12:56:25.325Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
       "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "date": "2026-12-12",
-      "summary": "Updated FAQ information. This is an informational change only.",
+      "date": "2026-12-14",
+      "summary": "Information published.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-      "count7d": 1560
+      "count7d": 31
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-      "date": "2026-12-14",
-      "summary": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
+      "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+      "date": "2026-12-15",
+      "summary": "The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-      "count7d": 10
+      "url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+      "count7d": 9
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -30,20 +30,20 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
-      "date": "2026-12-10",
-      "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco…",
-      "category": "patch",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-14",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
+      "category": "critical",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
       "count7d": 5
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
-      "date": "2026-12-14",
-      "summary": "Kubernetes moves quickly, and keeping up is a constant job. A new minor release ships about three times a year, roughly every four months, and the project maintains release branches for only the three most recent minor releases. Each one receives about 14 months of upstream patch support. A cluster that stays on its original &#8230; Continued The post Chained Upgrades in VMware vSphere Kubernetes Service 3.8 appeared first on VMware Blogs .",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
+      "title": "VCFにおける耐量子計算機暗号（PQC）：最新アップデート",
+      "date": "2026-12-15",
+      "summary": "本ブログ記事は、2026年12月4日にVMware Cloud Foundation（VCF）公式ブログで公開された「Cryptography in VMware Cloud Foundation: An Update」の翻訳版です。 量子コンピュータやAIの急速な進化に伴い、暗号技術の刷新（耐量子計算機暗号：PQCへの移行）は、もはや遠い未来の課題ではなくなりつつあります。日本国内でも金融機関や重要インフラを中心に「2030年問題」を見据えた対応が進む中、「既存のVMware環境はどこまで安全なのか？」「インフラ担当者は今から何を準備すべきか？」と疑問をお持ちの方も多いのではないでしょうか。 本ブログ記事では、米国政府の最新期限（2030年〜2031年）に合わせたVCFの最新ロードマップとともに、「今すぐ変えなくてよいもの（vSANやvMotionの暗号化など）」と「今すぐ着手すべき準備（VCF 9.1へのアップグレードや証明書管理の自動化など）」が具体的に示されています。今後のインフラ更改やセキュリティ計画の指針として、ぜひご一読ください。 ーーー 2026年4月、当社はVMware Cloud Foundation（VCF）プラットフォームへの耐量子計算機暗号（PQC）の導入ロードマップを公開しました。それ以降、米国政府による新たな移行期限の設定、検証済み暗号コンポーネントの登場、そして業界標準の進展といった動きがありました。PQCとクリプトアジリティ（暗号の俊敏性）は引き続きVCFロードマップの重要な柱であり、Broadcomはお客様が米国大統領令14412号で定められた期限に間に合うようこれらを提供するとともに、他地域における移行要件のサポートにも尽力しています。 2026年4月以降の変化 4月の記事では量子コンピューティングとPQCのロードマップについて詳しく解説し、現在も業界全体およびVCF内部でサポートが進んでいます。今回新たに注目すべきは、数学、特に暗号技術を取り巻く数学へのAIの関与です。先般、NSA（米国国家安全保障局）、CISA（サイバーセキュリティ・インフラストラクチャセキュリティ庁）、および国家サイバー長官室（ONCD）は、技術的な詳細は伏せつつも、現在使用されている一部の暗号の安全性に影響を与える発見をAI企業が報告したことを明らかにしました。これらの機関は差し迫った広範な脅威とは見ていないものの、AIの進化の速さを踏まえるとアップグレードは急務であるとしています。また、2026年にはAI支援ソフトウェアがRSAの素因数分解における新記録を樹立しました。これは新しい数学的発見ではなくエンジニアリングの改良によるものですが、短いレガシー鍵の廃止を促す警鐘となっています。 PQCへの移行スケジュールも前倒しされました。米国では、大統領令14412号により、連邦政府の重要資産（High-Value Assets）および影響度の高いシステムにおける移行期限が鍵確立については2030年末、デジタル署名については2031年末へと早められており、私たちはこの日程に合わせてVCFのロードマップを策定しています。なお、国家安全保障システム（NSS）には別途、CNSA 2.0の調達・移行要件が適用されます。 VMware Cloud Foundationの現状 VCF内部で行われている処理の多くは、すでに量子コンピュータによる深刻な脅威を受けにくい暗号を使用しています。最もリスクが高いのは、ネットワーク越しに未知の二者間で信頼を確立するための「公開鍵暗号」です。RSA、楕円曲線暗号、そしてNISTが標準化したPQCアルゴリズムは、まさにこの領域を対象としています。一方で、ひとたび信頼が確立された後にバルクデータ（大量のデータ）を保護する処理の多くは、双方が同じ秘密鍵を共有する「共通鍵暗号」が担っており、AESがその代表例です。暗号化ではなくデータの検証を行うSHAなどのハッシュ関数も同様の立場にあります。これらはいずれも公開鍵暗号に比べて量子攻撃に対する脆弱性がはるかに低く、VCFが採用している鍵長や出力サイズであれば十分な強度を維持しています。 実務的な観点では、VCFにはすでに一定水準の量子耐性が組み込まれていることになります。VMware vSANの保存データ暗号化、仮想マシン（VM）の暗号化、vMotionの暗号化などの機能はすべて256ビットAESを使用しています。プラットフォーム内のハッシュ化もデフォルトでSHA-256以上を採用しています。そのため、より厳格な要件を定めるCNSA 2.0に準拠する環境を除き、これらのアルゴリズム自体を直ちに移行する必要はありません。 ネットワーク上を移動するデータに関して、VCFにおけるPQCは主にプラットフォームの管理インターフェースに関係します。VCFの管理インターフェースはインターネットから隔離されたネットワーク上に配置されるべきものであり、通信の大部分はデータセンター内部にとどまります。この隔離により、トラフィックの記録やプラットフォームのなりすましは困難になります。したがって、まず目を向けるべきは、サイト間レプリケーションや外部のIDプロバイダ・鍵サーバーへのリンクなど、サイト外へ出る接続です。 ただし、ワークロード（仮想マシンやコンテナ上のアプリケーション）については事情が異なります。ワークロードが独自の通信にPQCを使用することに制約はなく、VMware vDefendはそのトラフィックの検査をサポートしています。また、VMware Avi Load Balancerは、TLS 1.3トラフィックをプロキシすることで、ネイティブでPQCに対応していないアプリケーションのクライアント側接続にPQCを追加することも可能です。 継続的な取り組み 新たな移行期限を受け、BroadcomはNSAのCNSA 2.0要件に準拠した量子耐性アルゴリズムおよび手法をVCFに採用することに取り組んでいます。 ライブラリと標準規格への依存関係： VCFで完全なPQCサポートを実現するには、Broadcom独自のエンジニアリングと、業界全体の標準規格やコンポーネントを組み合わせる必要があります。暗号ライブラリのアップデートとFIPS検証、VCFが依存するアップストリームのソフトウェアコンポーネントによるそれらのライブラリの採用、さらには証明書やプロトコルでPQCアルゴリズムを使用するための上位レイヤー標準の策定が不可欠です。これには、セキュアブート、TPM（Trusted Platform Module）、IDプロバイダおよび認証プロトコル、コード署名、鍵管理システムなどの業界標準が含まれます。Broadcomの役割は、今からVCFスタックを整備し、これらの要素が成熟するにつれて順次VCFへ統合していくことです。 その好例がOpenSSLの活用です。VCFは暗号ライブラリの1つとしてOpenSSLを使用しており、FIPS検証済みの暗号モジュールを採用しているため、これらのライブラリはFIPS検証を通過する必要があります。2026年11月、NISTのPQCアルゴリズムを含む新バージョンのOpenSSL FIPS ProviderがFIPS 140-3検証を取得しました。これによりVCFにおけるPQCサポートの重要な前提条件が1つクリアされ、次のステップとして、ユーザーが容易に移行できる形でプラットフォーム全体に統合する作業を進めています。 標準化の進捗状況： NISTは2024年8月に最初のPQC標準を確定させましたが、それに基づく関連標準の整備は分野によって進度が異なります。IETFはPQC証明書およびTLS 1.3におけるハイブリッド鍵交換のフォーマットを公開済みである一方、セキュアブートのPQCサポートは現在も策定中です。公開鍵基盤（PKI）のPQCへの移行は、単なる署名アルゴリズムの置き換えにとどまらず、認証局（CA）インフラ、失効システム、そして多くの組織が自動化に利用している証明書ライフサイクル管理ツールにまで及びます。 VCF内部ですでに進行中の取り組み： Broadcomは、VCFのPQC対応を進めるための具体的な機能をすでにリリースし、さらなる開発も続けています。VMware ESXおよびVMware vCenterの双方にTLSプロファイルを導入し、組織が環境全体で定義済みのTLS設定を容易に設定・適用・監査できるようにしました。また、自動更新や無停止での証明書置換を含む証明書管理機能への投資も継続しており、これは現在の運用に役立つだけでなく、将来のPQC証明書の展開にもそのまま活かされます。 標準化団体への参画： Broadcomは、エコシステム全体へのPQC統合のあり方を定義する業界団体に積極的に参画しています。具体的には、2026年初頭にPQC対応の最初のTPM仕様をリリースし、ハードウェアベンダーに開発の基盤を提供したTrusted &#8230; Continued The post VCFにおける耐量子計算機暗号（PQC）：最新アップデート appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html",
       "count7d": 10
     },
     "AWS": {
@@ -57,11 +57,11 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Why Data Science Starts With Questions, Not Tools",
-      "date": "2026-12-14",
-      "summary": "Learn how Dell data science analyst Rainer Aguilar uses AI to speed analysis—while keeping human judgment central to turning data into decisions.",
+      "title": "How Utah Gets AI in State Government Right",
+      "date": "2026-12-15",
+      "summary": "Lessons from Utah’s pro-human AI approach: training, human review, and early accountability planning for responsible AI in government.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/why-data-science-starts-with-questions-not-tools",
+      "url": "https://www.dell.com/en-us/blog/how-utah-gets-ai-in-state-government-right",
       "count7d": 10
     },
     "Lenovo": {
@@ -71,7 +71,7 @@
       "summary": "Lanzhou Shenyun worked with Lenovo to build a comprehensive manufacturing solution combining hardware, software and services from Lenovo Manufacturing Solutions.",
       "category": "feature",
       "url": "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions/",
-      "count7d": 7
+      "count7d": 5
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -80,16 +80,16 @@
       "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
       "category": "patch",
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
-      "count7d": 17
+      "count7d": 18
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-      "date": "2026-12-10",
+      "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+      "date": "2026-12-14",
       "summary": "",
       "category": "patch",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-      "count7d": 8
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+      "count7d": 6
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -98,7 +98,7 @@
       "summary": "Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter &#8230; The post When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible appeared first on Palo Alto Networks Blog .",
       "category": "patch",
       "url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
-      "count7d": 4
+      "count7d": 2
     }
   },
   "nvd": {
@@ -113,15 +113,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
           "kev": false,
           "epss": 5.54
-        },
-        {
-          "id": "CVE-2026-145693",
-          "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-          "date": "2026-12-07",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-          "kev": true,
-          "epss": 23.785
         },
         {
           "id": "CVE-2026-118155",
@@ -149,56 +140,29 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122187",
           "kev": false,
           "epss": 0.666
+        },
+        {
+          "id": "CVE-2026-122195",
+          "title": "Access of resource using incompatible type ('type confusion') in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.",
+          "date": "2026-12-08",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122195",
+          "kev": false,
+          "epss": 1.038
         }
       ]
     },
     "SAP": {
-      "count": 37,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-120161",
-          "title": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request…",
+          "id": "CVE-2025-8056",
+          "title": "A sensitive information exposure vulnerability in OpenText Vendor Invoice Management for SAP Solutions ABAP code reads all fields of the SAP user master table USR02, including password hash fields. A user who already holds high…",
           "date": "2026-12-08",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8056",
           "kev": false,
-          "epss": 0.729
-        },
-        {
-          "id": "CVE-2026-120166",
-          "title": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript…",
-          "date": "2026-12-08",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-          "kev": false,
-          "epss": 0.95
-        },
-        {
-          "id": "CVE-2026-120171",
-          "title": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content,…",
-          "date": "2026-12-08",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-          "kev": false,
-          "epss": 0.598
-        },
-        {
-          "id": "CVE-2026-120172",
-          "title": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in…",
-          "date": "2026-12-08",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-          "kev": false,
-          "epss": 1.08
-        },
-        {
-          "id": "CVE-2026-109792",
-          "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected…",
-          "date": "2026-12-08",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109792",
-          "kev": false,
-          "epss": 0.569
+          "epss": 0.49699999999999994
         }
       ]
     },
@@ -229,7 +193,7 @@
       "items": []
     },
     "Dell": {
-      "count": 1,
+      "count": 8,
       "items": [
         {
           "id": "CVE-2026-76112",
@@ -239,6 +203,38 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76112",
           "kev": false,
           "epss": 0.54
+        },
+        {
+          "id": "CVE-2026-118849",
+          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with local access could potentially exploit this vulnerability, leading to Code execution.",
+          "date": "2026-12-14",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118849",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-118850",
+          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Use of Externally Controlled Format String vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to Denial of service and…",
+          "date": "2026-12-14",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118850",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-118851",
+          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with local access could potentially exploit this vulnerability, leading to Code execution.",
+          "date": "2026-12-14",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118851",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-118852",
+          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. A high-privileged attacker with local access could potentially exploit this vulnerability, leading to Denial of service.",
+          "date": "2026-12-14",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118852",
+          "kev": false
         }
       ]
     },
