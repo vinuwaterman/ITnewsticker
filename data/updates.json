@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T17:29:40.171Z",
+  "generatedAt": "2026-12-16T23:32:13.548Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
-      "date": "2026-12-15",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "title": "Chromium CVE-2026-134401: Improper input validation",
+      "date": "2026-12-16",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
-      "count7d": 321
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+      "count7d": 324
     },
     "SAP": {
       "vendor": "SAP",
@@ -21,11 +21,11 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "A &#8220;Bug Bounty&#8221; demand after an ARTEX-enabled attack is extortion",
-      "date": "2026-12-15",
-      "summary": "In recent weeks, the cybersecurity industry has witnessed a significant surge in cyberattacks involving agentic AI frameworks such as ARTEX (CISA advisory). Coveware by Veeam has been actively involved in responding to these types of attacks, and we would like to share key observations about the threat actors and their extortion tactics after ARTEX-enabled incidents. The post A &#8220;Bug Bounty&#8221; demand after an ARTEX-enabled attack is extortion appeared first on Veeam Software Official Blog .",
+      "title": "Shadow AI is a data leakage problem",
+      "date": "2026-12-16",
+      "summary": "Open by naming the behavior directly: employees are already pasting notes, uploading files, and asking questions of consumer AI tools using company data, often with no malicious intent and no awareness that IT or security ever needs to know. State plainly that this isn't a policy failure or a rogue employee problem. It's a visibility gap: the DLP, network, and endpoint tools most organizations already run were built before generative AI existed and have no native concept of a prompt…",
       "category": "patch",
-      "url": "https://www.veeam.com/blog/artex-bug-bounty-extortion.html",
+      "url": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
       "count7d": 5
     },
     "Cisco": {
@@ -57,12 +57,12 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Dell Pro Rugged Durability Explained",
+      "title": "Would You Bet a Customer on AI's First Answer?",
       "date": "2026-12-16",
-      "summary": "Learn how Dell Pro Rugged systems are tested and certified, and how to choose the right rugged level for field work environments.",
+      "summary": "",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained",
-      "count7d": 16
+      "url": "https://www.dell.com/en-us/blog/would-you-bet-a-customer-on-ai-s-first-answer-",
+      "count7d": 20
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -93,12 +93,12 @@
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
-      "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
-      "date": "2026-12-09",
-      "summary": "Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter &#8230; The post When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible appeared first on Palo Alto Networks Blog .",
-      "category": "patch",
-      "url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
-      "count7d": 1
+      "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
+      "date": "2026-12-16",
+      "summary": "Up until very recently, organizations generally assumed they had 3-5 years before they needed to be fully transitioned to post-quantum cryptography (PQC). This was based on the uncertain timing of when quantum &#8230; The post Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography appeared first on Palo Alto Networks Blog .",
+      "category": "feature",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
+      "count7d": 3
     }
   },
   "nvd": {
@@ -113,6 +113,14 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
           "kev": false,
           "epss": 0.9939999999999999
+        },
+        {
+          "id": "CVE-2026-146567",
+          "title": "A flaw was found in SSSD. This flaw allows privilege escalation to root on host systems configured with the Microsoft Entra ID identity provider. When default short-name group mapping is enabled, SSSD derives local Linux…",
+          "date": "2026-12-16",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146567",
+          "kev": false
         },
         {
           "id": "CVE-2026-145713",
@@ -140,15 +148,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
           "kev": true,
           "epss": 95.761
-        },
-        {
-          "id": "CVE-2026-87005",
-          "title": "linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the…",
-          "date": "2026-12-10",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87005",
-          "kev": false,
-          "epss": 0.424
         }
       ]
     },
@@ -161,16 +160,47 @@
       "items": []
     },
     "Cisco": {
-      "count": 1,
+      "count": 5,
       "items": [
         {
-          "id": "CVE-2026-131530",
-          "title": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying…",
-          "date": "2026-12-09",
+          "id": "CVE-2026-131524",
+          "title": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on…",
+          "date": "2026-12-16",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-131525",
+          "title": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection…",
+          "date": "2026-12-16",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131525",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-131526",
+          "title": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to cancel the in-progress multifactor authentication or password…",
+          "date": "2026-12-16",
           "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-          "kev": true,
-          "epss": 9.974
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131526",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-131527",
+          "title": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack an in-progress login attempt by another…",
+          "date": "2026-12-16",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131527",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-131529",
+          "title": "A vulnerability in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack a pending VPN session of another…",
+          "date": "2026-12-16",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131529",
+          "kev": false
         }
       ]
     },
@@ -233,58 +263,30 @@
       ]
     },
     "Fortinet": {
-      "count": 18,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-142383",
-          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker…",
-          "date": "2026-12-09",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+          "id": "CVE-2026-142384",
+          "title": "An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder…",
+          "date": "2026-12-10",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142384",
           "kev": false,
-          "epss": 2.469
-        },
-        {
-          "id": "CVE-2026-147577",
-          "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may…",
-          "date": "2026-12-09",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-          "kev": true,
-          "epss": 4.002
-        },
-        {
-          "id": "CVE-2026-149136",
-          "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an…",
-          "date": "2026-12-09",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
-          "kev": false,
-          "epss": 1.0919999999999999
-        },
-        {
-          "id": "CVE-2026-149137",
-          "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer…",
-          "date": "2026-12-09",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
-          "kev": false,
-          "epss": 1.8079999999999998
-        },
-        {
-          "id": "CVE-2026-149138",
-          "title": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
-          "date": "2026-12-09",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
-          "kev": false,
-          "epss": 0.895
+          "epss": 1.069
         }
       ]
     },
     "Lenovo": {
-      "count": 9,
+      "count": 10,
       "items": [
+        {
+          "id": "CVE-2026-126341",
+          "title": "A potential vulnerability was reported in the Lenovo Smart Paper Android application that could allow a third-party application to corrupt application data or cause denial of service.",
+          "date": "2026-12-16",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126341",
+          "kev": false
+        },
         {
           "id": "CVE-2026-120652",
           "title": "An authentication bypass vulnerability was discovered in Lenovo Vantage, Lenovo Commercial Vantage, and Lenovo Baiying that could allow a local authenticated user to execute code with elevated privileges.",
@@ -320,15 +322,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130897",
           "kev": false,
           "epss": 0.434
-        },
-        {
-          "id": "CVE-2026-130898",
-          "title": "A vulnerability was reported in Lenovo Smartedu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to execute arbitrary code.",
-          "date": "2026-12-10",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130898",
-          "kev": false,
-          "epss": 0.47200000000000003
         }
       ]
     },
@@ -341,27 +334,8 @@
       "items": []
     },
     "Palo Alto Networks": {
-      "count": 2,
-      "items": [
-        {
-          "id": "CVE-2026-0342",
-          "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to…",
-          "date": "2026-12-09",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-          "kev": true,
-          "epss": 4.324
-        },
-        {
-          "id": "CVE-2026-0343",
-          "title": "A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is…",
-          "date": "2026-12-09",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343",
-          "kev": false,
-          "epss": 0.597
-        }
-      ]
+      "count": 0,
+      "items": []
     }
   }
 }
