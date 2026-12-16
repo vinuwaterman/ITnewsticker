@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:22:16.686Z",
+  "generatedAt": "2026-12-16T17:29:40.171Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,12 +12,12 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
-      "date": "2026-12-15",
-      "summary": "No matter how intelligent technology gets, customers will always find ways to surprise us.",
+      "title": "Cracking the Code on HR Service Delivery: Enercon&#8217;s Enterprise Service Management Journey",
+      "date": "2026-12-16",
+      "summary": "At the wind energy pioneer, behind every turbine installation is an HR function.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
-      "count7d": 5
+      "url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+      "count7d": 6
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -30,20 +30,20 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "date": "2026-12-14",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "date": "2026-12-16",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA Important…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 3
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "count7d": 6
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
-      "date": "2026-12-15",
-      "summary": "Microsoft released the December 8 .NET Framework update, and a public proof of concept appeared the same day. Exploitation in the wild was seen on December 9, and CISA added CVE-2026-142748 (NemesIIS) to the KEV catalog that day with a federal deadline of December 12. The flaw was found by Adam Kues of Searchlight Cyber &#8230; Continued The post Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend appeared first on VMware…",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend/",
+      "title": "Getting Started with AI infrastructure quickstart in VCF",
+      "date": "2026-12-16",
+      "summary": "Part 1 of the AI infrastructure quickstart series: what is AI infrastructure quickstart and how to deploy its VMware vCenter plug-in. Every enterprise AI project eventually reaches the same practical question: how do we turn a collection of GPU servers, networks, storage, and software into infrastructure that an AI team can use?&#160; The individual building &#8230; Continued The post Getting Started with AI infrastructure quickstart in VCF appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
       "count7d": 10
     },
     "AWS": {
@@ -57,21 +57,21 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Bringing AI-Enabled Medical Support to the Mission Edge",
-      "date": "2026-12-15",
-      "summary": "How Dell and NASA are testing a superintelligence-enabled medical assistant to support crews when communications with Earth are limited.",
+      "title": "Dell Pro Rugged Durability Explained",
+      "date": "2026-12-16",
+      "summary": "Learn how Dell Pro Rugged systems are tested and certified, and how to choose the right rugged level for field work environments.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge",
-      "count7d": 15
+      "url": "https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained",
+      "count7d": 16
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "Lanzhou Shenyun Accelerates IT Infrastructure Production with Lenovo AI-Driven Smarter Factory Solutions",
-      "date": "2026-12-11",
-      "summary": "Lanzhou Shenyun worked with Lenovo to build a comprehensive manufacturing solution combining hardware, software and services from Lenovo Manufacturing Solutions.",
+      "title": "From our headquarters to our communities: Love on across North America",
+      "date": "2026-12-16",
+      "summary": "Across North America, more than 1,400 Lenovo employees participated in 52 projects across 19 communities.",
       "category": "feature",
-      "url": "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions/",
-      "count7d": 4
+      "url": "https://news.lenovo.com/headquarters-communities-love-on-across-north-america/",
+      "count7d": 6
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-      "date": "2026-12-14",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "date": "2026-12-15",
       "summary": "",
-      "category": "patch",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-      "count7d": 3
+      "category": "feature",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "count7d": 4
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "id": "CVE-2026-139933",
@@ -120,7 +120,8 @@
           "date": "2026-12-15",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145713",
-          "kev": false
+          "kev": false,
+          "epss": 0.49
         },
         {
           "id": "CVE-2026-151788",
@@ -129,7 +130,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151788",
           "kev": false,
-          "epss": 0.373
+          "epss": 0.5329999999999999
         },
         {
           "id": "CVE-2026-105519",
@@ -138,7 +139,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
           "kev": true,
-          "epss": 87.938
+          "epss": 95.761
         },
         {
           "id": "CVE-2026-87005",
@@ -191,7 +192,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118849",
           "kev": false,
-          "epss": 0.186
+          "epss": 0.233
         },
         {
           "id": "CVE-2026-118850",
@@ -200,7 +201,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118850",
           "kev": false,
-          "epss": 0.136
+          "epss": 0.167
         },
         {
           "id": "CVE-2026-118851",
@@ -209,7 +210,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118851",
           "kev": false,
-          "epss": 0.104
+          "epss": 0.17600000000000002
         },
         {
           "id": "CVE-2026-118852",
@@ -218,7 +219,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118852",
           "kev": false,
-          "epss": 0.14200000000000002
+          "epss": 0.179
         },
         {
           "id": "CVE-2026-118853",
@@ -227,7 +228,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118853",
           "kev": false,
-          "epss": 0.136
+          "epss": 0.23600000000000002
         }
       ]
     },
@@ -282,7 +283,7 @@
       ]
     },
     "Lenovo": {
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "id": "CVE-2026-120652",
@@ -349,7 +350,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
           "kev": true,
-          "epss": 1.611
+          "epss": 4.324
         },
         {
           "id": "CVE-2026-0343",
