@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:19:57.450Z",
+  "generatedAt": "2026-12-17T21:27:04.560Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -30,11 +30,11 @@
     },
     "Cisco": {
       "vendor": "Cisco",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "date": "2026-12-16",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA Important…",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "date": "2026-12-17",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
       "category": "critical",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
       "count7d": 5
     },
     "VMware": {
@@ -57,11 +57,11 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "What If AI Came to the Data?",
+      "title": "Are your servers ready for post-quantum cryptography?",
       "date": "2026-12-17",
-      "summary": "Learn how organizations can make order, inventory and contract data usable for AI where it already lives, without starting with a major migration.",
+      "summary": "Learn how IT leaders can prepare Dell PowerEdge servers for post-quantum cryptography with a phased server refresh, dual-signed firmware and five planning steps.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/what-if-ai-came-to-the-data-",
+      "url": "https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-",
       "count7d": 20
     },
     "Lenovo": {
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 8,
+      "count": 6,
       "items": [
         {
           "id": "CVE-2026-139933",
@@ -142,13 +142,13 @@
           "epss": 0.5329999999999999
         },
         {
-          "id": "CVE-2026-105519",
-          "title": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-          "date": "2026-12-10",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-          "kev": true,
-          "epss": 98.573
+          "id": "CVE-2026-153384",
+          "title": "In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user's API key. A user with no permissions could set the SCIM externalId on their own account…",
+          "date": "2026-12-17",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153384",
+          "kev": false,
+          "epss": 0.644
         }
       ]
     },
@@ -220,8 +220,49 @@
       ]
     },
     "VMware": {
-      "count": 0,
-      "items": []
+      "count": 13,
+      "items": [
+        {
+          "id": "CVE-2026-149556",
+          "title": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit…",
+          "date": "2026-12-17",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149557",
+          "title": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this…",
+          "date": "2026-12-17",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149557",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149558",
+          "title": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this…",
+          "date": "2026-12-17",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149558",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149559",
+          "title": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to…",
+          "date": "2026-12-17",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149559",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-149560",
+          "title": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware…",
+          "date": "2026-12-17",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149560",
+          "kev": false
+        }
+      ]
     },
     "AWS": {
       "count": 0,
