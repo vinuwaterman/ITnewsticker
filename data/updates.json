@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:18:39.532Z",
+  "generatedAt": "2026-12-18T13:12:16.415Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,12 +12,12 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
-      "date": "2026-12-17",
-      "summary": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle.",
+      "title": "The AI-Powered Future of Sales Performance Management",
+      "date": "2026-12-18",
+      "summary": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
-      "count7d": 5
+      "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
+      "count7d": 6
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Defend Your Infrastructure at the Speed of AI-Accelerated Threats",
+      "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
       "date": "2026-12-18",
-      "summary": "AI has fundamentally changed the threat landscape. The volume, velocity, and variety of cyberattacks have each climbed exponentially. The volume of published Common Vulnerabilities and Exposures (CVEs) has increased dramatically since the “Mythos Moment.” In October 2026, 17,057 CVEs were published, compared with 4,274 in October 2025, nearly a 300% increase. (1) The average time &#8230; Continued The post Defend Your Infrastructure at the Speed of AI-Accelerated Threats appeared first on VMware Blogs .",
-      "category": "patch",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/defend-your-infrastructure-at-the-speed-of-ai-accelerated-threats/",
+      "summary": "AI coding assistants seem to be a perfect fit at helping with this complexity of modern data centers. Yet, if you ask a general-purpose LLM in a generic chat window to write a script for your environment powered by VMware Cloud Foundation (VCF), your results may include non-existent PowerCLI cmdlets, outdated REST API endpoints, or &#8230; Continued The post A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN appeared first on VMware Blogs .",
+      "category": "feature",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
       "count7d": 10
     },
     "AWS": {
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 9,
+      "count": 10,
       "items": [
         {
           "id": "CVE-2026-122186",
@@ -149,8 +149,16 @@
       ]
     },
     "SAP": {
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "id": "CVE-2026-155292",
+          "title": "A vulnerability was identified in sap200 rapydmnee up to 1dc3e881d195a0429e3f442d8de403146908a7cc. This affects the function RapydmneeWebhookModuleFrontController::postProcess of the file controllers/front/webhook.php of the component Webhook Handler. Such manipulation leads to insufficient verification of data authenticity. The attack…",
+          "date": "2026-12-18",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155292",
+          "kev": false
+        },
         {
           "id": "CVE-2024-8928",
           "title": "Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown…",
