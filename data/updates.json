@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T21:27:04.560Z",
+  "generatedAt": "2026-12-18T00:55:20.364Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
+      "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
       "date": "2026-12-17",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
-      "count7d": 309
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+      "count7d": 313
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
-      "count7d": 6
+      "count7d": 5
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility",
+      "title": "Hands-On with VMware HyperArmor: New Lab Now Available!",
       "date": "2026-12-17",
-      "summary": "Great infrastructure meets you where you already work, and more and more of that work involves AI. With three new releases in the VMware Tanzu GemFire ecosystem, we are making it easier for application teams and platform operators new ways to access, monitor, and troubleshoot critical data workloads: Build in Any Language with Tanzu GemFire &#8230; Continued The post Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility appeared first on VMware Blogs .",
-      "category": "feature",
-      "url": "https://blogs.vmware.com/tanzu/tanzu-gemfire-expands-polyglot-connectivity-ai-agent-integration-and-incident-visibility/",
+      "summary": "Are you ready to lock down your ESX hosts with proactive, hypervisor-layer security? The new VMware HyperArmor Hands-on Lab (HOL-2751-01-VCF-L) is now live, giving you guided practice with “known-good” guardrails, SSH multi-factor authentication, centralized visibility, and runtime enforcement on ESX hosts.&#160; Figure 1: HyperArmor separates central management from local host enforcement. No one wants to &#8230; Continued The post Hands-On with VMware HyperArmor: New Lab Now Available! appeared first on VMware Blogs .",
+      "category": "patch",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/hands-on-vmware-hyperarmor-new-lab-now-available/",
       "count7d": 10
     },
     "AWS": {
@@ -71,7 +71,7 @@
       "summary": "From social media managers to digital content creators, a new generation of workers is redefining workflow without losing time, files, and focus along the way.",
       "category": "feature",
       "url": "https://news.lenovo.com/switching-devices-always-feel-like-starting-over/",
-      "count7d": 6
+      "count7d": 4
     },
     "Fortinet": {
       "vendor": "Fortinet",
@@ -103,16 +103,39 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 6,
+      "count": 9,
       "items": [
         {
-          "id": "CVE-2026-139933",
-          "title": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-          "date": "2026-12-10",
+          "id": "CVE-2026-122186",
+          "title": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+          "date": "2026-12-17",
           "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
-          "kev": false,
-          "epss": 0.9939999999999999
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-125148",
+          "title": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+          "date": "2026-12-17",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-109489",
+          "title": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+          "date": "2026-12-17",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109489",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-139928",
+          "title": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+          "date": "2026-12-17",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928",
+          "kev": false
         },
         {
           "id": "CVE-2026-146567",
@@ -122,33 +145,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146567",
           "kev": false,
           "epss": 0.253
-        },
-        {
-          "id": "CVE-2026-145713",
-          "title": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
-          "date": "2026-12-15",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145713",
-          "kev": false,
-          "epss": 0.49
-        },
-        {
-          "id": "CVE-2026-151788",
-          "title": "In JetBrains Hub before 2026.3.2121 cross-organization account takeover was possible in multi-tenant Microsoft Entra ID configurations.",
-          "date": "2026-12-14",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151788",
-          "kev": false,
-          "epss": 0.5329999999999999
-        },
-        {
-          "id": "CVE-2026-153384",
-          "title": "In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user's API key. A user with no permissions could set the SCIM externalId on their own account…",
-          "date": "2026-12-17",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153384",
-          "kev": false,
-          "epss": 0.644
         }
       ]
     },
