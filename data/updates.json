@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:12:16.415Z",
+  "generatedAt": "2026-12-18T18:17:44.938Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -21,11 +21,11 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Can ChatGPT leak your company&#8217;s data? What every employee should know",
-      "date": "2026-12-17",
-      "summary": "Key takeaways ChatGPT doesn&#8217;t show your chats to other users. Company data leaks through four ordinary paths: the wrong account, a stolen sign-in, a platform or vendor flaw, and connected apps. &#8220;Used for training&#8221; isn&#8217;t the same as &#8220;visible to other people.&#8221; Either way, a personal account isn&#8217;t the place for company information. Before you paste, check whether you&#8217;re in a personal account or a company-managed workspace. Already pasted something sensitive? Delete the chat, revoke any exposed credentials, and report…",
+      "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
+      "date": "2026-12-18",
+      "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running. The post Announcing Microsoft Teams Chat Protection for Veeam Data Cloud appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/can-chatgpt-leak-company-data.html",
+      "url": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
       "count7d": 5
     },
     "Cisco": {
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
+      "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
       "date": "2026-12-18",
-      "summary": "AI coding assistants seem to be a perfect fit at helping with this complexity of modern data centers. Yet, if you ask a general-purpose LLM in a generic chat window to write a script for your environment powered by VMware Cloud Foundation (VCF), your results may include non-existent PowerCLI cmdlets, outdated REST API endpoints, or &#8230; Continued The post A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN appeared first on VMware Blogs .",
+      "summary": "Series · Part 6 of 6 The VCF 9.1 VPC Networking Mental Model 1VCF 9.1 VPC Networking, Part 1: From External Connection to VPC 2VCF 9.1 VPC Networking, Part 2: IP Blocks, External Connections, Transit Gateways, Subnets, and NAT 3VCF 9.1 VPC Networking, Part 3: The Distributed Transit Gateway 4VCF 9.1 VPC Networking, Part 4: &#8230; Continued The post VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage appeared first on VMware Blogs .",
       "category": "feature",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/vcf-9-1-vpc-networking-part-6-the-vpc-north-south-firewall-and-its-coverage/",
       "count7d": 10
     },
     "AWS": {
@@ -57,11 +57,11 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Are your servers ready for post-quantum cryptography?",
-      "date": "2026-12-17",
-      "summary": "Learn how IT leaders can prepare Dell PowerEdge servers for post-quantum cryptography with a phased server refresh, dual-signed firmware and five planning steps.",
+      "title": "Make Your CISO Your AI Growth Partner",
+      "date": "2026-12-18",
+      "summary": "",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-",
+      "url": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
       "count7d": 20
     },
     "Lenovo": {
@@ -75,11 +75,11 @@
     },
     "Fortinet": {
       "vendor": "Fortinet",
-      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+      "title": "Path confusion vulnerability in GUI",
       "date": "2026-12-09",
-      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-15 00:00:00",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.This vulnerability is currently under active exploitation with the following indicators of compromise: IP:23.165.56.13745.148.124.127144.124.230.104116.202.171.167179.184.27.8 Revised on 2026-12-18 00:00:00",
       "category": "patch",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
       "count7d": 1
     },
     "CrowdStrike": {
@@ -111,7 +111,8 @@
           "date": "2026-12-17",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
-          "kev": false
+          "kev": false,
+          "epss": 0.616
         },
         {
           "id": "CVE-2026-125148",
@@ -119,7 +120,8 @@
           "date": "2026-12-17",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
-          "kev": false
+          "kev": false,
+          "epss": 0.9209999999999999
         },
         {
           "id": "CVE-2026-109489",
@@ -127,7 +129,8 @@
           "date": "2026-12-17",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109489",
-          "kev": false
+          "kev": false,
+          "epss": 0.7889999999999999
         },
         {
           "id": "CVE-2026-139928",
@@ -135,7 +138,8 @@
           "date": "2026-12-17",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928",
-          "kev": false
+          "kev": false,
+          "epss": 0.394
         },
         {
           "id": "CVE-2026-146567",
@@ -165,7 +169,8 @@
           "date": "2026-12-17",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
-          "kev": false
+          "kev": false,
+          "epss": 0.5660000000000001
         }
       ]
     },
@@ -183,7 +188,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
           "kev": true,
-          "epss": 9.440999999999999
+          "epss": 9.849
         },
         {
           "id": "CVE-2026-131525",
@@ -232,7 +237,8 @@
           "date": "2026-12-17",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
-          "kev": false
+          "kev": false,
+          "epss": 0.192
         },
         {
           "id": "CVE-2026-149557",
@@ -240,7 +246,8 @@
           "date": "2026-12-17",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149557",
-          "kev": false
+          "kev": false,
+          "epss": 0.192
         },
         {
           "id": "CVE-2026-149558",
@@ -248,7 +255,8 @@
           "date": "2026-12-17",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149558",
-          "kev": false
+          "kev": false,
+          "epss": 0.192
         },
         {
           "id": "CVE-2026-149559",
@@ -256,7 +264,8 @@
           "date": "2026-12-17",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149559",
-          "kev": false
+          "kev": false,
+          "epss": 0.158
         },
         {
           "id": "CVE-2026-149560",
@@ -264,7 +273,8 @@
           "date": "2026-12-17",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149560",
-          "kev": false
+          "kev": false,
+          "epss": 0.13699999999999998
         }
       ]
     },
@@ -336,7 +346,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146231",
           "kev": false,
-          "epss": 0.27599999999999997
+          "epss": 0.20500000000000002
         },
         {
           "id": "CVE-2026-126341",
