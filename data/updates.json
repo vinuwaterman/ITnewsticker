@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:55:20.364Z",
+  "generatedAt": "2026-12-18T06:18:39.532Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -39,11 +39,11 @@
     },
     "VMware": {
       "vendor": "VMware",
-      "title": "Hands-On with VMware HyperArmor: New Lab Now Available!",
-      "date": "2026-12-17",
-      "summary": "Are you ready to lock down your ESX hosts with proactive, hypervisor-layer security? The new VMware HyperArmor Hands-on Lab (HOL-2751-01-VCF-L) is now live, giving you guided practice with “known-good” guardrails, SSH multi-factor authentication, centralized visibility, and runtime enforcement on ESX hosts.&#160; Figure 1: HyperArmor separates central management from local host enforcement. No one wants to &#8230; Continued The post Hands-On with VMware HyperArmor: New Lab Now Available! appeared first on VMware Blogs .",
+      "title": "Defend Your Infrastructure at the Speed of AI-Accelerated Threats",
+      "date": "2026-12-18",
+      "summary": "AI has fundamentally changed the threat landscape. The volume, velocity, and variety of cyberattacks have each climbed exponentially. The volume of published Common Vulnerabilities and Exposures (CVEs) has increased dramatically since the “Mythos Moment.” In October 2026, 17,057 CVEs were published, compared with 4,274 in October 2025, nearly a 300% increase. (1) The average time &#8230; Continued The post Defend Your Infrastructure at the Speed of AI-Accelerated Threats appeared first on VMware Blogs .",
       "category": "patch",
-      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/hands-on-vmware-hyperarmor-new-lab-now-available/",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/defend-your-infrastructure-at-the-speed-of-ai-accelerated-threats/",
       "count7d": 10
     },
     "AWS": {
@@ -66,12 +66,12 @@
     },
     "Lenovo": {
       "vendor": "Lenovo",
-      "title": "The perils of constantly switching devices: Why does it always feel like starting over?",
-      "date": "2026-12-17",
-      "summary": "From social media managers to digital content creators, a new generation of workers is redefining workflow without losing time, files, and focus along the way.",
+      "title": "Bringing Physical AI into Energy Operations: Lenovo Expands Collaboration from Local to Global Markets",
+      "date": "2026-12-18",
+      "summary": "Lenovo is bringing Physical AI into real-world operations by combining AI devices, edge computing, intelligent infrastructure, and deep industry expertise to improve safety, efficiency, and operational insight.",
       "category": "feature",
-      "url": "https://news.lenovo.com/switching-devices-always-feel-like-starting-over/",
-      "count7d": 4
+      "url": "https://news.lenovo.com/bringing-physical-ai-into-energy-operations-lenovo-expands-collaboration-with-china-southern-power-grid-from-china-to-global-markets/",
+      "count7d": 5
     },
     "Fortinet": {
       "vendor": "Fortinet",
