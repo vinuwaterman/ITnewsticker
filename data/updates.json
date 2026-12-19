@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:31:26.681Z",
+  "generatedAt": "2026-12-19T06:54:27.854Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -21,11 +21,11 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
-      "date": "2026-12-18",
-      "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running. The post Announcing Microsoft Teams Chat Protection for Veeam Data Cloud appeared first on Veeam Software Official Blog .",
+      "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
+      "date": "2026-12-19",
+      "summary": "Since the Veeam Software Appliance was first launched in 2025, one of the most common questions has been, “When can I migrate my Windows server to it?” The post Moving to V13.2: Your Veeam Software Appliance questions, answered appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
+      "url": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
       "count7d": 5
     },
     "Cisco": {
