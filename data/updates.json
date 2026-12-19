@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:59:14.163Z",
+  "generatedAt": "2026-12-19T17:31:49.202Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -112,7 +112,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
           "kev": false,
-          "epss": 0.616
+          "epss": 0.822
         },
         {
           "id": "CVE-2026-125148",
@@ -121,7 +121,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
           "kev": false,
-          "epss": 0.9209999999999999
+          "epss": 1.821
         },
         {
           "id": "CVE-2026-109489",
@@ -130,7 +130,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109489",
           "kev": false,
-          "epss": 0.7889999999999999
+          "epss": 1.024
         },
         {
           "id": "CVE-2026-139928",
@@ -139,7 +139,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928",
           "kev": false,
-          "epss": 0.394
+          "epss": 0.585
         },
         {
           "id": "CVE-2026-146567",
@@ -161,7 +161,8 @@
           "date": "2026-12-18",
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155292",
-          "kev": false
+          "kev": false,
+          "epss": 0.303
         },
         {
           "id": "CVE-2024-8928",
@@ -170,7 +171,7 @@
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
           "kev": false,
-          "epss": 0.5660000000000001
+          "epss": 1.944
         }
       ]
     },
@@ -238,7 +239,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
           "kev": false,
-          "epss": 0.192
+          "epss": 0.47600000000000003
         },
         {
           "id": "CVE-2026-149557",
@@ -247,7 +248,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149557",
           "kev": false,
-          "epss": 0.192
+          "epss": 0.44600000000000006
         },
         {
           "id": "CVE-2026-149558",
@@ -256,7 +257,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149558",
           "kev": false,
-          "epss": 0.192
+          "epss": 0.464
         },
         {
           "id": "CVE-2026-149559",
@@ -265,7 +266,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149559",
           "kev": false,
-          "epss": 0.158
+          "epss": 0.406
         },
         {
           "id": "CVE-2026-149560",
@@ -274,7 +275,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149560",
           "kev": false,
-          "epss": 0.13699999999999998
+          "epss": 0.35300000000000004
         }
       ]
     },
@@ -346,7 +347,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146231",
           "kev": false,
-          "epss": 0.20500000000000002
+          "epss": 0.267
         },
         {
           "id": "CVE-2026-126341",
