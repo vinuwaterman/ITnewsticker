@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:32:15.108Z",
+  "generatedAt": "2026-12-21T19:45:05.738Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -12,20 +12,20 @@
     },
     "SAP": {
       "vendor": "SAP",
-      "title": "The AI-Powered Future of Sales Performance Management",
-      "date": "2026-12-18",
-      "summary": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
+      "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+      "date": "2026-12-21",
+      "summary": "Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.",
       "category": "feature",
-      "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
-      "count7d": 5
+      "url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+      "count7d": 6
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
-      "date": "2026-12-19",
-      "summary": "Since the Veeam Software Appliance was first launched in 2025, one of the most common questions has been, “When can I migrate my Windows server to it?” The post Moving to V13.2: Your Veeam Software Appliance questions, answered appeared first on Veeam Software Official Blog .",
-      "category": "feature",
-      "url": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
+      "title": "The NSA&#8217;s post-quantum advisory applies to your cloud data, too (here&#8217;s how Veeam protects it)",
+      "date": "2026-12-21",
+      "summary": "On Dec. 2, the NSA urged organizations to move to post-quantum cryptography as soon as possible. My colleague Brad Linch explained what the advisory means for the backups you run yourself with Veeam Backup &#038; Replication and laid out a 90-day plan to act on it. This post, in addition, covers your cloud backups in Veeam Data Cloud: how we protect them today and what comes next. The post The NSA&#8217;s post-quantum advisory applies to your cloud data, too (here&#8217;s…",
+      "category": "patch",
+      "url": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
       "count7d": 5
     },
     "Cisco": {
@@ -57,11 +57,11 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Make Your CISO Your AI Growth Partner",
-      "date": "2026-12-18",
-      "summary": "",
+      "title": "Agentic AI and You: Sizing an AI Workstation",
+      "date": "2026-12-21",
+      "summary": "Learn how to size an AI workstation for agent workloads by comparing memory, bandwidth, and precision—and estimating payback versus cloud costs.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
+      "url": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
       "count7d": 20
     },
     "Lenovo": {
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 10,
+      "count": 8,
       "items": [
         {
           "id": "CVE-2026-122186",
@@ -284,54 +284,8 @@
       "items": []
     },
     "Dell": {
-      "count": 7,
-      "items": [
-        {
-          "id": "CVE-2026-118849",
-          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with local access could potentially exploit this vulnerability, leading to Code execution.",
-          "date": "2026-12-14",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118849",
-          "kev": false,
-          "epss": 0.233
-        },
-        {
-          "id": "CVE-2026-118850",
-          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Use of Externally Controlled Format String vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to Denial of service and…",
-          "date": "2026-12-14",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118850",
-          "kev": false,
-          "epss": 0.167
-        },
-        {
-          "id": "CVE-2026-118851",
-          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with local access could potentially exploit this vulnerability, leading to Code execution.",
-          "date": "2026-12-14",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118851",
-          "kev": false,
-          "epss": 0.17600000000000002
-        },
-        {
-          "id": "CVE-2026-118852",
-          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. A high-privileged attacker with local access could potentially exploit this vulnerability, leading to Denial of service.",
-          "date": "2026-12-14",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118852",
-          "kev": false,
-          "epss": 0.179
-        },
-        {
-          "id": "CVE-2026-118853",
-          "title": "Dell Inventory Collector Client, versions prior to 15.0.3, contains an Improper Null Termination vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to DeniaI of service and Information disclosure.",
-          "date": "2026-12-14",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118853",
-          "kev": false,
-          "epss": 0.23600000000000002
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "Fortinet": {
       "count": 0,
