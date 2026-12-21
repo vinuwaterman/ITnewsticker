@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:08:09.077Z",
+  "generatedAt": "2026-12-21T02:29:51.405Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-      "count7d": 539
+      "count7d": 537
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
-      "count7d": 6
+      "count7d": 5
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
-      "count7d": 3
+      "count7d": 2
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -98,7 +98,7 @@
       "summary": "Up until very recently, organizations generally assumed they had 3-5 years before they needed to be fully transitioned to post-quantum cryptography (PQC). This was based on the uncertain timing of when quantum &#8230; The post Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography appeared first on Palo Alto Networks Blog .",
       "category": "feature",
       "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
-      "count7d": 3
+      "count7d": 2
     }
   },
   "nvd": {
