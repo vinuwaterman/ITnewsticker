@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T16:31:19.708Z",
+  "generatedAt": "2026-12-22T21:40:16.275Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
       "date": "2026-12-22",
-      "summary": "Information published.",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-      "count7d": 307
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+      "count7d": 309
     },
     "SAP": {
       "vendor": "SAP",
@@ -106,6 +106,15 @@
       "count": 8,
       "items": [
         {
+          "id": "CVE-2026-152139",
+          "title": "Improper verification of cryptographic signature vulnerability in Apache Syncope. Apache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or…",
+          "date": "2026-12-22",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139",
+          "kev": false,
+          "epss": 0.20500000000000002
+        },
+        {
           "id": "CVE-2026-122186",
           "title": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
           "date": "2026-12-17",
@@ -140,15 +149,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928",
           "kev": false,
           "epss": 0.585
-        },
-        {
-          "id": "CVE-2026-146567",
-          "title": "A flaw was found in SSSD. This flaw allows privilege escalation to root on host systems configured with the Microsoft Entra ID identity provider. When default short-name group mapping is enabled, SSSD derives local Linux…",
-          "date": "2026-12-16",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146567",
-          "kev": false,
-          "epss": 0.256
         }
       ]
     },
@@ -284,7 +284,7 @@
       "items": []
     },
     "Dell": {
-      "count": 9,
+      "count": 31,
       "items": [
         {
           "id": "CVE-2026-138779",
@@ -303,27 +303,27 @@
           "kev": false
         },
         {
+          "id": "CVE-2026-143889",
+          "title": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit…",
+          "date": "2026-12-22",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143889",
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-143892",
+          "title": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Use of Hard-coded Credentials vulnerability. A low privileged attacker with local access could potentially exploit this…",
+          "date": "2026-12-22",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143892",
+          "kev": false
+        },
+        {
           "id": "CVE-2026-138775",
           "title": "Dell Secure Connect Gateway Virtual Edition prior to 5.38.00.14, contains an Improper Limitation of a Pathname to a Restricted Directory vulnerability in CEMC service. A low privileged local attacker could potentially exploit this vulnerability, leading…",
           "date": "2026-12-22",
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138775",
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-138776",
-          "title": "Dell Secure Connect Gateway Virtual Edition prior to 5.38.00.14, contains a Missing Authentication for Critical Function vulnerability in Configuration tool service. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Information disclosure.",
-          "date": "2026-12-22",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138776",
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-138780",
-          "title": "Dell Secure Connect Gateway Virtual Edition prior to 5.38.00.14, contains a Stack-based Buffer Overflow vulnerability in Linux connectemc service. A low privileged local attacker could potentially exploit this vulnerability, leading to Remote execution.",
-          "date": "2026-12-22",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138780",
           "kev": false
         }
       ]
