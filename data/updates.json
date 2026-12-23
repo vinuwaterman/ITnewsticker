@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:40:16.275Z",
+  "generatedAt": "2026-12-23T01:59:43.167Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-      "count7d": 309
+      "count7d": 284
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "WALLDORF and PARIS — The planned acquisition represents a significant step toward SAP's vision of the Autonomous Enterprise.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
-      "count7d": 5
+      "count7d": 4
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -26,7 +26,7 @@
       "summary": "On Dec. 2, the NSA urged organizations to move to post-quantum cryptography as soon as possible. My colleague Brad Linch explained what the advisory means for the backups you run yourself with Veeam Backup &#038; Replication and laid out a 90-day plan to act on it. This post, in addition, covers your cloud backups in Veeam Data Cloud: how we protect them today and what comes next. The post The NSA&#8217;s post-quantum advisory applies to your cloud data, too (here&#8217;s…",
       "category": "patch",
       "url": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
-      "count7d": 5
+      "count7d": 4
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -35,7 +35,7 @@
       "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This…",
       "category": "critical",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "count7d": 5
+      "count7d": 2
     },
     "VMware": {
       "vendor": "VMware",
@@ -44,7 +44,7 @@
       "summary": "本ブログ記事は、2026年4月28日にVMware Cloud Foundation（VCF）公式ブログで公開された「Post-Quantum Readiness on VMware Cloud Foundation」の更新翻訳版です。 2026年12月4日 追記: 新しい耐量子暗号（PQC）のタイムラインや、暗号技術および暗号解読に関する最新の進展をまとめたアップデート記事が公開されました。本ページの内容は量子コンピューティングに関する基礎情報として現在も有益であるため公開を継続していますが、最新のステータスについてはアップデート記事をご参照ください。 今日、ほとんどのデジタル通信を保護しているRSAや楕円曲線暗号などのアルゴリズムは、過去数十年のコンピューティング技術の進歩をもってしても、従来のコンピュータでは現実的な時間内に解読できない数学的問題に依存しています。しかし、量子コンピュータは根本的に異なる原理で動作します。従来のコンピュータは「0」または「1」のいずれか単一の値を保持する「ビット」を使用します。一方、量子コンピュータは、0と1の状態がそれぞれ独自の重みを持って同時に重ね合わさった状態で存在する「量子ビット（キュービット）」を使用します。物理学者はこれを「重ね合わせ（スーパーポジション）」と呼びますが、これは私たちが慣れ親しんだ確定的な状態の論理的世界とはかけ離れた、極めて直感に反する現象です。 しかし、この直感に反する性質は生産的な用途に活用できます。たとえば、量子ビット同士を「量子もつれ（エンタングルメント）」の状態にすることで、個別の要素としてではなく連動したグループとして振る舞わせることができます。量子コンピュータは、こうした潜在的に数十億〜数千億もの状態を一度に処理し、「干渉」と呼ばれるプロセスを用いて誤った答えを打ち消し、正しい答えを強調します。その結果、従来のコンピュータでは数十億年かかるような問題が、はるかに短い時間で解けるようになります。これは創薬や気候モデリングなどの分野では歓迎すべきことですが、残念ながら現代の暗号技術にとっては脅威となり得ます。多くの状態を効率的に処理できる量子コンピュータの能力は、RSA-2048やECDSAといったマルチビット暗号技術を数時間で解読してしまう可能性を秘めているのです。 幸いなことに、暗号を解読する能力は理論上現実のものですが、実用的な規模ではまだ実現されていません。今日の量子コンピュータは小規模でノイズが多く、エラーが発生しやすいため、実際の量子ハードウェアで素因数分解に成功した最大の数値も、暗号鍵のサイズに比べればまだごくわずかなものです。実際の暗号を解読できる量子コンピュータを構築するためのエンジニアリング上の課題は大きく、世界中の研究者や政府がその開発に積極的に取り組んでいます。したがって、脅威は現実味を帯びているものの、それが到来する前に回復力（レジリエンス）のある解決策を準備するための十分な時間は残されています。 量子コンピュータと耐量子暗号（PQC） 現代の暗号技術に対する具体的な脅威は、従来のコンピュータでは解けない問題を解決する量子アルゴリズムから生じます。最も重要なのが、1994年に発表された「ショアのアルゴリズム（Shor&#8217;s algorithm）」です。これは、今日のインターネットにおける公開鍵暗号の基盤であるRSA暗号や楕円曲線暗号の背後にある困難な数学的問題を標的にします。現在使用されている鍵サイズでは、これらの問題は従来のコンピュータでは事実上解読不可能であり、それが現在の暗号が機能している理由です。しかし、十分な性能を備えた量子コンピュータがショアのアルゴリズムを実行すれば、TLSセッションの機密性、コード署名の完全性、そして公開鍵基盤（PKI）のトラストアンカーを破るのに十分な速さで問題を解いてしまいます。 問題は「実現するかどうか」ではなく「いつ実現するか」です。量子コンピューティングの進歩は着実に積み重なっており、導入済みシステムの移行には慣性（時間）がかかるため、実用的な量子コンピュータが誕生する頃には、すでに移行が相当程度進んでいなければなりません。攻撃者が現在暗号化されているデータを盗み出し、将来量子コンピュータが実用化された時点で復号する「Harvest-Now, Decrypt-Later（今収集し、後で復号する）」と呼ばれる攻撃が存在するため、これは特に重要です。医療記録、企業秘密、政府の通信など、長期間機密性を保つ必要があるデータは、今日すでに傍受のリスクにさらされています。 これに対する解決策が、量子コンピュータと従来のコンピュータの双方に対して安全であるように設計された次世代の暗号手法・アルゴリズムである耐量子暗号（Post-Quantum Cryptography: PQC）です。米国国立標準技術研究所（NIST）は近年、欧州電気通信標準化機構（ETSI）、国際標準化機構（ISO）、インターネット技術タスクフォース（IETF）などの国際機関と協力しながら、この分野の標準策定を主導してきました。数年にわたる研究を経て、2024年にNISTは初のPQC標準を発表しました。これは、量子コンピュータからのサイバー攻撃に耐えうるように設計・検証された主要な暗号アルゴリズム群です。2027年までにはさらなるアルゴリズムの標準化が見込まれており、NISTはそれ以降もさらなる署名スキームを選定するための並行トラックを進めています。 しかし、標準が整うことは始まりに過ぎません。実際にそれらを導入するには、業界全体のソフトウェア、ハードウェア、および各種標準への対応が必要になります。欧州連合（EU）、英国、米国を含む世界中の規制当局は、すでにPQCへの段階的なロードマップと移行期限を設定しています。 VMware Cloud Foundation の現状 何を変更する必要があるかを説明する前に、変更する必要がないものに注目する価値があります。VMware Cloud Foundation（VCF）の内部で行われる処理の多くは、量子コンピュータによって深刻な脅威にさらされる可能性が低い暗号技術をすでに使用しています。 最もリスクが高いのは、ネットワーク越しに一度も通信したことがない二者間で信頼を確立するための「公開鍵暗号」です。ブラウザが初めて訪れるウェブサイトにアクセスするとき、スマートフォンが企業のVPNに接続するとき、あるいはソフトウェアアップデートがベンダーの署名に対して検証されるとき、常に公開鍵暗号がその役割を担っています。RSA、楕円曲線暗号、そしてNISTが標準化したPQCアルゴリズムが対象としているのはこの領域であり、移行作業の大半もここに集中します。一方で、セキュアなシステムが実際に行っている処理の多くは、一度信頼が確立された後の「バルクデータ（大量データ）の保護」であり、これには双方が同じ秘密鍵を共有する「共通鍵暗号（対称鍵暗号）」が使われます。暗号化におけるAESと、ハッシュ化におけるSHAがその最も一般的な例です。これらはいずれも公開鍵暗号に比べて量子攻撃に対する脆弱性がはるかに低く、VCFが使用している鍵長および出力サイズであれば、予見可能な将来にわたって十分な強度を維持します。 実務的な観点から言えば、VCFにはすでに一定レベルの耐量子性が組み込まれていることになります。VMware vSANの保存データ暗号化、仮想マシン（VM）暗号化、vMotion暗号化などの機能はすべて、256ビット以上のAESを使用しています。また、プラットフォーム内のハッシュ化には、デフォルトでSHA-256以上が使用されています。これらについては、直ちに移行を行う必要はありません。 VCFデプロイメントの「内部信頼モデル」もここで重要な意味を持ちます。量子コンピュータのリスクにさらされる公開鍵暗号の多くは、面識がなく直接お互いを検証できない当事者間で信頼を確立するために使われます。VCFの動作はこれとは異なります。デプロイメント内の信頼は、組織自身によって支えられています。管理者はホストをクラスタに追加する際に暗号化ホストフィンガープリントを確認し、証明書は組織が管理するインフラによって発行・管理され、IDは組織が所有するディレクトリに対して検証されます。量子コンピュータを持つ攻撃者であっても、信頼の基盤となる管理制御を侵害しない限り、この信頼の連鎖に割り込むことはできません。だからといってVCF内部の公開鍵暗号がPQC移行と無関係になるわけではありませんが、純粋に数学のみで信頼を確立するオープンなインターネットのシナリオとは、侵害された場合のリスクの性質が異なるということです。 また、BroadcomはPQC標準が完全に成熟するのを待たずに、耐量子保護の提供を開始しています。VMware Avi Load Balancer はすでにTLSにおけるハイブリッド耐量子鍵交換をサポートしており、外部向けの通信を今日から保護するのに役立っています。VCFの他のコンポーネントについても、アップストリームの暗号ライブラリや上位層の標準が成熟するのに合わせて、同様の形でPQCサポートが追加されていく予定です。 PQC対応版 VCF への道のり Broadcomのコミットメント: Broadcomは、NSAがCNSA 2.0で義務付けているタイムラインに沿って、VCFにPQC耐性のあるアルゴリズムと手法を採用することにコミットしており、2035年までに耐量子アルゴリズムへの完全移行が求められています。NISTも移行計画「IR 8547」においてこれと歩調を合わせた技術的期限を設定しており、RSA-2048などの量子脆弱性を持つアルゴリズムを2030年までに非推奨（deprecate）とし、2035年までに使用禁止（disallow）とする方針です。VCFで完全なPQCサポートを実現するには、Broadcomの外部で行われる作業に依存する部分があります。暗号ライブラリが更新されてFIPS認証を取得する必要があり、VCFが依存するアップストリームのソフトウェアコンポーネントがそれらのライブラリを取り込む必要があり、さらに証明書やプロトコルでPQCアルゴリズムをどのように使用するかを定めた上位層の標準が確定する必要があります。この移行におけるBroadcomの役割は、これらのアップストリームの要素が利用可能になった際に即座に耐量子サポートを提供できるよう、今からVCFスタックを準備しておくことです。 ライブラリと標準への依存: VCFにおけるPQCの実装は、本番環境で有効化する前にアップストリームで完了していなければならない作業に左右されます。VCFはFIPSに準拠しているため、FIPS認証済みの実装が利用可能になるまでPQCアルゴリズムを有効化することはできません。NISTは2024年8月にML-KEM、ML-DSA、SLH-DSAの最終版を公開し、主要な暗号ライブラリは迅速にその採用を進めてきました。OpenSSLやBouncy Castleなどの最新リリースには実装が含まれており、現在それらの実装に対するFIPS認証が進められています。認証済みバージョンが広く利用可能になるまでにはさらに時間がかかり、VCFが依存するソフトウェアコンポーネントに組み込まれるまでにはさらに時間を要します。また、標準化団体も上位層でのアルゴリズムの使用方法を現在確定させている段階です。署名アルゴリズムをさらに標準化するFIPS 206は、2026年後半から2027年初頭にかけて策定される見込みです。PQC鍵および署名用のX.509証明書フォーマットや、ハイブリッド通信の標準など、その他上位層の標準もそれぞれの標準化団体で審議が進められています。PKIをPQCへ移行することは、単に署名アルゴリズムを置き換えるだけにとどまらず、認証局（CA）インフラ、失効システム、そして多くの組織が自動化のために利用している証明書ライフサイクル管理ツールにまで及びます。 VCF内部ですでに進行中の取り組み: Broadcomは、VCFのPQC対応を進めるための具体的な機能をすでにリリースしており、現在も構築を続けています。ハイパーバイザーとVMware vCenterの双方に対して「TLSプロファイル」をリリースしており、組織が環境全体で事前定義されたTLS設定を簡単に設定、適用、監査できるようにしています。この機能はVCFのビジョンの一環としてさらに拡張されています。また、VCF全体で使用されている暗号アルゴリズムをマッピングし、PQC移行の影響を受ける領域を特定する「暗号部品表（CBOM: Crypto Bill &#8230; Continued The post VMware Cloud Foundation における耐量子（ポスト量子）への備え appeared first on VMware Blogs .",
       "category": "eol",
       "url": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-readiness-on-vcf.html",
-      "count7d": 10
+      "count7d": 8
     },
     "AWS": {
       "vendor": "AWS",
@@ -62,7 +62,7 @@
       "summary": "Learn how to size an AI workstation for agent workloads by comparing memory, bandwidth, and precision—and estimating payback versus cloud costs.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
-      "count7d": 17
+      "count7d": 13
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -71,7 +71,7 @@
       "summary": "Lenovo is bringing Physical AI into real-world operations by combining AI devices, edge computing, intelligent infrastructure, and deep industry expertise to improve safety, efficiency, and operational insight.",
       "category": "feature",
       "url": "https://news.lenovo.com/bringing-physical-ai-into-energy-operations-lenovo-expands-collaboration-with-china-southern-power-grid-from-china-to-global-markets/",
-      "count7d": 5
+      "count7d": 3
     },
     "Fortinet": {
       "vendor": "Fortinet",
