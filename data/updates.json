@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:40:07.226Z",
+  "generatedAt": "2026-12-23T16:21:32.795Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -112,7 +112,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139",
           "kev": false,
-          "epss": 0.20500000000000002
+          "epss": 0.366
         },
         {
           "id": "CVE-2026-122186",
@@ -292,7 +292,8 @@
           "date": "2026-12-22",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138779",
-          "kev": false
+          "kev": false,
+          "epss": 0.246
         },
         {
           "id": "CVE-2026-143888",
@@ -300,7 +301,8 @@
           "date": "2026-12-22",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143888",
-          "kev": false
+          "kev": false,
+          "epss": 0.398
         },
         {
           "id": "CVE-2026-143889",
@@ -308,7 +310,8 @@
           "date": "2026-12-22",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143889",
-          "kev": false
+          "kev": false,
+          "epss": 0.398
         },
         {
           "id": "CVE-2026-143892",
@@ -316,7 +319,8 @@
           "date": "2026-12-22",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143892",
-          "kev": false
+          "kev": false,
+          "epss": 0.135
         },
         {
           "id": "CVE-2026-138775",
@@ -324,7 +328,8 @@
           "date": "2026-12-22",
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138775",
-          "kev": false
+          "kev": false,
+          "epss": 0.178
         }
       ]
     },
@@ -333,17 +338,8 @@
       "items": []
     },
     "Lenovo": {
-      "count": 2,
+      "count": 1,
       "items": [
-        {
-          "id": "CVE-2026-146231",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying Invalidate all GPCs in kvm_flush_shadow_all(), i.e. when a VM or its owning process…",
-          "date": "2026-12-16",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146231",
-          "kev": false,
-          "epss": 0.268
-        },
         {
           "id": "CVE-2026-126341",
           "title": "A potential vulnerability was reported in the Lenovo Smart Paper Android application that could allow a third-party application to corrupt application data or cause denial of service.",
