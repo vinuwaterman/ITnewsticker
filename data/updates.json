@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:21:32.795Z",
+  "generatedAt": "2026-12-23T21:27:59.910Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "id": "CVE-2026-152139",
@@ -180,52 +180,16 @@
       "items": []
     },
     "Cisco": {
-      "count": 6,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-131524",
-          "title": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on…",
-          "date": "2026-12-16",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-          "kev": true,
-          "epss": 9.849
-        },
-        {
-          "id": "CVE-2026-131525",
-          "title": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection…",
-          "date": "2026-12-16",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131525",
+          "id": "CVE-2026-157607",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: IB/usnic: fix wild pointer dereference in usnic_ib_qp_grp_dump_rows() While auditing list_first_entry() users we found that usnic_ib_qp_grp_dump_rows() calls list_first_entry() on qp_grp->flows_lst without checking whether the list is…",
+          "date": "2026-12-22",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157607",
           "kev": false,
-          "epss": 1.143
-        },
-        {
-          "id": "CVE-2026-131526",
-          "title": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to cancel the in-progress multifactor authentication or password…",
-          "date": "2026-12-16",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131526",
-          "kev": false,
-          "epss": 0.943
-        },
-        {
-          "id": "CVE-2026-131527",
-          "title": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack an in-progress login attempt by another…",
-          "date": "2026-12-16",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131527",
-          "kev": false,
-          "epss": 0.9159999999999999
-        },
-        {
-          "id": "CVE-2026-131529",
-          "title": "A vulnerability in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack a pending VPN session of another…",
-          "date": "2026-12-16",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131529",
-          "kev": false,
-          "epss": 1.396
+          "epss": 0.215
         }
       ]
     },
@@ -338,18 +302,8 @@
       "items": []
     },
     "Lenovo": {
-      "count": 1,
-      "items": [
-        {
-          "id": "CVE-2026-126341",
-          "title": "A potential vulnerability was reported in the Lenovo Smart Paper Android application that could allow a third-party application to corrupt application data or cause denial of service.",
-          "date": "2026-12-16",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126341",
-          "kev": false,
-          "epss": 0.34299999999999997
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "Mimecast": {
       "count": 0,
