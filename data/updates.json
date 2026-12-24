@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:25:40.783Z",
+  "generatedAt": "2026-12-24T15:51:57.671Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -57,12 +57,12 @@
     },
     "Dell": {
       "vendor": "Dell",
-      "title": "Agentic AI and You: Sizing an AI Workstation",
-      "date": "2026-12-21",
-      "summary": "Learn how to size an AI workstation for agent workloads by comparing memory, bandwidth, and precision—and estimating payback versus cloud costs.",
+      "title": "How Frank Huang Turns Change Into Lasting Results",
+      "date": "2026-12-22",
+      "summary": "Learn how Frank Huang leads engineering teams through change, balancing innovation, speed and customer value—plus lessons from key transformations.",
       "category": "feature",
-      "url": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
-      "count7d": 3
+      "url": "https://www.dell.com/en-us/blog/how-frank-huang-turns-change-into-lasting-results",
+      "count7d": 4
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -153,7 +153,7 @@
       ]
     },
     "SAP": {
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "id": "CVE-2026-155292",
@@ -163,15 +163,6 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155292",
           "kev": false,
           "epss": 0.303
-        },
-        {
-          "id": "CVE-2024-8928",
-          "title": "Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown…",
-          "date": "2026-12-17",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
-          "kev": false,
-          "epss": 1.944
         }
       ]
     },
@@ -248,7 +239,7 @@
       "items": []
     },
     "Dell": {
-      "count": 41,
+      "count": 62,
       "items": [
         {
           "id": "CVE-2026-138779",
