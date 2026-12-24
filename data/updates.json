@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:51:57.671Z",
+  "generatedAt": "2026-12-24T21:05:02.294Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -21,12 +21,12 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "The NSA&#8217;s post-quantum advisory applies to your cloud data, too (here&#8217;s how Veeam protects it)",
-      "date": "2026-12-21",
-      "summary": "On Dec. 2, the NSA urged organizations to move to post-quantum cryptography as soon as possible. My colleague Brad Linch explained what the advisory means for the backups you run yourself with Veeam Backup &#038; Replication and laid out a 90-day plan to act on it. This post, in addition, covers your cloud backups in Veeam Data Cloud: how we protect them today and what comes next. The post The NSA&#8217;s post-quantum advisory applies to your cloud data, too (here&#8217;s…",
-      "category": "patch",
-      "url": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
-      "count7d": 3
+      "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",
+      "date": "2026-12-24",
+      "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
+      "category": "feature",
+      "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
+      "count7d": 4
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -185,52 +185,16 @@
       ]
     },
     "VMware": {
-      "count": 14,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-149556",
-          "title": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit…",
-          "date": "2026-12-17",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
+          "id": "CVE-2026-146369",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: net: keep txq->trans_start on repeated netif_tx_stop_queue() Since commit 95ecba62e2fd (\"net: fix races in netdev_tx_sent_queue()/dev_watchdog()\"), netif_tx_stop_queue() writes txq->trans_start on every call, also when the queue is…",
+          "date": "2026-12-22",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146369",
           "kev": false,
-          "epss": 0.47600000000000003
-        },
-        {
-          "id": "CVE-2026-149557",
-          "title": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this…",
-          "date": "2026-12-17",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149557",
-          "kev": false,
-          "epss": 0.44600000000000006
-        },
-        {
-          "id": "CVE-2026-149558",
-          "title": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this…",
-          "date": "2026-12-17",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149558",
-          "kev": false,
-          "epss": 0.464
-        },
-        {
-          "id": "CVE-2026-149559",
-          "title": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to…",
-          "date": "2026-12-17",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149559",
-          "kev": false,
-          "epss": 0.406
-        },
-        {
-          "id": "CVE-2026-149560",
-          "title": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware…",
-          "date": "2026-12-17",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149560",
-          "kev": false,
-          "epss": 0.35300000000000004
+          "epss": 0.215
         }
       ]
     },
