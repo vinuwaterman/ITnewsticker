@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:05:02.294Z",
+  "generatedAt": "2026-12-25T01:34:25.064Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security update process.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-      "count7d": 272
+      "count7d": 53
     },
     "SAP": {
       "vendor": "SAP",
@@ -17,7 +17,7 @@
       "summary": "WALLDORF and PARIS — The planned acquisition represents a significant step toward SAP's vision of the Autonomous Enterprise.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
-      "count7d": 3
+      "count7d": 2
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -26,7 +26,7 @@
       "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
       "category": "feature",
       "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
-      "count7d": 4
+      "count7d": 3
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -44,7 +44,7 @@
       "summary": "2026年も残りわずかとなりました。今年の VMware Japan Blog は、VMware Cloud Foundation® (VCF) 9.1 から 9.1.2 への継続的な進化を中心に、「モダンクラウド体験の実装」、そして「国内エンタープライズ企業による導入・内製化の成功事例」、「ストレージ・メモリの抜本的なコスト最適化」、「AI時代のセキュリティと耐量子暗号（PQC）」を精力的にお届けした1年でした。 本ブログでは、2026年に公開された注目記事を体系的に振り返ります。年末年始のキャッチアップや、2027年に向けたインフラ戦略の検討にぜひご活用ください。 1. 年末の大型アップデート：VCF 9.1.2・ネイティブ S3・Memory Tiering 2026年11月末〜12月にかけて、プライベートクラウドの運用性・経済性・拡張性を大きく引き上げる重要アップデートが相次いで発表されました。 VMware Cloud Foundation 9.1.2 の一般提供（GA）と運用強化 VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始 VMware Cloud Foundation 9.1.2 のフリートおよびインフラストラクチャ運用新機能 vSAN ネイティブ S3 互換オブジェクトストレージの登場 vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始 パブリッククラウドを超えて：セルフサービス型プライベートクラウドの現実解としてネイティブ S3 オブジェクトストレージを提供 メモリコスト最適化のインパクト VCFメモリ階層化（Memory Tiering）：自社環境ではどれくらいのコスト削減が見込めるのか？ 2. モダンプライベートクラウドの構築・自動化（VCF 9.1 / Automation） パブリッククラウドのような俊敏性と、オンプレミスならではのガバナンスを両立するためのアーキテクチャ解説と連載シリーズです。 VCF &#8230; Continued The post 【2026年総括】VCF 9.1.2 / ネイティブ S3 / 耐量子暗号まで — VMware Japan Blog で振り返る次世代プライベートクラウドの進化 appeared first on VMware Blogs .",
       "category": "feature",
       "url": "https://blogs.vmware.com/vmware-japan/2026/12/2026-summary.html",
-      "count7d": 6
+      "count7d": 2
     },
     "AWS": {
       "vendor": "AWS",
@@ -62,7 +62,7 @@
       "summary": "Learn how Frank Huang leads engineering teams through change, balancing innovation, speed and customer value—plus lessons from key transformations.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/how-frank-huang-turns-change-into-lasting-results",
-      "count7d": 4
+      "count7d": 2
     },
     "Lenovo": {
       "vendor": "Lenovo",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-      "count7d": 2
+      "count7d": 1
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 7,
+      "count": 3,
       "items": [
         {
           "id": "CVE-2026-152139",
@@ -115,40 +115,21 @@
           "epss": 0.366
         },
         {
-          "id": "CVE-2026-122186",
-          "title": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
-          "date": "2026-12-17",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
-          "kev": false,
-          "epss": 0.822
+          "id": "CVE-2026-159438",
+          "title": "rConfig Core 8.1.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain a missing authorization vulnerability in the /api/settings/export/get-table/{table} route handled by ExportController::export(). Authenticated users without user administration rights can export the users table and…",
+          "date": "2026-12-24",
+          "severity": "MEDIUM",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159438",
+          "kev": false
         },
         {
-          "id": "CVE-2026-125148",
-          "title": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
-          "date": "2026-12-17",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+          "id": "CVE-2026-149366",
+          "title": "Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension 1.0.0-1.22.0 - The public OAuth redirect endpoint of the Microsoft filesystem plugin printed a request parameter without…",
+          "date": "2026-12-18",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149366",
           "kev": false,
-          "epss": 1.821
-        },
-        {
-          "id": "CVE-2026-109489",
-          "title": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
-          "date": "2026-12-17",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109489",
-          "kev": false,
-          "epss": 1.024
-        },
-        {
-          "id": "CVE-2026-139928",
-          "title": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
-          "date": "2026-12-17",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928",
-          "kev": false,
-          "epss": 0.585
+          "epss": 0.639
         }
       ]
     },
