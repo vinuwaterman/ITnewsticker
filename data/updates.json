@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:40:53.868Z",
+  "generatedAt": "2026-12-25T16:17:50.594Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 3,
+      "count": 2,
       "items": [
         {
           "id": "CVE-2026-152139",
@@ -112,7 +112,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139",
           "kev": false,
-          "epss": 0.366
+          "epss": 0.40800000000000003
         },
         {
           "id": "CVE-2026-159438",
@@ -120,32 +120,14 @@
           "date": "2026-12-24",
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159438",
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-149366",
-          "title": "Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension 1.0.0-1.22.0 - The public OAuth redirect endpoint of the Microsoft filesystem plugin printed a request parameter without…",
-          "date": "2026-12-18",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149366",
           "kev": false,
-          "epss": 0.639
+          "epss": 0.39699999999999996
         }
       ]
     },
     "SAP": {
-      "count": 1,
-      "items": [
-        {
-          "id": "CVE-2026-155292",
-          "title": "A vulnerability was identified in sap200 rapydmnee up to 1dc3e881d195a0429e3f442d8de403146908a7cc. This affects the function RapydmneeWebhookModuleFrontController::postProcess of the file controllers/front/webhook.php of the component Webhook Handler. Such manipulation leads to insufficient verification of data authenticity. The attack…",
-          "date": "2026-12-18",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155292",
-          "kev": false,
-          "epss": 0.303
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "Veeam": {
       "count": 0,
@@ -161,7 +143,7 @@
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157607",
           "kev": false,
-          "epss": 0.215
+          "epss": 0.303
         }
       ]
     },
@@ -175,7 +157,7 @@
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146369",
           "kev": false,
-          "epss": 0.215
+          "epss": 0.173
         }
       ]
     },
@@ -193,7 +175,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138779",
           "kev": false,
-          "epss": 0.246
+          "epss": 0.40800000000000003
         },
         {
           "id": "CVE-2026-143888",
@@ -202,7 +184,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143888",
           "kev": false,
-          "epss": 0.398
+          "epss": 0.645
         },
         {
           "id": "CVE-2026-143889",
@@ -211,7 +193,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143889",
           "kev": false,
-          "epss": 0.398
+          "epss": 0.527
         },
         {
           "id": "CVE-2026-143892",
@@ -220,7 +202,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143892",
           "kev": false,
-          "epss": 0.135
+          "epss": 0.174
         },
         {
           "id": "CVE-2026-138775",
@@ -229,7 +211,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138775",
           "kev": false,
-          "epss": 0.178
+          "epss": 0.292
         }
       ]
     },
