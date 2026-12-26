@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:16:19.996Z",
+  "generatedAt": "2026-12-26T15:05:36.108Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -112,7 +112,7 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139",
           "kev": false,
-          "epss": 0.40800000000000003
+          "epss": 0.46299999999999997
         },
         {
           "id": "CVE-2026-159438",
@@ -143,7 +143,7 @@
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157607",
           "kev": false,
-          "epss": 0.303
+          "epss": 0.304
         }
       ]
     },
@@ -193,7 +193,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143889",
           "kev": false,
-          "epss": 0.527
+          "epss": 0.645
         },
         {
           "id": "CVE-2026-143892",
@@ -202,7 +202,7 @@
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143892",
           "kev": false,
-          "epss": 0.174
+          "epss": 0.22899999999999998
         },
         {
           "id": "CVE-2026-138775",
