@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:27:44.918Z",
+  "generatedAt": "2026-12-26T01:31:41.437Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security update process.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-      "count7d": 53
+      "count7d": 45
     },
     "SAP": {
       "vendor": "SAP",
@@ -26,7 +26,7 @@
       "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
       "category": "feature",
       "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
-      "count7d": 3
+      "count7d": 2
     },
     "Cisco": {
       "vendor": "Cisco",
