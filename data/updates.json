@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:45:14.392Z",
+  "generatedAt": "2026-12-27T09:54:12.498Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 2,
+      "count": 3,
       "items": [
         {
           "id": "CVE-2026-152139",
@@ -122,6 +122,14 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159438",
           "kev": false,
           "epss": 0.39699999999999996
+        },
+        {
+          "id": "CVE-2026-155234",
+          "title": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant…",
+          "date": "2026-12-27",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
+          "kev": false
         }
       ]
     },
