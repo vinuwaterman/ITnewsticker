@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:16:47.901Z",
+  "generatedAt": "2026-12-28T01:30:04.754Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -17,7 +17,7 @@
       "summary": "WALLDORF and PARIS — The planned acquisition represents a significant step toward SAP's vision of the Autonomous Enterprise.",
       "category": "feature",
       "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
-      "count7d": 2
+      "count7d": 1
     },
     "Veeam": {
       "vendor": "Veeam",
@@ -26,7 +26,7 @@
       "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
       "category": "feature",
       "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
-      "count7d": 2
+      "count7d": 1
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -62,7 +62,7 @@
       "summary": "Learn how Frank Huang leads engineering teams through change, balancing innovation, speed and customer value—plus lessons from key transformations.",
       "category": "feature",
       "url": "https://www.dell.com/en-us/blog/how-frank-huang-turns-change-into-lasting-results",
-      "count7d": 2
+      "count7d": 1
     },
     "Lenovo": {
       "vendor": "Lenovo",
