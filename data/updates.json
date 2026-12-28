@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T08:46:33.439Z",
+  "generatedAt": "2026-12-28T19:50:05.378Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-      "date": "2026-12-23",
-      "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security update process.",
+      "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+      "date": "2026-12-28",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-      "count7d": 45
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+      "count7d": 121
     },
     "SAP": {
       "vendor": "SAP",
@@ -84,20 +84,20 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "ARTEX Has Called In Your Access Debt",
-      "date": "2026-12-23",
+      "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management",
+      "date": "2026-12-28",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-      "count7d": 1
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
+      "count7d": 2
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
-      "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
-      "date": "2026-12-16",
-      "summary": "Up until very recently, organizations generally assumed they had 3-5 years before they needed to be fully transitioned to post-quantum cryptography (PQC). This was based on the uncertain timing of when quantum &#8230; The post Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography appeared first on Palo Alto Networks Blog .",
-      "category": "feature",
-      "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
+      "title": "Seven Themes That Will Shape Cybersecurity in 2027",
+      "date": "2026-12-24",
+      "summary": "Traditional enterprise cybersecurity was built for human-scale threats, with deliberate controls reviewed before deployment. Agentic AI has broken that model. Autonomous systems now operate, and attack, at machine speed, creating an autonomy &#8230; The post Seven Themes That Will Shape Cybersecurity in 2027 appeared first on Palo Alto Networks Blog .",
+      "category": "patch",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/seven-themes-that-will-shape-cybersecurity-in-2027/",
       "count7d": 1
     }
   },
@@ -115,6 +115,15 @@
           "epss": 0.46299999999999997
         },
         {
+          "id": "CVE-2026-155234",
+          "title": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant…",
+          "date": "2026-12-27",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
+          "kev": false,
+          "epss": 0.305
+        },
+        {
           "id": "CVE-2026-159438",
           "title": "rConfig Core 8.1.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain a missing authorization vulnerability in the /api/settings/export/get-table/{table} route handled by ExportController::export(). Authenticated users without user administration rights can export the users table and…",
           "date": "2026-12-24",
@@ -124,21 +133,13 @@
           "epss": 0.39699999999999996
         },
         {
-          "id": "CVE-2026-155234",
-          "title": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant…",
-          "date": "2026-12-27",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
-          "kev": false,
-          "epss": 0.305
-        },
-        {
           "id": "CVE-2026-149385",
           "title": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator…",
           "date": "2026-12-27",
           "severity": "UNKNOWN",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149385",
-          "kev": false
+          "kev": false,
+          "epss": 0.329
         }
       ]
     },
