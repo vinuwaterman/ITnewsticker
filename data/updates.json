@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:50:05.378Z",
+  "generatedAt": "2026-12-29T02:49:01.463Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-      "count7d": 121
+      "count7d": 78
     },
     "SAP": {
       "vendor": "SAP",
@@ -44,7 +44,7 @@
       "summary": "2026年も残りわずかとなりました。今年の VMware Japan Blog は、VMware Cloud Foundation® (VCF) 9.1 から 9.1.2 への継続的な進化を中心に、「モダンクラウド体験の実装」、そして「国内エンタープライズ企業による導入・内製化の成功事例」、「ストレージ・メモリの抜本的なコスト最適化」、「AI時代のセキュリティと耐量子暗号（PQC）」を精力的にお届けした1年でした。 本ブログでは、2026年に公開された注目記事を体系的に振り返ります。年末年始のキャッチアップや、2027年に向けたインフラ戦略の検討にぜひご活用ください。 1. 年末の大型アップデート：VCF 9.1.2・ネイティブ S3・Memory Tiering 2026年11月末〜12月にかけて、プライベートクラウドの運用性・経済性・拡張性を大きく引き上げる重要アップデートが相次いで発表されました。 VMware Cloud Foundation 9.1.2 の一般提供（GA）と運用強化 VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始 VMware Cloud Foundation 9.1.2 のフリートおよびインフラストラクチャ運用新機能 vSAN ネイティブ S3 互換オブジェクトストレージの登場 vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始 パブリッククラウドを超えて：セルフサービス型プライベートクラウドの現実解としてネイティブ S3 オブジェクトストレージを提供 メモリコスト最適化のインパクト VCFメモリ階層化（Memory Tiering）：自社環境ではどれくらいのコスト削減が見込めるのか？ 2. モダンプライベートクラウドの構築・自動化（VCF 9.1 / Automation） パブリッククラウドのような俊敏性と、オンプレミスならではのガバナンスを両立するためのアーキテクチャ解説と連載シリーズです。 VCF &#8230; Continued The post 【2026年総括】VCF 9.1.2 / ネイティブ S3 / 耐量子暗号まで — VMware Japan Blog で振り返る次世代プライベートクラウドの進化 appeared first on VMware Blogs .",
       "category": "feature",
       "url": "https://blogs.vmware.com/vmware-japan/2026/12/2026-summary.html",
-      "count7d": 2
+      "count7d": 1
     },
     "AWS": {
       "vendor": "AWS",
