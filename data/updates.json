@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:31:05.728Z",
+  "generatedAt": "2026-12-29T18:16:46.276Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -25,7 +25,7 @@
       "date": "2026-12-24",
       "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
+      "url": "https://www.veeam.com/blog/backup-solutions-for-small-business.html",
       "count7d": 1
     },
     "Cisco": {
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "id": "CVE-2026-152139",
@@ -115,13 +115,21 @@
           "epss": 0.46299999999999997
         },
         {
+          "id": "CVE-2026-161938",
+          "title": "msgraphfs before 0.5.1 contains an improper encoding vulnerability in _path_to_url(), _touch() and upload session code that inserts item names into Microsoft Graph URLs without percent-encoding. Users who can create items in processed folders can use…",
+          "date": "2026-12-29",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161938",
+          "kev": false
+        },
+        {
           "id": "CVE-2026-155234",
           "title": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant…",
           "date": "2026-12-27",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
           "kev": false,
-          "epss": 0.305
+          "epss": 0.559
         },
         {
           "id": "CVE-2026-159438",
@@ -130,7 +138,7 @@
           "severity": "MEDIUM",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159438",
           "kev": false,
-          "epss": 0.39699999999999996
+          "epss": 0.49899999999999994
         },
         {
           "id": "CVE-2026-149385",
@@ -152,84 +160,64 @@
       "items": []
     },
     "Cisco": {
-      "count": 1,
-      "items": [
-        {
-          "id": "CVE-2026-157607",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: IB/usnic: fix wild pointer dereference in usnic_ib_qp_grp_dump_rows() While auditing list_first_entry() users we found that usnic_ib_qp_grp_dump_rows() calls list_first_entry() on qp_grp->flows_lst without checking whether the list is…",
-          "date": "2026-12-22",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157607",
-          "kev": false,
-          "epss": 0.304
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "VMware": {
-      "count": 1,
-      "items": [
-        {
-          "id": "CVE-2026-146369",
-          "title": "In the Linux kernel, the following vulnerability has been resolved: net: keep txq->trans_start on repeated netif_tx_stop_queue() Since commit 95ecba62e2fd (\"net: fix races in netdev_tx_sent_queue()/dev_watchdog()\"), netif_tx_stop_queue() writes txq->trans_start on every call, also when the queue is…",
-          "date": "2026-12-22",
-          "severity": "UNKNOWN",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146369",
-          "kev": false,
-          "epss": 0.173
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "AWS": {
       "count": 0,
       "items": []
     },
     "Dell": {
-      "count": 62,
+      "count": 37,
       "items": [
         {
-          "id": "CVE-2026-138779",
-          "title": "Dell Secure Connect Gateway Virtual Edition prior to 5.38.00.14, contains a Stack-based Buffer Overflow vulnerability in mod MFT service. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution and Remote…",
-          "date": "2026-12-22",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138779",
+          "id": "CVE-2026-128953",
+          "title": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify…",
+          "date": "2026-12-24",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128953",
           "kev": false,
-          "epss": 0.40800000000000003
+          "epss": 0.685
         },
         {
-          "id": "CVE-2026-143888",
-          "title": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains a Missing Authentication for Critical Functionality vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information exposure.",
-          "date": "2026-12-22",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143888",
+          "id": "CVE-2026-128955",
+          "title": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.",
+          "date": "2026-12-24",
+          "severity": "CRITICAL",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
           "kev": false,
-          "epss": 0.645
+          "epss": 0.677
         },
         {
-          "id": "CVE-2026-143889",
-          "title": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit…",
-          "date": "2026-12-22",
+          "id": "CVE-2026-133808",
+          "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an Use of Hard-coded Cryptographic Key vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information tampering.",
+          "date": "2026-12-24",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143889",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133808",
           "kev": false,
-          "epss": 0.645
+          "epss": 0.457
         },
         {
-          "id": "CVE-2026-143892",
-          "title": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Use of Hard-coded Credentials vulnerability. A low privileged attacker with local access could potentially exploit this…",
-          "date": "2026-12-22",
+          "id": "CVE-2026-128949",
+          "title": "Dell System Update, versions prior to 2.3.0.2, contains an Off-by-one Error vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to cause a denial of service condition.",
+          "date": "2026-12-24",
           "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143892",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128949",
           "kev": false,
-          "epss": 0.22899999999999998
+          "epss": 0.479
         },
         {
-          "id": "CVE-2026-138775",
-          "title": "Dell Secure Connect Gateway Virtual Edition prior to 5.38.00.14, contains an Improper Limitation of a Pathname to a Restricted Directory vulnerability in CEMC service. A low privileged local attacker could potentially exploit this vulnerability, leading…",
-          "date": "2026-12-22",
-          "severity": "MEDIUM",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138775",
+          "id": "CVE-2026-138762",
+          "title": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in the iDRAC Service Module. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to…",
+          "date": "2026-12-23",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138762",
           "kev": false,
-          "epss": 0.292
+          "epss": 0.897
         }
       ]
     },
