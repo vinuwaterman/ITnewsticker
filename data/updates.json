@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:03:51.220Z",
+  "generatedAt": "2026-12-30T20:23:50.109Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -21,12 +21,12 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",
-      "date": "2026-12-24",
-      "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide appeared first on Veeam Software Official Blog .",
+      "title": "Cloud backup vs disaster recovery: key differences",
+      "date": "2026-12-30",
+      "summary": "Ask a room of IT teams whether they’re ready for a disaster, and plenty will answer, “We have cloud backup.” That answer feels safe. It’s also one of the more expensive assumptions in cloud data protection. The post Cloud backup vs disaster recovery: key differences appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/backup-solutions-for-small-business.html",
-      "count7d": 1
+      "url": "https://www.veeam.com/blog/cloud-backup-vs-disaster-recovery.html",
+      "count7d": 4
     },
     "Cisco": {
       "vendor": "Cisco",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "id": "CVE-2026-162078",
@@ -111,7 +111,8 @@
           "date": "2026-12-29",
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
-          "kev": false
+          "kev": false,
+          "epss": 1.306
         },
         {
           "id": "CVE-2026-149385",
@@ -120,7 +121,15 @@
           "severity": "CRITICAL",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149385",
           "kev": false,
-          "epss": 0.329
+          "epss": 0.685
+        },
+        {
+          "id": "CVE-2026-82030",
+          "title": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths…",
+          "date": "2026-12-30",
+          "severity": "HIGH",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030",
+          "kev": false
         },
         {
           "id": "CVE-2026-161938",
@@ -128,7 +137,8 @@
           "date": "2026-12-29",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161938",
-          "kev": false
+          "kev": false,
+          "epss": 0.538
         },
         {
           "id": "CVE-2026-162079",
@@ -136,16 +146,8 @@
           "date": "2026-12-29",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162079",
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-155234",
-          "title": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant…",
-          "date": "2026-12-27",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
           "kev": false,
-          "epss": 0.559
+          "epss": 0.732
         }
       ]
     },
