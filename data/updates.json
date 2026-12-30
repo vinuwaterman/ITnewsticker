@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:53:14.581Z",
+  "generatedAt": "2026-12-30T05:16:15.297Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -8,7 +8,7 @@
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
-      "count7d": 91
+      "count7d": 89
     },
     "SAP": {
       "vendor": "SAP",
@@ -89,7 +89,7 @@
       "summary": "",
       "category": "feature",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
-      "count7d": 2
+      "count7d": 1
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
