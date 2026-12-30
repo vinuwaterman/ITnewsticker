@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:16:15.297Z",
+  "generatedAt": "2026-12-30T13:03:51.220Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -170,7 +170,7 @@
       "items": []
     },
     "Dell": {
-      "count": 32,
+      "count": 22,
       "items": [
         {
           "id": "CVE-2026-128953",
