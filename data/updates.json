@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:23:40.483Z",
+  "generatedAt": "2026-12-31T16:40:00.292Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
@@ -103,7 +103,7 @@
   },
   "nvd": {
     "Microsoft": {
-      "count": 7,
+      "count": 6,
       "items": [
         {
           "id": "CVE-2026-162078",
@@ -129,7 +129,8 @@
           "date": "2026-12-30",
           "severity": "HIGH",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030",
-          "kev": false
+          "kev": false,
+          "epss": 0.58
         },
         {
           "id": "CVE-2026-161938",
@@ -172,52 +173,16 @@
       "items": []
     },
     "Dell": {
-      "count": 22,
+      "count": 1,
       "items": [
         {
-          "id": "CVE-2026-128953",
-          "title": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify…",
-          "date": "2026-12-24",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128953",
+          "id": "CVE-2026-161727",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: tap: do not take consumer_lock in tap_sock_destruct() syzbot reported an inconsistent lock state for the consumer_lock of the ptr_ring of a tap queue: WARNING: inconsistent…",
+          "date": "2026-12-29",
+          "severity": "UNKNOWN",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161727",
           "kev": false,
-          "epss": 0.685
-        },
-        {
-          "id": "CVE-2026-128955",
-          "title": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.",
-          "date": "2026-12-24",
-          "severity": "CRITICAL",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
-          "kev": false,
-          "epss": 0.677
-        },
-        {
-          "id": "CVE-2026-133808",
-          "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an Use of Hard-coded Cryptographic Key vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information tampering.",
-          "date": "2026-12-24",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133808",
-          "kev": false,
-          "epss": 0.457
-        },
-        {
-          "id": "CVE-2026-128949",
-          "title": "Dell System Update, versions prior to 2.3.0.2, contains an Off-by-one Error vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to cause a denial of service condition.",
-          "date": "2026-12-24",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128949",
-          "kev": false,
-          "epss": 0.479
-        },
-        {
-          "id": "CVE-2026-133810",
-          "title": "Dell Container Storage Modules, versions prior to 1.19.0, contain(s) an Improper Limitation of a Pathname to a Restricted Directory vulnerability. A high privileged attacker with remote access could potentially exploit this vulnerability, leading to Denial…",
-          "date": "2026-12-24",
-          "severity": "HIGH",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133810",
-          "kev": false,
-          "epss": 0.9159999999999999
+          "epss": 0.304
         }
       ]
     },
