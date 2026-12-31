@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T20:23:50.109Z",
+  "generatedAt": "2026-12-31T01:15:33.908Z",
   "vendors": {
     "Microsoft": {
       "vendor": "Microsoft",
-      "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
-      "date": "2026-12-29",
+      "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+      "date": "2026-12-30",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "category": "patch",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
-      "count7d": 89
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+      "count7d": 91
     },
     "SAP": {
       "vendor": "SAP",
@@ -21,11 +21,11 @@
     },
     "Veeam": {
       "vendor": "Veeam",
-      "title": "Cloud backup vs disaster recovery: key differences",
+      "title": "Endpoint and server backup: How to choose the right solution for your small business",
       "date": "2026-12-30",
-      "summary": "Ask a room of IT teams whether they’re ready for a disaster, and plenty will answer, “We have cloud backup.” That answer feels safe. It’s also one of the more expensive assumptions in cloud data protection. The post Cloud backup vs disaster recovery: key differences appeared first on Veeam Software Official Blog .",
+      "summary": "It’s Monday morning, payroll runs at noon, and the file server won’t boot. Or the only copy of a client proposal is on a laptop in the back of a taxi. Either way, the question is the same: can you get it back, and how fast? The post Endpoint and server backup: How to choose the right solution for your small business appeared first on Veeam Software Official Blog .",
       "category": "feature",
-      "url": "https://www.veeam.com/blog/cloud-backup-vs-disaster-recovery.html",
+      "url": "https://www.veeam.com/blog/endpoint-server-backup.html",
       "count7d": 4
     },
     "Cisco": {
@@ -84,12 +84,12 @@
     },
     "CrowdStrike": {
       "vendor": "CrowdStrike",
-      "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management",
-      "date": "2026-12-28",
+      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
+      "date": "2026-12-30",
       "summary": "",
       "category": "feature",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
-      "count7d": 1
+      "url": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+      "count7d": 2
     },
     "Palo Alto Networks": {
       "vendor": "Palo Alto Networks",
